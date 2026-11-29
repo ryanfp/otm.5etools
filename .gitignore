@@ -29,3 +29,5 @@ Thumbs.db
 
 # Dev scripts
 dev-*.sh
+github-ssh-key
+github-ssh-key.pub

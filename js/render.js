@@ -11718,6 +11718,8 @@ Renderer.item = class {
 		const itemTypeAbv = itemType ? DataUtil.itemType.unpackUid(itemType).abbreviation : null;
 
 		// armor
+		// OTM: an `acSpecial` starting with "+" replaces the automatic "+ Dex" text on the same line, e.g. "AC 15 + Str (max 2)"
+		const isOtmAcSuffix = item.ac != null && typeof item.acSpecial === "string" && item.acSpecial.trim().startsWith("+");
 		if (item.ac != null) {
 			const dexterityMax = (itemTypeAbv === Parser.ITM_TYP_ABV__MEDIUM_ARMOR && item.dexterityMax === undefined)
 				? 2
@@ -11725,11 +11727,13 @@ Renderer.item = class {
 			const isAddDex = item.dexterityMax !== undefined || ![Parser.ITM_TYP_ABV__HEAVY_ARMOR, Parser.ITM_TYP_ABV__SHIELD].includes(itemTypeAbv);
 
 			const prefix = itemTypeAbv === Parser.ITM_TYP_ABV__SHIELD ? "+" : "";
-			const suffix = isAddDex ? ` + Dex${dexterityMax ? ` (max ${dexterityMax})` : ""}` : "";
+			const suffix = isOtmAcSuffix
+				? ` ${item.acSpecial.trim()}`
+				: isAddDex ? ` + Dex${dexterityMax ? ` (max ${dexterityMax})` : ""}` : "";
 
 			damageParts.push(`AC ${prefix}${item.ac}${suffix}`);
 		}
-		if (item.acSpecial != null) damageParts.push(item.ac != null ? item.acSpecial : `AC ${item.acSpecial}`);
+		if (item.acSpecial != null && !isOtmAcSuffix) damageParts.push(item.ac != null ? item.acSpecial : `AC ${item.acSpecial}`);
 
 		// damage
 		if (item.dmg1) {
@@ -12792,16 +12796,19 @@ Renderer.item = class {
 		}
 		// The following could be encoded in JSON, but they depend on more than one JSON property; maybe fix if really bored later
 		if (itemTypeAbv === Parser.ITM_TYP_ABV__LIGHT_ARMOR || itemTypeAbv === Parser.ITM_TYP_ABV__MEDIUM_ARMOR || itemTypeAbv === Parser.ITM_TYP_ABV__HEAVY_ARMOR) {
+			// OTM: the Stealth line is shown as a named "Noisy" entry
 			if (item.stealth) {
 				Renderer.item._initFullEntries(item);
-				const wrapped = styleHint === "classic"
-					? "The wearer has disadvantage on Dexterity ({@skill Stealth}) checks."
-					: "The wearer has {@variantrule Disadvantage|XPHB} on Dexterity ({@skill Stealth|XPHB}) checks.";
-				item._fullEntries.push({type: "wrapper", wrapped, data: {[VeCt.ENTDATA_ITEM_MERGED_ENTRY_TAG]: "type"}});
+				const ptStealth = styleHint === "classic"
+					? "You have disadvantage on Dexterity ({@skill Stealth}) checks while wearing this armor."
+					: "You have {@variantrule Disadvantage|XPHB} on Dexterity ({@skill Stealth|XPHB}) checks while wearing this armor.";
+				item._fullEntries.push({type: "wrapper", wrapped: {type: "entries", name: "Noisy", entries: [ptStealth]}, data: {[VeCt.ENTDATA_ITEM_MERGED_ENTRY_TAG]: "type"}});
 			}
-			if (itemTypeAbv === Parser.ITM_TYP_ABV__HEAVY_ARMOR && item.strength) {
+			// OTM: "Strength Required" applies to any armor with a Strength score: -5 ft. Speed per point short
+			if (item.strength) {
 				Renderer.item._initFullEntries(item);
-				item._fullEntries.push({type: "wrapper", wrapped: `If the wearer has a Strength score lower than ${item.strength}, their speed is reduced by 10 feet.`, data: {[VeCt.ENTDATA_ITEM_MERGED_ENTRY_TAG]: "type"}});
+				const ptStrength = `While you wear this armor, your {@variantrule Speed|XPHB} is reduced by 5 feet for each point by which your Strength score is lower than ${item.strength}.`;
+				item._fullEntries.push({type: "wrapper", wrapped: {type: "entries", name: "Strength Required", entries: [ptStrength]}, data: {[VeCt.ENTDATA_ITEM_MERGED_ENTRY_TAG]: "type"}});
 			}
 		}
 		if (itemTypeAbv === Parser.ITM_TYP_ABV__SPELLCASTING_FOCUS) {
