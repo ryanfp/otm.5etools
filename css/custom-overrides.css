@@ -92,7 +92,7 @@
     color: var(--otm-white);
 }
 
-.ve-night-mode .rd__h--3,
+.ve-night-mode .ve-rd__h--3,
 .ve-night-mode b i,
 .ve-night-mode i b {
     color: var(--otm-straw);
