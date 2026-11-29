@@ -17,6 +17,7 @@
   --otm-link-dice: #ffab91;
   --otm-link-dice-muted: #cc8974;
   --otm-white: #e4e4e4;
+  --otm-straw: #f2e6c2;
   --otm-yellow-accent: #d29e34;
   --otm-primary-accent: #172950;
   --otm-red: #e53935;
@@ -76,6 +77,14 @@
 ========================
 */
 
+
+
+/*
+========================
+      NIGHT MODE
+========================
+*/
+
 /* -------- Bold Font Weight -------- */
 .ve-night-mode b, 
 .ve-night-mode strong, 
@@ -83,11 +92,12 @@
     color: var(--otm-white);
 }
 
-/*
-========================
-      NIGHT MODE
-========================
-*/
+.ve-night-mode .rd__h--3,
+.ve-night-mode b i,
+.ve-night-mode i b {
+    color: var(--otm-straw);
+}
+
 
 
 /*#region Links & Inline Dice Rollers*/
