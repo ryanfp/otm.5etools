@@ -452,90 +452,90 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="blinded_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="blinded_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_blinded.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_blinded.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="charmed_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="charmed_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_charmed.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_charmed.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="deafened_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="deafened_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_deafened.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_deafened.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="exhaustion_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="exhaustion_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_exhaustion.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_exhaustion.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="frightened_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="frightened_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_frightened.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_frightened.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="grappled_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="grappled_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_grappled.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_grappled.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="incapacitated_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="incapacitated_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_incapacitated.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_incapacitated.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="invisible_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="invisible_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_invisible.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_invisible.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="paralyzed_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="paralyzed_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_paralyzed.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_paralyzed.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="petrified_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="petrified_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_petrified.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_petrified.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="poisoned_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="poisoned_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_poisoned.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_poisoned.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="prone_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="prone_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_prone.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_prone.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="restrained_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="restrained_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_restrained.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_restrained.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="stunned_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="stunned_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_stunned.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_stunned.png");
 }
 
 [data-vet-page="conditionsdiseases.html"][data-vet-hash^="unconscious_"]::before,
 [data-page="conditionsdiseases.html"][data-hash^="unconscious_"] .ve-stats__h-name::before {
 	content: "";
-	background-image: url("../img/assets/icons/condition_unconscious.png");
+	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_unconscious.png");
 }
 /*#endregion Condition Icons*/
