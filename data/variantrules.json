@@ -684,7 +684,28 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"Cover provides a degree of protection to a target behind it. There are three degrees of cover, each of which provides a different benefit to a target: Half Cover (+2 bonus to AC and Dexterity saving throws), Three-Quarters Cover (+5 bonus to AC and Dexterity {@variantrule Saving Throw|XPHB|saving throws}), and Total Cover (can't be targeted directly). If behind more than one degree of cover, a target benefits only from the most protective degree."
+				"Cover provides a degree of protection to a target behind it. There are three degrees of Cover, each of which provides a different benefit to a target. If behind more than one degree of Cover, a target benefits only from the most protective degree.",
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"type": "item",
+							"name": "Half Cover",
+							"entry": "+2 bonus to AC and Dexterity {@variantrule Saving Throw|XPHB|saving throws}."
+						},
+						{
+							"type": "item",
+							"name": "Three-Quarters Cover",
+							"entry": "+5 bonus to AC and Dexterity {@variantrule Saving Throw|XPHB|saving throws}."
+						},
+						{
+							"type": "item",
+							"name": "Total Cover",
+							"entry": "Can't be targeted directly."
+						}
+					]
+				}
 			]
 		},
 		{
