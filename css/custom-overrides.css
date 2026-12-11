@@ -443,7 +443,7 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 	width: 1.25em;
 	height: 1.25em;
 	margin-right: 0.1em;
-	vertical-align: -0.15;
+	vertical-align: -0.25;
 	background: center / contain no-repeat;
 }
 /*#endregion Condition Icons: Shared*/
