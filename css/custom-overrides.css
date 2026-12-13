@@ -790,15 +790,15 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 /* per-page overrides. The value is the entry's page, e.g. "actions.html", "conditionsdiseases.html", or "skill" for hover-only skills.
 	Stat labels (Armor Class, Speed, ...) use [data-otm-icon="label"]. */
 	[data-otm-icon-title="variantrules.html"] {
-	--otm-title-size: 1.75em; 
+	--otm-title-size: 1.5em; 
 	--otm-title-gap: 0.1em; 
-	--otm-title-offset: -0.25em;
+	--otm-title-offset: -0.15em;
 	}
 
 	[data-otm-icon="variantrules.html"] {
-		--otm-inline-size: 1.5em; 
+		--otm-inline-size: 2.0em; 
 		--otm-inline-gap: 0.10em; 
-		--otm-inline-offset: -0.25em; 
+		--otm-inline-offset: -0.15em; 
 	} 
 
 
