@@ -37,7 +37,7 @@ const OTM_ICON_LABELS = {
 const OTM_ICON_FILES = new Set(
 	[
         // actions
-        "actions-opportunity_attack",
+        "action-opportunity_attack",
 
 
 		// conditions
@@ -219,7 +219,7 @@ const OTM_ICON_FILES = new Set(
 
 		// standalone
 		"spell",
-		"recharge",
+		"recharge"
 	],
 );
 
@@ -227,7 +227,16 @@ const OTM_ICON_FILES = new Set(
 const OTM_ICON_ALIASES = {
 	"condition-wounded": "condition-wounded_1",
 	"condition-goaded": "condition-goaded_attacker",
+    "variantrule-bane-die": "variantrule-bane_dice",
+    "variantrule-boon-die": "variantrule-boon_dice",
+	"variantrule-cone": "variantrule-area_of_effect",
+	"variantrule-cube": "variantrule-area_of_effect",
+	"variantrule-cylinder": "variantrule-area_of_effect",
+	"variantrule-emanation": "variantrule-area_of_effect",
+	"variantrule-line": "variantrule-area_of_effect",
+	"variantrule-sphere": "variantrule-area_of_effect"
 };
+
 
 const otmIconUrls = new Map();
 
@@ -241,10 +250,11 @@ const otmGetIconUrl = (key, category) => {
 };
 
 // nameEncoded is URL-encoded like 5etools hashes; returns "" when there is no icon
+// The marker's value is the entry's page (e.g. data-otm-icon-title="actions.html"), so CSS can style icons per page
 const otmGetTagIconAttributes = (page, nameEncoded, marker) => {
 	const category = OTM_ICON_CATEGORIES[page];
 	const url = category && otmGetIconUrl(`${category}-${nameEncoded.replace(/%5b.*?%5d/g, "").replace(/(?:%[0-9a-f]{2}|[^a-z0-9])+/g, "_").replace(/^_|_$/g, "")}`, category);
-	return url ? `${marker} style="--otm-icon: url('${url}')"` : "";
+	return url ? `${marker}="${page}" style="--otm-icon: url('${url}')"` : "";
 };
 
 // Wraps a 5etools function so fnAddIcon can edit its output
@@ -256,6 +266,14 @@ const otmPatch = (obj, fnName, fnAddIcon) => {
 otmPatch(Renderer.hover, "getHoverElementAttributes", (attributes, {page, hash}) => `${attributes} ${otmGetTagIconAttributes(page, hash.split("_")[0], "data-otm-icon")}`);
 otmPatch(Renderer.utils, "getNameTr", (html, ent, opts) => html.replace("<th ", `<th ${otmGetTagIconAttributes(opts?.page, ent.name?.toUrlified() ?? "", "data-otm-icon-title")} `));
 
+// Hover-only entries (no page of their own) build their title without a page, so their title icon is added here
+// Faux page (as used by the hover link) -> its renderer
+const OTM_ICON_HOVER_ONLY_RENDERERS = {
+	"skill": Renderer.skill,
+};
+
+Object.entries(OTM_ICON_HOVER_ONLY_RENDERERS).forEach(([page, renderClass]) => otmPatch(renderClass, "getCompactRenderedString", (html, ent) => html.replace("<th ", `<th ${otmGetTagIconAttributes(page, ent.name?.toUrlified() ?? "", "data-otm-icon-title")} `)));
+
 // Stat labels are built outside the renderer, so they are tagged as they are added to the page
 const OTM_ICON_LABEL_SELECTOR = ".ve-stats :is(b, strong, .ve-stats__sect-header-inner):not([data-otm-icon])";
 
@@ -264,7 +282,7 @@ const otmAddLabelIcon = ele => {
 	const key = typeof label === "function" ? label(ele.nextSibling?.textContent.toLowerCase() ?? "") : label;
 	const url = key && otmGetIconUrl(key);
 	if (!url) return;
-	ele.setAttribute("data-otm-icon", "");
+	ele.setAttribute("data-otm-icon", "label");
 	ele.style.setProperty("--otm-icon", `url('${url}')`);
 };
 

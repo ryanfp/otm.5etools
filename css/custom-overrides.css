@@ -758,6 +758,7 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 ========================
 */
 
+/* add blank space before keywords */
 [data-otm-icon]::before,
 [data-otm-icon-title] .ve-stats__h-name::before {
 	content: "";
@@ -765,23 +766,41 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 	background: var(--otm-icon) center / contain no-repeat;
 }
 
+/* prevents icons from wrapping onto new line */
 [data-otm-icon] {
 	white-space: nowrap;
 }
 
+/* inline icon properties */
 [data-otm-icon]::before {
-	width: 1.15em;
-	height: 1.15em;
-	margin-right: 0.15em;
-	vertical-align: -0.2em;
+	width: var(--otm-inline-size, 1.15em);
+	height: var(--otm-inline-size, 1.15em);
+	margin-right: var(--otm-inline-gap, 0.15em);
+	vertical-align: var(--otm-inline-offset, -0.2em);
 }
 
+/* title icon properties */
 [data-otm-icon-title] .ve-stats__h-name::before {
-	width: 1.25em;
-	height: 1.25em;
-	margin-right: 0.1em;
-	vertical-align: -0.25em;
+	width: var(--otm-title-size, 1.25em);
+	height: var(--otm-title-size, 1.25em);
+	margin-right: var(--otm-title-gap, 0.1em);
+	vertical-align: var(--otm-title-offset, -0.25em);
 }
+
+/* per-page overrides. The value is the entry's page, e.g. "actions.html", "conditionsdiseases.html", or "skill" for hover-only skills.
+	Stat labels (Armor Class, Speed, ...) use [data-otm-icon="label"]. */
+	[data-otm-icon-title="variantrules.html"] {
+	--otm-title-size: 1.75em; 
+	--otm-title-gap: 0.1em; 
+	--otm-title-offset: -0.25em;
+	}
+
+	[data-otm-icon="variantrules.html"] {
+		--otm-inline-size: 1.5em; 
+		--otm-inline-gap: 0.10em; 
+		--otm-inline-offset: -0.25em; 
+	} 
+
 
 /* icon toggle hook. Add an "otm-icons-off" class to <html> from a setting, plus:
 html.otm-icons-off :is([data-otm-icon], [data-otm-icon-title] .ve-stats__h-name)::before { content: none; }
