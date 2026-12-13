@@ -1,0 +1,275 @@
+"use strict";
+
+/*
+========================
+        OTM ICONS
+========================
+*/
+
+const OTM_ICON_ROOT = "https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/";
+
+// Tag page -> icon file prefix
+const OTM_ICON_CATEGORIES = {
+	"conditionsdiseases.html": "condition",
+	"skill": "skill",
+    "variantrules.html": "variantrule",
+    "spells.html": "spell",
+    "actions.html": "action",
+};
+
+// Untagged stat labels (bold text or section header, without ":") -> icon name, or a function of the text after the label
+const OTM_ICON_LABELS = {
+	"Armor Class": "variantrule-armor_class",
+	"AC": "variantrule-armor_class",
+	"Hit Points": "variantrule-hit_points",
+	"HP": "variantrule-hit_points",
+	"Speed": "variantrule-speed",
+	"Saving Throws": "variantrule-saving_throw",
+	"Skills": "variantrule-skill",
+	"Senses": "variantrule-senses",
+	"Range": "variantrule-range",
+	"Duration": "variantrule-duration",
+	"Legendary Actions": "variantrule-legendary_action",
+	"Casting Time": value => value.includes("bonus action") ? "variantrule-bonus_action" : value.includes("reaction") ? "variantrule-reaction" : value.includes("action") ? "variantrule-action" : "",
+};
+
+// Icon files without suffix in OTM_ICON_ROOT
+const OTM_ICON_FILES = new Set(
+	[
+        // actions
+        "actions-opportunity_attack",
+
+
+		// conditions
+		"condition-alert",
+		"condition-asleep",
+		"condition-baned",
+		"condition-bleeding",
+		"condition-blessed",
+		"condition-blinded",
+		"condition-bloodied",
+		"condition-burning",
+		"condition-charmed",
+		"condition-concentration",
+		"condition-confused",
+		"condition-corroded",
+		"condition-dazed",
+		"condition-dead",
+		"condition-deafened",
+		"condition-disrupted",
+		"condition-distracted",
+		"condition-downed",
+		"condition-exposed",
+		"condition-fatigue",
+		"condition-frenzied",
+		"condition-frightened",
+		"condition-frostbite",
+		"condition-frozen",
+		"condition-goaded_attacker",
+		"condition-goaded_target",
+		"condition-grappled",
+		"condition-hastened",
+		"condition-helpless",
+		"condition-hidden",
+		"condition-immobilized",
+		"condition-incapacitated",
+		"condition-invisible",
+		"condition-maimed",
+		"condition-paralyzed",
+		"condition-petrified",
+		"condition-poisoned",
+		"condition-prone",
+		"condition-rattled",
+		"condition-reckless",
+		"condition-restrained",
+		"condition-shocked",
+		"condition-silenced",
+		"condition-slowed",
+		"condition-strife",
+		"condition-stupefied",
+		"condition-surprised",
+		"condition-unconscious",
+		"condition-weakened",
+		"condition-wet",
+		"condition-withered",
+		"condition-wounded_1",
+
+		// skills
+		"skill-acrobatics",
+		"skill-animal_handling",
+		"skill-arcana",
+		"skill-athletics",
+		"skill-culture",
+		"skill-deception",
+		"skill-engineering",
+		"skill-history",
+		"skill-insight",
+		"skill-intimidation",
+		"skill-investigation",
+		"skill-medicine",
+		"skill-nature",
+		"skill-perception",
+		"skill-performance",
+		"skill-persuasion",
+		"skill-religion",
+		"skill-sleight_of_hand",
+		"skill-stealth",
+		"skill-streetwise",
+		"skill-survival",
+
+		// variant rules
+		"variantrule-action",
+		"variantrule-advantage",
+		"variantrule-area_of_effect",
+		"variantrule-armor_class",
+		"variantrule-armor_class_statblock",
+		"variantrule-attack_roll",
+		"variantrule-bane_dice",
+		"variantrule-bonus_action",
+		"variantrule-boon_dice",
+		"variantrule-difficult_terrain",
+		"variantrule-disadvantage",
+		"variantrule-downtime",
+		"variantrule-heroic_inspiration",
+		"variantrule-hit_points",
+		"variantrule-initiative",
+		"variantrule-legendary_action",
+		"variantrule-legendary_resistance",
+		"variantrule-proficiency_bonus",
+		"variantrule-reaction",
+		"variantrule-resting",
+		"variantrule-ritual",
+		"variantrule-saving_throw",
+		"variantrule-speed",
+		"variantrule-temp_hp",
+		"variantrule-toughness_greater",
+		"variantrule-toughness_lesser",
+		"variantrule-toughness_medium",
+		"variantrule-visibility_clear",
+		"variantrule-visibility_heavily_obscured",
+		"variantrule-visibility_lightly_obscured",
+
+		// visibility
+		"visibility-clear",
+		"visibility-half_sun",
+		"visibility-hollow_sun",
+
+		// dice
+		"roll-dice_d4",
+		"roll-dice_d6",
+		"roll-dice_d8",
+		"roll-dice_d10",
+		"roll-dice_d12",
+		"roll-dice_d20",
+
+		// resources
+		"resource-exploit_die",
+
+		// dmg types --> and their #hexcodes
+
+		// ---- types ----
+		"dmg-type_elemental-acid",
+		"dmg-type_elemental-cold",
+		"dmg-type_elemental-fire",
+		"dmg-type_elemental-force",
+		"dmg-type_elemental-lightning",
+		"dmg-type_elemental-necrotic",
+		"dmg-type_elemental-poison",
+		"dmg-type_elemental-psychic",
+		"dmg-type_elemental-radiant",
+		"dmg-type_elemental-thunder",
+		"dmg-type_physical-bludgeoning",
+		"dmg-type_physical-piercing",
+		"dmg-type_physical-slashing",
+		"dmg-type_healing",
+
+		// ---- immunity ----
+		"dmg-immunity_elemental-acid",
+		"dmg-immunity_elemental-cold",
+		"dmg-immunity_elemental-fire",
+		"dmg-immunity_elemental-force",
+		"dmg-immunity_elemental-lightning",
+		"dmg-immunity_elemental-necrotic",
+		"dmg-immunity_elemental-poison",
+		"dmg-immunity_elemental-psychic",
+		"dmg-immunity_elemental-radiant",
+		"dmg-immunity_elemental-thunder",
+		"dmg-immunity_physical-bludgeoning",
+		"dmg-immunity_physical-piercing",
+		"dmg-immunity_physical-slashing",
+
+		// ---- susceptibility ----
+		"dmg-susceptibility_elemental-acid",
+		"dmg-susceptibility_elemental-cold",
+		"dmg-susceptibility_elemental-fire",
+		"dmg-susceptibility_elemental-force",
+		"dmg-susceptibility_elemental-lightning",
+		"dmg-susceptibility_elemental-necrotic",
+		"dmg-susceptibility_elemental-poison",
+		"dmg-susceptibility_elemental-psychic",
+		"dmg-susceptibility_elemental-radiant",
+		"dmg-susceptibility_elemental-thunder",
+		"dmg-susceptibility_physical-bludgeoning",
+		"dmg-susceptibility_physical-piercing",
+		"dmg-susceptibility_physical-slashing",
+		"dmg-susceptibility_mod-blue_up",
+		"dmg-susceptibility_mod-red_down",
+		"dmg-susceptibility_mod-white_down",
+		"dmg-susceptibility_mod-white_up",
+
+		// standalone
+		"spell",
+		"recharge",
+	],
+);
+
+// Icon name ("condition-wounded") or whole category ("action") -> icon name to use instead
+const OTM_ICON_ALIASES = {
+	"condition-wounded": "condition-wounded_1",
+	"condition-goaded": "condition-goaded_attacker",
+};
+
+const otmIconUrls = new Map();
+
+// Returns the icon URL for an icon name, or "" when there is no file for it
+const otmGetIconUrl = (key, category) => {
+	if (!otmIconUrls.has(key)) {
+		const file = OTM_ICON_ALIASES[key] ?? (OTM_ICON_FILES.has(key) ? key : OTM_ICON_ALIASES[category]);
+		otmIconUrls.set(key, OTM_ICON_FILES.has(file) ? `${OTM_ICON_ROOT}${file}.png` : "");
+	}
+	return otmIconUrls.get(key);
+};
+
+// nameEncoded is URL-encoded like 5etools hashes; returns "" when there is no icon
+const otmGetTagIconAttributes = (page, nameEncoded, marker) => {
+	const category = OTM_ICON_CATEGORIES[page];
+	const url = category && otmGetIconUrl(`${category}-${nameEncoded.replace(/%5b.*?%5d/g, "").replace(/(?:%[0-9a-f]{2}|[^a-z0-9])+/g, "_").replace(/^_|_$/g, "")}`, category);
+	return url ? `${marker} style="--otm-icon: url('${url}')"` : "";
+};
+
+// Wraps a 5etools function so fnAddIcon can edit its output
+const otmPatch = (obj, fnName, fnAddIcon) => {
+	const fnOriginal = obj[fnName];
+	obj[fnName] = function (...args) { return fnAddIcon(fnOriginal.apply(this, args), ...args); };
+};
+
+otmPatch(Renderer.hover, "getHoverElementAttributes", (attributes, {page, hash}) => `${attributes} ${otmGetTagIconAttributes(page, hash.split("_")[0], "data-otm-icon")}`);
+otmPatch(Renderer.utils, "getNameTr", (html, ent, opts) => html.replace("<th ", `<th ${otmGetTagIconAttributes(opts?.page, ent.name?.toUrlified() ?? "", "data-otm-icon-title")} `));
+
+// Stat labels are built outside the renderer, so they are tagged as they are added to the page
+const OTM_ICON_LABEL_SELECTOR = ".ve-stats :is(b, strong, .ve-stats__sect-header-inner):not([data-otm-icon])";
+
+const otmAddLabelIcon = ele => {
+	const label = OTM_ICON_LABELS[ele.firstChild?.textContent.trim().replace(/:$/, "")];
+	const key = typeof label === "function" ? label(ele.nextSibling?.textContent.toLowerCase() ?? "") : label;
+	const url = key && otmGetIconUrl(key);
+	if (!url) return;
+	ele.setAttribute("data-otm-icon", "");
+	ele.style.setProperty("--otm-icon", `url('${url}')`);
+};
+
+new MutationObserver(records => records.forEach(({addedNodes}) => addedNodes.forEach(node => {
+	if (node.nodeType !== Node.ELEMENT_NODE) return;
+	if (node.matches(OTM_ICON_LABEL_SELECTOR)) otmAddLabelIcon(node);
+	node.querySelectorAll(OTM_ICON_LABEL_SELECTOR).forEach(otmAddLabelIcon);
+}))).observe(document.documentElement, {childList: true, subtree: true});
