@@ -31,3 +31,6 @@ Thumbs.db
 dev-*.sh
 github-ssh-key
 github-ssh-key.pub
+/github-ssh-key
+/github-ssh-key.pub
+
