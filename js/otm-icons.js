@@ -6,7 +6,10 @@
 ========================
 */
 
-const OTM_ICON_ROOT = "https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/";
+// Deployed: icons pushed to GitHub. Local: this copy's own icons, so new ones show up before they are pushed
+const OTM_ICON_ROOT = globalThis.IS_DEPLOYED
+	? "https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/"
+	: new URL("../img/assets/icons/", document.currentScript.src).href;
 
 // Tag page -> icon file prefix
 const OTM_ICON_CATEGORIES = {
@@ -228,11 +231,18 @@ const OTM_ICON_FILES = new Set(
 );
 
 // Icon name ("condition-wounded") or whole category ("action") -> icon name to use instead
+// Names are the entry's name in lowercase, with "_" for spaces/punctuation ("Bane Die" -> "variantrule-bane_die")
 const OTM_ICON_ALIASES = {
 	"condition-wounded": "condition-wounded_1",
 	"condition-goaded": "condition-goaded_attacker",
-    "variantrule-bane-die": "variantrule-bane_dice",
-    "variantrule-boon-die": "variantrule-boon_dice",
+	"variantrule-bane_die": "variantrule-bane_dice",
+	"variantrule-boon_die": "variantrule-boon_dice",
+	"variantrule-temporary_hit_points": "variantrule-temp_hp",
+	"variantrule-proficiency": "variantrule-proficiency_bonus",
+	"variantrule-short_rest": "variantrule-resting",
+	"variantrule-long_rest": "variantrule-resting",
+	"variantrule-heavily_obscured": "variantrule-visibility_heavily_obscured",
+	"variantrule-lightly_obscured": "variantrule-visibility_lightly_obscured",
 	"variantrule-cone": "variantrule-area_of_effect",
 	"variantrule-cube": "variantrule-area_of_effect",
 	"variantrule-cylinder": "variantrule-area_of_effect",

@@ -435,6 +435,7 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 [style*="variantrule-disadvantage"] { --otm-icon-ratio: 68 / 50; }
 [style*="variantrule-initiative"] { --otm-icon-ratio: 36 / 56; }
 [style*="variantrule-saving_throw"] { --otm-icon-ratio: 56 / 60; }
+[style*="variantrule-proficiency_bonus"] { --otm-icon-ratio: 52 / 64; }
 
 /* prevents icons from wrapping onto new line */
 [data-otm-icon] {
