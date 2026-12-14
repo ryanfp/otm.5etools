@@ -36,6 +36,9 @@ const OTM_ICON_LABELS = {
 	"Casting Time": value => value.includes("bonus action") ? "variantrule-bonus_action" : value.includes("reaction") ? "variantrule-reaction" : value.includes("action") ? "variantrule-action" : "",
 };
 
+// Labels whose icon goes after the label, in front of its value ("Casting Time: [icon] Action")
+const OTM_ICON_LABELS_BEFORE_VALUE = new Set(["Casting Time", "Range", "Duration"]);
+
 // Icon files without suffix in OTM_ICON_ROOT
 const OTM_ICON_FILES = new Set(
 	[
@@ -43,7 +46,7 @@ const OTM_ICON_FILES = new Set(
         "action-opportunity_attack",
 
 
-		// conditions
+		// #region ---- conditions ---- 
 		"condition-alert",
 		"condition-asleep",
 		"condition-baned",
@@ -96,8 +99,9 @@ const OTM_ICON_FILES = new Set(
 		"condition-wet",
 		"condition-withered",
 		"condition-wounded_1",
+		// #endregion conditions
 
-		// skills
+		// #region ---- skills ---- 
 		"skill-acrobatics",
 		"skill-animal_handling",
 		"skill-arcana",
@@ -119,8 +123,9 @@ const OTM_ICON_FILES = new Set(
 		"skill-stealth",
 		"skill-streetwise",
 		"skill-survival",
+		// #endregion skills
 
-		// variant rules
+		// #region ---- variant rules ---- 
 		"variantrule-action",
 		"variantrule-advantage",
 		"variantrule-area_of_effect",
@@ -155,26 +160,28 @@ const OTM_ICON_FILES = new Set(
 		"variantrule-visibility_clear",
 		"variantrule-visibility_heavily_obscured",
 		"variantrule-visibility_lightly_obscured",
+		// #endregion variant rules
 
-		// visibility
+		// #region ---- visibility ---- 
 		"visibility-clear",
 		"visibility-half_sun",
 		"visibility-hollow_sun",
+		// #endregion visibility
 
-		// dice
+		// #region ---- dice ---- 
 		"roll-dice_d4",
 		"roll-dice_d6",
 		"roll-dice_d8",
 		"roll-dice_d10",
 		"roll-dice_d12",
 		"roll-dice_d20",
+		// #endregion  dice
 
-		// resources
+		// #region ---- resources ---- 
 		"resource-exploit_die",
+		// #endregion resources
 
-		// dmg types --> and their #hexcodes
-
-		// ---- types ----
+		// #region ---- dmg types ----
 		"dmg-type_elemental-acid",
 		"dmg-type_elemental-cold",
 		"dmg-type_elemental-fire",
@@ -189,8 +196,9 @@ const OTM_ICON_FILES = new Set(
 		"dmg-type_physical-piercing",
 		"dmg-type_physical-slashing",
 		"dmg-type_healing",
+		// #endregion dmg types
 
-		// ---- immunity ----
+		// #region ---- dmg immunity ----
 		"dmg-immunity_elemental-acid",
 		"dmg-immunity_elemental-cold",
 		"dmg-immunity_elemental-fire",
@@ -204,8 +212,9 @@ const OTM_ICON_FILES = new Set(
 		"dmg-immunity_physical-bludgeoning",
 		"dmg-immunity_physical-piercing",
 		"dmg-immunity_physical-slashing",
+		 // #endregion dmg immunity
 
-		// ---- susceptibility ----
+		// #region ---- dmg susceptibility ----
 		"dmg-susceptibility_elemental-acid",
 		"dmg-susceptibility_elemental-cold",
 		"dmg-susceptibility_elemental-fire",
@@ -223,10 +232,12 @@ const OTM_ICON_FILES = new Set(
 		"dmg-susceptibility_mod-red_down",
 		"dmg-susceptibility_mod-white_down",
 		"dmg-susceptibility_mod-white_up",
+		// #endregion susceptibility
 
-		// standalone
+		// #region ---- standalone ----
 		"spell",
 		"recharge"
+		//#endregion standalone
 	],
 );
 
@@ -248,7 +259,12 @@ const OTM_ICON_ALIASES = {
 	"variantrule-cylinder": "variantrule-area_of_effect",
 	"variantrule-emanation": "variantrule-area_of_effect",
 	"variantrule-line": "variantrule-area_of_effect",
-	"variantrule-sphere": "variantrule-area_of_effect"
+	"variantrule-sphere": "variantrule-area_of_effect",
+	"variantrule-fly_speed": "variantrule-speed",
+	"variantrule-swim_speed": "variantrule-speed",
+	"variantrule-burrow_speed": "variantrule-speed",
+	"variantrule-climb_speed": "variantrule-speed",
+	"spells": "spell"
 };
 
 
@@ -292,11 +308,12 @@ Object.entries(OTM_ICON_HOVER_ONLY_RENDERERS).forEach(([page, renderClass]) => o
 const OTM_ICON_LABEL_SELECTOR = ".ve-stats :is(b, strong, .ve-stats__sect-header-inner):not([data-otm-icon])";
 
 const otmAddLabelIcon = ele => {
-	const label = OTM_ICON_LABELS[ele.firstChild?.textContent.trim().replace(/:$/, "")];
+	const name = ele.firstChild?.textContent.trim().replace(/:$/, "");
+	const label = OTM_ICON_LABELS[name];
 	const key = typeof label === "function" ? label(ele.nextSibling?.textContent.toLowerCase() ?? "") : label;
 	const url = key && otmGetIconUrl(key);
 	if (!url) return;
-	ele.setAttribute("data-otm-icon", "label");
+	ele.setAttribute("data-otm-icon", OTM_ICON_LABELS_BEFORE_VALUE.has(name) ? "value" : "label");
 	ele.style.setProperty("--otm-icon", `url('${url}')`);
 };
 

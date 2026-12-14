@@ -423,6 +423,7 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 
 /* add blank space before keywords */
 [data-otm-icon]::before,
+[data-otm-icon="value"]::after,
 [data-otm-icon-title] .ve-stats__h-name::before {
 	content: "";
 	display: inline-block;
@@ -444,9 +445,20 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 
 /* inline icon properties */
 [data-otm-icon]::before {
-	height: var(--otm-inline-size, 1.5em);
+	height: var(--otm-inline-size, 1.25em);
 	margin-right: var(--otm-inline-margin, 0.15em);
-	vertical-align: var(--otm-inline-valign, -0.15em);
+	vertical-align: var(--otm-inline-valign, -0.25em);
+}
+
+/* icons in front of a label's value, e.g. "Casting Time: [icon] Action" */
+[data-otm-icon="value"]::before {
+	content: none;
+}
+
+[data-otm-icon="value"]::after {
+	height: var(--otm-inline-size, 1.25em);
+	margin-left: var(--otm-value-margin, 0.25em);
+	vertical-align: var(--otm-inline-valign, -0.25em);
 }
 
 /* title icon properties */
@@ -459,7 +471,7 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 /* #endregion Icon Settings */
 
 /* #region Per Page Icon Overrides */
-/* The value is the entry's page, e.g. "actions.html", "conditionsdiseases.html", or "skill" for hover-only skills. Stat labels (Armor Class, Speed, ...) use [data-otm-icon="label"]. 
+/* The value is the entry's page, e.g. "actions.html", "conditionsdiseases.html", or "skill" for hover-only skills. Stat labels (Armor Class, Speed, ...) use [data-otm-icon="label"], or "value" when the icon is in front of the value (Casting Time). 
 	[data-otm-icon-title="variantrules.html"] {
 	--otm-title-size: 1.5em; 
 	--otm-title-gap: 0.1em; 
@@ -477,5 +489,6 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 /* #endregion Per Page Icon Overrides */
 
 /* icon toggle hook. Add an "otm-icons-off" class to <html> from a setting, plus:
-html.otm-icons-off :is([data-otm-icon], [data-otm-icon-title] .ve-stats__h-name)::before { content: none; }
+html.otm-icons-off :is([data-otm-icon], [data-otm-icon-title] .ve-stats__h-name)::before,
+html.otm-icons-off [data-otm-icon]::after { content: none; }
 */
