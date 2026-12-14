@@ -5,8 +5,6 @@
 */
 
 
-
-
 /*#region Var*/
 :root {
 /*#region COLORS*/
@@ -417,354 +415,26 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 /*#endregion Structural Additions*/
 
 
-
-/*
-========================
+/* #region Icon Settings */
+/* ========================
 		KEYWORD ICONS
-========================
+======================== */
 
-
-#region Condition Icons: Shared
-[data-vet-page="conditionsdiseases.html"]::before {
-	display: inline-block;
-	width: 1.15em;
-	height: 1.15em;
-	margin-right: 0.15em;
-	vertical-align: -0.2em;
-	background: center / contain no-repeat;
-}
-
-[data-vet-page="conditionsdiseases.html"] {
-	white-space: nowrap;
-}
-
-[data-page="conditionsdiseases.html"] .ve-stats__h-name::before {
-	display: inline-block;
-	width: 1.25em;
-	height: 1.25em;
-	margin-right: 0.1em;
-	vertical-align: -0.25em;
-	background: center / contain no-repeat;
-}
-/*#endregion Condition Icons: Shared*/
-
-/*#region Condition Icons
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="alert_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="alert_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_alert.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="asleep_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="asleep_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_asleep.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="baned_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="baned_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_baned.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="bleeding_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="bleeding_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_bleeding.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="blessed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="blessed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_blessed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="blinded_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="blinded_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_blinded.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="bloodied_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="bloodied_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_bloodied.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="burning_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="burning_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_burning.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="charmed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="charmed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_charmed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="confused_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="confused_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_confused.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="corroded_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="corroded_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_corroded.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="dazed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="dazed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_dazed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="dead_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="dead_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_dead.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="deafened_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="deafened_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_deafened.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="disrupted_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="disrupted_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_disrupted.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="distracted_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="distracted_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_distracted.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="downed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="downed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_downed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="exposed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="exposed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_exposed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="fatigue_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="fatigue_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_fatigue.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="frenzied_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="frenzied_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_frenzied.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="frightened_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="frightened_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_frightened.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="frostbite_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="frostbite_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_frostbite.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="frozen_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="frozen_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_frozen.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="goaded_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="goaded_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_goaded.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="grappled_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="grappled_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_grappled.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="hastened_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="hastened_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_hastened.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="helpless_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="helpless_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_helpless.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="hidden_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="hidden_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_hidden.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="immobilized_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="immobilized_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_immobilized.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="incapacitated_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="incapacitated_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_incapacitated.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="invisible_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="invisible_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_invisible.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="maimed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="maimed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_maimed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="paralyzed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="paralyzed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_paralyzed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="petrified_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="petrified_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_petrified.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="poisoned_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="poisoned_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_poisoned.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="prone_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="prone_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_prone.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="rattled_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="rattled_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_rattled.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="reckless_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="reckless_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_reckless.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="restrained_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="restrained_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_restrained.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="shocked_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="shocked_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_shocked.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="silenced_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="silenced_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_silenced.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="slowed_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="slowed_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_slowed.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="strife_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="strife_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_strife.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="stupefied_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="stupefied_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_stupefied.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="surprised_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="surprised_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_surprised.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="unconscious_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="unconscious_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_unconscious.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="weakened_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="weakened_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_weakened.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="wet_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="wet_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_wet.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="withered_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="withered_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_withered.png");
-}
-
-[data-vet-page="conditionsdiseases.html"][data-vet-hash^="wounded_"]::before,
-[data-page="conditionsdiseases.html"][data-hash^="wounded_"] .ve-stats__h-name::before {
-	content: "";
-	background-image: url("https://raw.githubusercontent.com/ryanfp/overthemoondnd.5etools/main/img/assets/icons/condition_wounded-1.png");
-}
-/*#endregion Condition Icons*/
-
-
-/*
-========================
-		KEYWORD ICONS
-========================
-*/
 
 /* add blank space before keywords */
 [data-otm-icon]::before,
 [data-otm-icon-title] .ve-stats__h-name::before {
 	content: "";
 	display: inline-block;
+	aspect-ratio: var(--otm-icon-ratio, 1);
 	background: var(--otm-icon) center / contain no-repeat;
 }
+
+/* non-standard icon ratio */
+[style*="variantrule-advantage"] { --otm-icon-ratio: 69 / 50; }
+[style*="variantrule-disadvantage"] { --otm-icon-ratio: 68 / 50; }
+[style*="variantrule-initiative"] { --otm-icon-ratio: 36 / 56; }
+[style*="variantrule-saving_throw"] { --otm-icon-ratio: 56 / 60; }
 
 /* prevents icons from wrapping onto new line */
 [data-otm-icon] {
@@ -773,22 +443,22 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 
 /* inline icon properties */
 [data-otm-icon]::before {
-	width: var(--otm-inline-size, 1.15em);
-	height: var(--otm-inline-size, 1.15em);
-	margin-right: var(--otm-inline-gap, 0.15em);
-	vertical-align: var(--otm-inline-offset, -0.2em);
+	height: var(--otm-inline-size, 1.5em);
+	margin-right: var(--otm-inline-margin, 0.15em);
+	vertical-align: var(--otm-inline-valign, -0.15em);
 }
 
 /* title icon properties */
 [data-otm-icon-title] .ve-stats__h-name::before {
-	width: var(--otm-title-size, 1.25em);
 	height: var(--otm-title-size, 1.25em);
-	margin-right: var(--otm-title-gap, 0.1em);
-	vertical-align: var(--otm-title-offset, -0.25em);
+	margin-right: var(--otm-title-margin, 0.1em);
+	vertical-align: var(--otm-title-valign, -0.25em);
 }
 
-/* per-page overrides. The value is the entry's page, e.g. "actions.html", "conditionsdiseases.html", or "skill" for hover-only skills.
-	Stat labels (Armor Class, Speed, ...) use [data-otm-icon="label"]. */
+/* #endregion Icon Settings */
+
+/* #region Per Page Icon Overrides */
+/* The value is the entry's page, e.g. "actions.html", "conditionsdiseases.html", or "skill" for hover-only skills. Stat labels (Armor Class, Speed, ...) use [data-otm-icon="label"]. 
 	[data-otm-icon-title="variantrules.html"] {
 	--otm-title-size: 1.5em; 
 	--otm-title-gap: 0.1em; 
@@ -796,11 +466,14 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 	}
 
 	[data-otm-icon="variantrules.html"] {
-		--otm-inline-size: 2.0em; 
+		--otm-inline-size: 1.5em; 
 		--otm-inline-gap: 0.10em; 
-		--otm-inline-offset: -0.15em; 
+		--otm-inline-offset: -0.25em; 
 	} 
+*/
 
+
+/* #endregion Per Page Icon Overrides */
 
 /* icon toggle hook. Add an "otm-icons-off" class to <html> from a setting, plus:
 html.otm-icons-off :is([data-otm-icon], [data-otm-icon-title] .ve-stats__h-name)::before { content: none; }
