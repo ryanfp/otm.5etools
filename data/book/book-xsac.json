@@ -163,7 +163,7 @@
 											"type": "entries",
 											"name": "The Stunned condition no longer prevents you from moving. Is that change intentional?",
 											"entries": [
-												"Yes. We have intentionally increased the differences between the {@condition Stunned|XPHB} and {@condition Paralyzed|XPHB} conditions, with {@condition Stunned|XPHB} now allowing you to move."
+												"Yes. We have intentionally increased the differences between the {@condition Dazed|OTMDnD5e} and {@condition Paralyzed|XPHB} conditions, with {@condition Dazed|OTMDnD5e} now allowing you to move."
 											],
 											"id": "015"
 										},

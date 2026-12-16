@@ -2979,7 +2979,7 @@
 					"type": "list",
 					"items": [
 						"The creature has the {@condition Frightened|XPHB} condition.",
-						"The creature has the {@condition Stunned|XPHB} condition.",
+						"The creature has the {@condition Dazed|OTMDnD5e} condition.",
 						"The creature is {@condition Charmed|XPHB} by Zlan and regards anyone who would separate it from the chardalyn as an enemy."
 					]
 				}

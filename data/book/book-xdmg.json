@@ -6444,7 +6444,7 @@
 											"page": 70,
 											"id": "170",
 											"entries": [
-												"The character has the {@condition Frightened|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Stunned|XPHB} condition for {@dice 1d10} minutes. This condition might be accompanied by alarming behavior or hallucinations. These effects can be suppressed with the {@spell Calm Emotions|XPHB} spell or removed by the {@spell Lesser Restoration|XPHB} spell."
+												"The character has the {@condition Frightened|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Dazed|OTMDnD5e} condition for {@dice 1d10} minutes. This condition might be accompanied by alarming behavior or hallucinations. These effects can be suppressed with the {@spell Calm Emotions|XPHB} spell or removed by the {@spell Lesser Restoration|XPHB} spell."
 											]
 										},
 										{
@@ -21475,7 +21475,7 @@
 											"rows": [
 												[
 													"1\u20138",
-													"You have the {@condition Stunned|XPHB} condition for 1 minute; you repeat the saving throw at the end of each of your turns, ending the effect on yourself on a success."
+													"You have the {@condition Dazed|OTMDnD5e} condition for 1 minute; you repeat the saving throw at the end of each of your turns, ending the effect on yourself on a success."
 												],
 												[
 													"9\u201312",
@@ -25420,7 +25420,7 @@
 												],
 												[
 													"91\u201300",
-													"While attuned to the Artifact, you have Immunity to the {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, {@condition Petrified|XPHB}, and {@condition Stunned|XPHB} conditions."
+													"While attuned to the Artifact, you have Immunity to the {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, {@condition Petrified|XPHB}, and {@condition Dazed|OTMDnD5e} conditions."
 												]
 											]
 										},

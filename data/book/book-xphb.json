@@ -3433,7 +3433,7 @@
 								"{@condition Poisoned|XPHB}",
 								"{@condition Prone|XPHB}",
 								"{@condition Restrained|XPHB}",
-								"{@condition Stunned|XPHB}",
+								"{@condition Dazed|OTMDnD5e}",
 								"{@condition Unconscious|XPHB}"
 							],
 							"style": "list-no-bullets"

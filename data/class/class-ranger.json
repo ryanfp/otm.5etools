@@ -4073,7 +4073,7 @@
 			"level": 11,
 			"header": 2,
 			"entries": [
-				"When a creature hits you with an attack roll, you can take a {@variantrule Reaction|XPHB} to force the creature to make a Wisdom saving throw against your spell save DC. On a failed save, the target has the {@condition Stunned|XPHB} condition until the end of your next turn. While the target is {@condition Stunned|XPHB}, its {@variantrule Speed|XPHB} is reduced to 0 feet.",
+				"When a creature hits you with an attack roll, you can take a {@variantrule Reaction|XPHB} to force the creature to make a Wisdom saving throw against your spell save DC. On a failed save, the target has the {@condition Dazed|OTMDnD5e} condition until the end of your next turn. While the target is {@condition Dazed|OTMDnD5e}, its {@variantrule Speed|XPHB} is reduced to 0 feet.",
 				"You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
 			]
 		},

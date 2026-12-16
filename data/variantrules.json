@@ -657,7 +657,7 @@
 						"{@condition Poisoned|XPHB}",
 						"{@condition Prone|XPHB}",
 						"{@condition Restrained|XPHB}",
-						"{@condition Stunned|XPHB}",
+						"{@condition Dazed|OTMDnD5e}",
 						"{@condition Unconscious|XPHB}"
 					]
 				},
@@ -4422,7 +4422,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A Friendly creature views you favorably. You have {@variantrule Advantage|XPHB|advantage} on an ability check to influence a Friendly creature."
+				"A Friendly creature views you favorably. You have {@variantrule Advantage|XPHB} on an {@variantrule Ability Check|XPHB} to {@action Influence|XPHB} a Friendly creature."
 			]
 		},
 		{
@@ -4648,7 +4648,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A Hostile creature views you unfavorably. You have {@variantrule Disadvantage|XPHB} on an ability check to influence a Hostile creature."
+				"A Hostile creature views you unfavorably. You have {@variantrule Disadvantage|XPHB} on an {@variantrule Ability Check|XPHB} to {@action Influence|XPHB} a Hostile creature."
 			]
 		},
 		{

@@ -8939,7 +8939,7 @@
 								],
 								[
 									"11-13",
-									"You and the triggering spell's caster each make a Constitution saving throw. On a failed save, the creature has the {@condition Stunned|XPHB} condition until the end of its next turn."
+									"You and the triggering spell's caster each make a Constitution saving throw. On a failed save, the creature has the {@condition Dazed|OTMDnD5e} condition until the end of its next turn."
 								],
 								[
 									"14-17",

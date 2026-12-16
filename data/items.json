@@ -27189,7 +27189,7 @@
 								],
 								[
 									"51-55",
-									"You have the {@condition Stunned|XPHB} condition until the end of your next turn, believing something awesome just happened."
+									"You have the {@condition Dazed|OTMDnD5e} condition until the end of your next turn, believing something awesome just happened."
 								],
 								[
 									"56-60",
@@ -49618,7 +49618,7 @@
 			"rechargeAmount": "{@dice 1d3}",
 			"charges": 3,
 			"entries": [
-				"This robe has 3 charges, and it regains {@dice 1d3} expended charges daily at dawn. While you wear it, you can take a {@action Magic|XPHB} action and expend 1 charge to cause the garment to display a shifting pattern of dazzling hues until the end of your next turn. During this time, the robe sheds {@variantrule Bright Light|XPHB} in a 30-foot radius and {@variantrule Dim Light|XPHB} for an additional 30 feet, and creatures that can see you have {@variantrule Disadvantage|XPHB} on attack rolls against you. Any creature in the {@variantrule Bright Light|XPHB} that can see you when the robe's power is activated must succeed on a {@dc 15} Wisdom saving throw or have the {@condition Stunned|XPHB} condition until the effect ends."
+				"This robe has 3 charges, and it regains {@dice 1d3} expended charges daily at dawn. While you wear it, you can take a {@action Magic|XPHB} action and expend 1 charge to cause the garment to display a shifting pattern of dazzling hues until the end of your next turn. During this time, the robe sheds {@variantrule Bright Light|XPHB} in a 30-foot radius and {@variantrule Dim Light|XPHB} for an additional 30 feet, and creatures that can see you have {@variantrule Disadvantage|XPHB} on attack rolls against you. Any creature in the {@variantrule Bright Light|XPHB} that can see you when the robe's power is activated must succeed on a {@dc 15} Wisdom saving throw or have the {@condition Dazed|OTMDnD5e} condition until the effect ends."
 			],
 			"light": [
 				{
@@ -59663,7 +59663,7 @@
 					"type": "entries",
 					"name": "Thunder",
 					"entries": [
-						"When you hit with a melee attack using the staff, you can cause the staff to emit a crack of thunder audible out to 300 feet (no action required). The target you hit must succeed on a {@dc 17} Constitution saving throw or have the {@condition Stunned|XPHB} condition until the end of your next turn."
+						"When you hit with a melee attack using the staff, you can cause the staff to emit a crack of thunder audible out to 300 feet (no action required). The target you hit must succeed on a {@dc 17} Constitution saving throw or have the {@condition Dazed|OTMDnD5e} condition until the end of your next turn."
 					]
 				},
 				{
@@ -67803,7 +67803,7 @@
 						],
 						[
 							"21-25",
-							"Nothing happens at the chosen point of origin. Instead, you have the {@condition Stunned|XPHB} condition until the start of your next turn, believing something awesome just happened."
+							"Nothing happens at the chosen point of origin. Instead, you have the {@condition Dazed|OTMDnD5e} condition until the start of your next turn, believing something awesome just happened."
 						],
 						[
 							"26-30",
@@ -68598,7 +68598,7 @@
 					"type": "entries",
 					"name": "Shock Wave",
 					"entries": [
-						"You can take a {@action Magic|XPHB} action to strike the ground with Whelm and send a shock wave out from the point of impact. Each creature of your choice on the ground within 60 feet of that point must succeed on a {@dc 20} Constitution saving throw or have the {@condition Stunned|XPHB} condition for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on itself on a success. Once used, this property can't be used again until the next dawn."
+						"You can take a {@action Magic|XPHB} action to strike the ground with Whelm and send a shock wave out from the point of impact. Each creature of your choice on the ground within 60 feet of that point must succeed on a {@dc 20} Constitution saving throw or have the {@condition Dazed|OTMDnD5e} condition for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on itself on a success. Once used, this property can't be used again until the next dawn."
 					]
 				},
 				{
