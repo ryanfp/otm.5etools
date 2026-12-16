@@ -18,20 +18,25 @@ const OTM_ICON_CATEGORIES = {
     "variantrules.html": "variantrule",
     "spells.html": "spell",
     "actions.html": "action",
+	"recharge": "recharge",
+	
 };
 
 // Untagged stat labels (bold text or section header, without ":") -> icon name, or a function of the text after the label
 const OTM_ICON_LABELS = {
+	"Actions": "variantrule-action",
 	"Armor Class": "variantrule-armor_class",
 	"AC": "variantrule-armor_class",
+	"Bonus Actions": "variantrule-bonus_action",
 	"Hit Points": "variantrule-hit_points",
 	"HP": "variantrule-hit_points",
 	"Speed": "variantrule-speed",
 	"Saving Throws": "variantrule-saving_throw",
 	"Skills": "variantrule-skill",
 	"Senses": "variantrule-senses",
-	"Range": "variantrule-range",
-	"Duration": "variantrule-duration",
+	"Range": "range",
+	"Reactions": "variantrule-reaction",
+	"Duration": "duration",
 	"Legendary Actions": "variantrule-legendary_action",
 	"Casting Time": value => value.includes("bonus action") ? "variantrule-bonus_action" : value.includes("reaction") ? "variantrule-reaction" : value.includes("action") ? "variantrule-action" : "",
 };
@@ -132,6 +137,11 @@ const OTM_ICON_FILES = new Set(
 		"variantrule-armor_class",
 		"variantrule-armor_class_statblock",
 		"variantrule-attack_roll",
+		"variantrule-attitude-annoyed",
+		"variantrule-attitude-friendly",
+		"variantrule-attitude-hostile",
+		"variantrule-attitude-neutral",
+		"variantrule-attitude-polite",
 		"variantrule-bane_dice",
 		"variantrule-bonus_action",
 		"variantrule-boon_dice",
@@ -147,26 +157,24 @@ const OTM_ICON_FILES = new Set(
 		"variantrule-initiative",
 		"variantrule-legendary_action",
 		"variantrule-legendary_resistance",
+		"variantrule-light-bright_light",
+		"variantrule-light-darkness",
+		"variantrule-light-dim_light",
 		"variantrule-proficiency_bonus",
 		"variantrule-reaction",
 		"variantrule-resting",
 		"variantrule-ritual",
 		"variantrule-saving_throw",
 		"variantrule-speed",
+		"variantrule-target",
 		"variantrule-temp_hp",
 		"variantrule-toughness_greater",
 		"variantrule-toughness_lesser",
 		"variantrule-toughness_medium",
-		"variantrule-visibility_clear",
-		"variantrule-visibility_heavily_obscured",
-		"variantrule-visibility_lightly_obscured",
+		"variantrule-visibility-clear",
+		"variantrule-visibility-heavily_obscured",
+		"variantrule-visibility-lightly_obscured",
 		// #endregion variant rules
-
-		// #region ---- visibility ---- 
-		"visibility-clear",
-		"visibility-half_sun",
-		"visibility-hollow_sun",
-		// #endregion visibility
 
 		// #region ---- dice ---- 
 		"roll-dice_d4",
@@ -236,7 +244,9 @@ const OTM_ICON_FILES = new Set(
 
 		// #region ---- standalone ----
 		"spell",
-		"recharge"
+		"recharge",
+		"range",
+		"duration"
 		//#endregion standalone
 	],
 );
@@ -252,8 +262,8 @@ const OTM_ICON_ALIASES = {
 	"variantrule-proficiency": "variantrule-proficiency_bonus",
 	"variantrule-short_rest": "variantrule-resting",
 	"variantrule-long_rest": "variantrule-resting",
-	"variantrule-heavily_obscured": "variantrule-visibility_heavily_obscured",
-	"variantrule-lightly_obscured": "variantrule-visibility_lightly_obscured",
+	"variantrule-heavily_obscured": "variantrule-visibility-heavily_obscured",
+	"variantrule-lightly_obscured": "variantrule-visibility-lightly_obscured",
 	"variantrule-cone": "variantrule-area_of_effect",
 	"variantrule-cube": "variantrule-area_of_effect",
 	"variantrule-cylinder": "variantrule-area_of_effect",
@@ -264,7 +274,15 @@ const OTM_ICON_ALIASES = {
 	"variantrule-swim_speed": "variantrule-speed",
 	"variantrule-burrow_speed": "variantrule-speed",
 	"variantrule-climb_speed": "variantrule-speed",
-	"spells": "spell"
+	"spell": "spell",
+	"variantrule-bright_light": "variantrule-light-bright_light",
+	"variantrule-darkness": "variantrule-light-darkness",
+	"variantrule-dim_light": "variantrule-light-dim_light",
+	"variantrule-annoyed": "variantrule-attitude-annoyed",
+	"variantrule-friendly": "variantrule-attitude-friendly",
+	"variantrule-hostile": "variantrule-attitude-hostile",
+	"variantrule-indifferent": "variantrule-attitude-neutral",
+	"variantrule-polite": "variantrule-attitude-polite",
 };
 
 
@@ -317,8 +335,23 @@ const otmAddLabelIcon = ele => {
 	ele.style.setProperty("--otm-icon", `url('${url}')`);
 };
 
+// Spell links that show the spell's own name are marked, so CSS can style them. Links with custom display text are not
+const OTM_SPELL_LINK_SELECTOR = `[data-vet-page="${UrlUtil.PG_SPELLS}"]:not([data-otm-spell-name])`;
+
+const otmMarkSpellName = ele => {
+	const nameEncoded = ele.getAttribute("data-vet-hash").split("_")[0];
+	if (UrlUtil.encodeForHash(ele.textContent.trim()) === nameEncoded) ele.setAttribute("data-otm-spell-name", "");
+};
+
+const OTM_ELEMENT_HANDLERS = [
+	[OTM_ICON_LABEL_SELECTOR, otmAddLabelIcon],
+	[OTM_SPELL_LINK_SELECTOR, otmMarkSpellName],
+];
+
 new MutationObserver(records => records.forEach(({addedNodes}) => addedNodes.forEach(node => {
 	if (node.nodeType !== Node.ELEMENT_NODE) return;
-	if (node.matches(OTM_ICON_LABEL_SELECTOR)) otmAddLabelIcon(node);
-	node.querySelectorAll(OTM_ICON_LABEL_SELECTOR).forEach(otmAddLabelIcon);
+	OTM_ELEMENT_HANDLERS.forEach(([selector, fn]) => {
+		if (node.matches(selector)) fn(node);
+		node.querySelectorAll(selector).forEach(fn);
+	});
 }))).observe(document.documentElement, {childList: true, subtree: true});

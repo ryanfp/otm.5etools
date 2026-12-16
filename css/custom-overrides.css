@@ -131,6 +131,12 @@
 	color: var(--otm-link-dice-muted);
 }
 
+/* spell references. Links with custom display text don't get this attribute (see otm-icons.js) */
+[data-otm-spell-name] {
+	font-style: italic;
+	text-transform: lowercase;
+}
+
 /*#endregion Links & Inline Dice Rollers */
 
 
@@ -440,14 +446,14 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 
 /* prevents icons from wrapping onto new line */
 [data-otm-icon] {
-	white-space: nowrap;
-}
+	white-space: nowrap; 
+} 
 
 /* inline icon properties */
 [data-otm-icon]::before {
-	height: var(--otm-inline-size, 1.25em);
+	height: var(--otm-inline-size, 1.5em);
 	margin-right: var(--otm-inline-margin, 0.15em);
-	vertical-align: var(--otm-inline-valign, -0.25em);
+	vertical-align: var(--otm-inline-valign, -0.3em);
 }
 
 /* icons in front of a label's value, e.g. "Casting Time: [icon] Action" */
