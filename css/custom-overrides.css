@@ -484,6 +484,9 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 /* a link's own icon is enough, e.g. "D20 Test" also gets an icon as normal text */
 a[data-otm-icon] [data-otm-icon]::before { content: none; }
 
+/* no d20 for "Ability Check", "D20 Test", "DC", ... in headings, list item names, and bold + italic text. Clickable dice keep theirs */
+:is(.ve-rd__h, .ve-rd__list-item-name, .ve-rd__list-name, b i, i b) [data-otm-icon="dice"]:not(.ve-roller)::before { content: none; }
+
 /* prevents icons from wrapping onto new line */
 [data-otm-icon],
 [data-otm-nowrap] {
