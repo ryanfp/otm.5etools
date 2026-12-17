@@ -34,14 +34,14 @@
 			],
 			"entries": [
 				"The billowing flames of a dragon blast from your feet, granting you explosive speed. For the duration, your speed increases by 20 feet and moving doesn't provoke opportunity attacks.",
-				"When you move within 5 feet of a creature or an object that isn't being worn or carried, it takes {@damage 1d6} fire damage from your trail of heat. A creature or object can take this damage only once during a turn."
+				"When you move within 5 feet of a creature or an object that isn't being worn or carried, it takes {@damage 1d6} Fire damage from your trail of heat. A creature or object can take this damage only once during a turn."
 			],
 			"entriesHigherLevel": [
 				{
 					"type": "entries",
 					"name": "At Higher Levels",
 					"entries": [
-						"When you cast this spell using a spell slot of 4th level or higher, increase your speed by 5 feet for each spell slot level above 3rd. The spell deals an additional {@scaledamage 1d6|3-9|1d6} fire damage for each slot level above 3rd."
+						"When you cast this spell using a spell slot of 4th level or higher, increase your speed by 5 feet for each spell slot level above 3rd. The spell deals an additional {@scaledamage 1d6|3-9|1d6} Fire damage for each slot level above 3rd."
 					]
 				}
 			],
@@ -106,7 +106,7 @@
 							"type": "item",
 							"name": "Breath Weapon",
 							"entries": [
-								"When you cast this spell, and as a bonus action on subsequent turns for the duration, you can exhale shimmering energy in a 60-foot cone. Each creature in that area must make a Dexterity saving throw, taking {@damage 6d8} force damage on a failed save, or half as much damage on a successful one."
+								"When you cast this spell, and as a bonus action on subsequent turns for the duration, you can exhale shimmering energy in a 60-foot cone. Each creature in that area must make a Dexterity saving throw, taking {@damage 6d8} Force damage on a failed save, or half as much damage on a successful one."
 							]
 						},
 						{
@@ -184,7 +184,7 @@
 							"type": "item",
 							"name": "Damage Resistance",
 							"entries": [
-								"The creature has resistance to acid, cold, fire, lightning, and poison damage."
+								"The creature has resistance to acid, cold, fire, lightning, and Poison damage."
 							]
 						},
 						{
@@ -306,7 +306,7 @@
 			],
 			"entries": [
 				"You unleash a shimmering lance of psychic power from your forehead at a creature that you can see within range. Alternatively, you can utter a creature's name. If the named target is within range, it becomes the spell's target even if you can't see it. If the named target isn't within range, the lance dissipates without effect.",
-				"The target must make an Intelligence saving throw. On a failed save, the target takes {@damage 7d6} psychic damage and is {@condition incapacitated} until the start of your next turn. On a successful save, the creature takes half as much damage and isn't {@condition incapacitated}."
+				"The target must make an Intelligence saving throw. On a failed save, the target takes {@damage 7d6} Psychic damage and is {@condition incapacitated} until the start of your next turn. On a successful save, the creature takes half as much damage and isn't {@condition incapacitated}."
 			],
 			"entriesHigherLevel": [
 				{
@@ -362,14 +362,14 @@
 				}
 			],
 			"entries": [
-				"A burst of cold energy emanates from you in a 30-foot cone. Each creature in that area must make a Constitution saving throw. On a failed save, a creature takes {@damage 3d8} cold damage and is hindered by ice formations for 1 minute, or until it or another creature within reach of it uses an action to break away the ice. A creature hindered by ice has its speed reduced to 0. On a successful save, a creature takes half as much damage and isn't hindered by ice."
+				"A burst of cold energy emanates from you in a 30-foot cone. Each creature in that area must make a Constitution saving throw. On a failed save, a creature takes {@damage 3d8} Cold damage and is hindered by ice formations for 1 minute, or until it or another creature within reach of it uses an action to break away the ice. A creature hindered by ice has its speed reduced to 0. On a successful save, a creature takes half as much damage and isn't hindered by ice."
 			],
 			"entriesHigherLevel": [
 				{
 					"type": "entries",
 					"name": "At Higher Levels",
 					"entries": [
-						"When you cast this spell using a spell slot of 3rd level or higher, increase the cold damage by {@scaledamage 3d8|2-9|1d8} for each slot level above 2nd."
+						"When you cast this spell using a spell slot of 3rd level or higher, increase the Cold damage by {@scaledamage 3d8|2-9|1d8} for each slot level above 2nd."
 					]
 				}
 			],

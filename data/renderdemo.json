@@ -657,7 +657,7 @@
 									{
 										"name": "Charge",
 										"entries": [
-											"If the unicorn moves at least 20 ft. straight toward a target and then hits it with a horn attack on the same turn, the target takes an extra 9 ({@dice 2d8}) piercing damage. If the target is a creature, it must succeed on a {@dc 15} Strength saving throw or be knocked prone."
+											"If the unicorn moves at least 20 ft. straight toward a target and then hits it with a horn attack on the same turn, the target takes an extra 9 ({@dice 2d8}) Piercing damage. If the target is a creature, it must succeed on a {@dc 15} Strength saving throw or be knocked prone."
 										]
 									},
 									{
@@ -683,13 +683,13 @@
 									{
 										"name": "Hooves",
 										"entries": [
-											"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. Hit: 11 ({@damage 2d6 + 4}) bludgeoning damage."
+											"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. Hit: 11 ({@damage 2d6 + 4}) Bludgeoning damage."
 										]
 									},
 									{
 										"name": "Horn",
 										"entries": [
-											"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. Hit: 8 ({@damage 1d8 + 4}) piercing damage."
+											"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. Hit: 8 ({@damage 1d8 + 4}) Piercing damage."
 										]
 									},
 									{
@@ -803,7 +803,7 @@
 								],
 								"source": "PHB",
 								"entries": [
-									"A bright streak flashes from your pointing finger to a point you choose within range and then blossoms with a low roar into an explosion of flame. Each creature in a 20-foot-radius sphere centered on that point must make a Dexterity saving throw. A target takes {@dice 8d6} fire damage on a failed save, or half as much damage on a successful one.",
+									"A bright streak flashes from your pointing finger to a point you choose within range and then blossoms with a low roar into an explosion of flame. Each creature in a 20-foot-radius sphere centered on that point must make a Dexterity saving throw. A target takes {@dice 8d6} Fire damage on a failed save, or half as much damage on a successful one.",
 									"The fire spreads around corners. It ignites flammable objects in the area that aren't being worn or carried."
 								],
 								"entriesHigherLevel": [

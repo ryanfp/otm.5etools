@@ -1422,7 +1422,7 @@
 						{
 							"min": 76,
 							"max": 80,
-							"result": "A beached whale, dead and bloated. If it takes any damage, it explodes, and each creature within 30 feet of it must make a {@dc 15} Dexterity saving throw, taking {@dice 5d6} bludgeoning damage on a failed save, or half as much damage on a successful one."
+							"result": "A beached whale, dead and bloated. If it takes any damage, it explodes, and each creature within 30 feet of it must make a {@dc 15} Dexterity saving throw, taking {@dice 5d6} Bludgeoning damage on a failed save, or half as much damage on a successful one."
 						},
 						{
 							"min": 81,

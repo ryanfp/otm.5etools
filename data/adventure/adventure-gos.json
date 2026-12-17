@@ -10558,7 +10558,7 @@
 												"A silver jug on the table contains wine and is worth 25 gp.",
 												"The chest is locked and can be opened by a character who succeeds on a {@dc 12} Dexterity check using thieves' tools. The key to the chest lies under a hammock; it can be noticed by someone who succeeds on {@dc 10} Wisdom ({@skill Perception}) check or by a character who closely examines the hammock.",
 												"The chest is also trapped with a poison needle. Noticing the trap requires a successful {@dc 12} Intelligence ({@skill Investigation}) check. A successful {@dc 12} Dexterity check is required to disarm the trap. Opening the chest without disarming the trap, or failing to disarm it, triggers the trap.",
-												"When triggered, the trap fires a small poisoned dart from the lock. Any creature standing in front of the lock is automatically struck by the needle, taking 1 piercing damage and 4 ({@dice 1d4 + 2}) poison damage.",
+												"When triggered, the trap fires a small poisoned dart from the lock. Any creature standing in front of the lock is automatically struck by the needle, taking 1 Piercing damage and 4 ({@dice 1d4 + 2}) Poison damage.",
 												"The chest contains ten electrum ingots worth 100 ep each. These ingots are another part of the payment for the consignment of weapons, to be handed over on completion of delivery."
 											]
 										}
@@ -10644,7 +10644,7 @@
 											"id": "15c",
 											"entries": [
 												"The chest under the couch is locked and can be opened by a character who succeeds on a {@dc 12} Dexterity check using thieves' tools. The chest is trapped with a swinging blade trap. Noticing the trap requires a successful {@dc 12} Intelligence ({@skill Investigation}) check. A successful {@dc 12} Dexterity check is required to disarm the trap. Opening the chest without disarming the trap, or failing to disarm it, triggers the trap.",
-												"When triggered, the trap swings a short scything blade from its bottom, threatening any creature within 5 feet of the front of the chest. Such creatures must make a {@dc 13} Dexterity saving throw, taking 7 ({@dice 2d6}) slashing damage on a failed save or half as much on a successful one.",
+												"When triggered, the trap swings a short scything blade from its bottom, threatening any creature within 5 feet of the front of the chest. Such creatures must make a {@dc 13} Dexterity saving throw, taking 7 ({@dice 2d6}) Slashing damage on a failed save or half as much on a successful one.",
 												"The chest contains ten electrum ingots worth 100 ep each. This is part of the payment made by the lizardfolk for the smuggled weapons in {@area area 15|170|x}."
 											]
 										}
@@ -14826,7 +14826,7 @@
 											"id": "1d9",
 											"entries": [
 												"The chest is locked and can be opened by the key found in area 18 or by a character who succeeds on a {@dc 12} Dexterity check using thieves' tools. The chest is trapped with a poison needle. Noticing the trap requires a successful {@dc 12} Intelligence ({@skill Investigation}) check. A successful {@dc 12} Dexterity check is required to disarm the trap. Opening the chest without disarming the trap, or failing to disarm it, triggers the trap.",
-												"When triggered, the trap fires a small poisoned dart from the lock. Any creature standing in front of the lock is automatically struck by the needle, taking 1 piercing damage and 4 ({@dice 1d4 + 2}) poison damage."
+												"When triggered, the trap fires a small poisoned dart from the lock. Any creature standing in front of the lock is automatically struck by the needle, taking 1 Piercing damage and 4 ({@dice 1d4 + 2}) Poison damage."
 											]
 										},
 										{
@@ -14889,7 +14889,7 @@
 											"id": "1e0",
 											"entries": [
 												"The chest is locked and can be opened by a character who makes a successful {@dc 12} Dexterity check using thieves' tools. The chest is trapped with a swinging blade trap. Noticing the trap requires a successful {@dc 12} Intelligence ({@skill Investigation}) check. A successful {@dc 12} Dexterity check is required to disarm the trap. Opening the chest without disarming the trap, or failing to disarm it, triggers the trap.",
-												"When the trap is triggered, a scything blade swings up, striking at any creature within 5 feet of the front of the chest. Affected creatures must make a {@dc 13} Dexterity saving throw, taking 7 ({@dice 2d6}) slashing damage on a failed save or half as much on a successful one."
+												"When the trap is triggered, a scything blade swings up, striking at any creature within 5 feet of the front of the chest. Affected creatures must make a {@dc 13} Dexterity saving throw, taking 7 ({@dice 2d6}) Slashing damage on a failed save or half as much on a successful one."
 											]
 										},
 										{
@@ -15050,7 +15050,7 @@
 											]
 										},
 										"The chest is trapped with a poison needle. Noticing the trap requires a successful {@dc 12} Intelligence ({@skill Investigation}) check. A successful {@dc 12} Dexterity check is required to disarm the trap. Opening the chest without disarming the trap, or failing to disarm it, triggers the trap.",
-										"When the trap is triggered, a small poisoned dart is ejected from the lock. Any creature standing in front of the lock is automatically struck by the needle, taking 1 piercing and 4 ({@dice 1d4 + 2}) poison damage.",
+										"When the trap is triggered, a small poisoned dart is ejected from the lock. Any creature standing in front of the lock is automatically struck by the needle, taking 1 piercing and 4 ({@dice 1d4 + 2}) Poison damage.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -16893,7 +16893,7 @@
 										},
 										"This area is unoccupied. The doors to fore and aft are not locked (but see {@area area 3|262|x}), and the ship's wheel turns easily and freely. A character who makes a successful {@dc 10} Intelligence check determines that the wheel is no longer connected to the ship's rudder, and it can't be used to steer the ship until the vessel undergoes extensive repairs.",
 										"The deck is marred in places by bloodstains, noticeable to someone who makes a successful {@dc 15} Wisdom ({@skill Perception}) check. A successful {@dc 10} Wisdom ({@skill Medicine}) check thereafter reveals that the stains are about three days old.",
-										"Through the grate set into the deck can be seen a ladder extending down to area 5, but the grate is rusted shut. It can be wrenched open with a successful {@dc 15} Strength ({@skill Athletics}) check or smashed apart (AC 15; 10 hit points; immunity to fire, poison, and psychic damage). Anyone who peers down into area 5 after the grate is removed and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check spots several fist-sized {@creature Spider||spiders} crawling along the walls of the passage below. The spiders immediately scuttle away from any noise or light."
+										"Through the grate set into the deck can be seen a ladder extending down to area 5, but the grate is rusted shut. It can be wrenched open with a successful {@dc 15} Strength ({@skill Athletics}) check or smashed apart (AC 15; 10 hit points; immunity to fire, poison, and Psychic damage). Anyone who peers down into area 5 after the grate is removed and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check spots several fist-sized {@creature Spider||spiders} crawling along the walls of the passage below. The spiders immediately scuttle away from any noise or light."
 									]
 								},
 								{
@@ -16938,7 +16938,7 @@
 									"page": 90,
 									"id": "262",
 									"entries": [
-										"The door into this room from the main deck is held shut by a thick mass of webbing behind it. It can be forced open with a successful {@dc 15} Strength ({@skill Athletics}) check or broken through (AC 15, 18 hit points, immunity to poison and psychic damage, resistance to piercing and slashing damage).",
+										"The door into this room from the main deck is held shut by a thick mass of webbing behind it. It can be forced open with a successful {@dc 15} Strength ({@skill Athletics}) check or broken through (AC 15, 18 hit points, immunity to poison and Psychic damage, resistance to piercing and Slashing damage).",
 										"Sheets of webbing fill this room, such that anything more than 10 feet from the entrance appears as little more than a vague shape. Hidden in the webs are a narrow staircase down and, near the bow, a table and four chairs.",
 										"The weathered furniture here is worthless, but the table is still covered with charts and maps.",
 										"A {@creature giant spider} and an {@creature ettercap} lurk near the ceiling above the table, completely hidden in webbing and shadow. They attack the first creature to examine the charts and maps, gaining surprise unless the creature has a passive Perception score of 17 or higher.",
@@ -17016,7 +17016,7 @@
 											]
 										},
 										"A character who watches the webbed bundles for a few moments and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check notices that they occasionally shudder and twitch in a way not caused by the motion of the {@i Emperor}. Within are four {@creature Maw Demon|MPMM|maw demons} (see {@adventure appendix C|GoS|11}), servitors drawn from the Abyss by the fiendish magic coursing through the webs here. Krell and the other cultists spent many hours here sanctifying the webs and offering rites to Lolth, and the goddess has rewarded them with these servitors. Krell has yet to free them, because he worries he is not currently strong enough to command them.",
-										"Each cocoon can be torn open with a successful {@dc 12} Strength ({@skill Athletics}) check, or it can be attacked (AC 10; 10 hit points; immunity to bludgeoning, poison, and psychic damage). When the first demon is set loose, the others become agitated and can use an action to tear their way out of the webbing.",
+										"Each cocoon can be torn open with a successful {@dc 12} Strength ({@skill Athletics}) check, or it can be attacked (AC 10; 10 hit points; immunity to bludgeoning, poison, and Psychic damage). When the first demon is set loose, the others become agitated and can use an action to tear their way out of the webbing.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -17139,7 +17139,7 @@
 									"page": 92,
 									"id": "276",
 									"entries": [
-										"The door here is damaged and held shut by rusty iron spikes. It must be forced open with a successful {@dc 15} Strength ({@skill Athletics}) check or chopped apart (AC 15, 12 hit points, immunity to psychic and poison damage).",
+										"The door here is damaged and held shut by rusty iron spikes. It must be forced open with a successful {@dc 15} Strength ({@skill Athletics}) check or chopped apart (AC 15, 12 hit points, immunity to psychic and Poison damage).",
 										{
 											"type": "insetReadaloud",
 											"id": "277",
@@ -17243,8 +17243,8 @@
 									"id": "281",
 									"entries": [
 										"The octopus batters the ship, trying to smash holes and tearing away at any creatures it touches. The tentacles strike quickly, spearing through sides of the ship. Only luck can save the characters from being hit by them.",
-										"At the start of each character's turn, that player makes a {@dc 10} Dexterity saving throw. On a failed save, that character takes 7 ({@dice 2d6}) bludgeoning damage from the tentacles' frantic thrashing.",
-										"This effect also applies to the monsters aboard the ship. To keep things simple, rather than roll saving throws for them assume they take 3 ({@dice 1d6}) bludgeoning damage at the start of their turns."
+										"At the start of each character's turn, that player makes a {@dc 10} Dexterity saving throw. On a failed save, that character takes 7 ({@dice 2d6}) Bludgeoning damage from the tentacles' frantic thrashing.",
+										"This effect also applies to the monsters aboard the ship. To keep things simple, rather than roll saving throws for them assume they take 3 ({@dice 1d6}) Bludgeoning damage at the start of their turns."
 									]
 								},
 								{
@@ -17823,7 +17823,7 @@
 											"page": 100,
 											"id": "2ab",
 											"entries": [
-												"If the characters try to circumvent the Skull Dunes altogether by scaling the cliffs, they find plenty of natural footholds and handholds that climbers can use when making their ascent. The danger comes from the slick mixture of water and algae coating the face of the cliff. The top of the cliffs is 45 feet from the water. Climbing a 15-foot section of the cliff requires a successful {@dc 12} Strength ({@skill Athletics}) check; a failed check means a creature falls into the jagged rocks along the shore, taking falling damage as normal, and additional slashing damage from the sharp rocks equal to the falling damage.",
+												"If the characters try to circumvent the Skull Dunes altogether by scaling the cliffs, they find plenty of natural footholds and handholds that climbers can use when making their ascent. The danger comes from the slick mixture of water and algae coating the face of the cliff. The top of the cliffs is 45 feet from the water. Climbing a 15-foot section of the cliff requires a successful {@dc 12} Strength ({@skill Athletics}) check; a failed check means a creature falls into the jagged rocks along the shore, taking falling damage as normal, and additional Slashing damage from the sharp rocks equal to the falling damage.",
 												{
 													"type": "image",
 													"href": {
@@ -19133,7 +19133,7 @@
 									"id": "2db",
 									"entries": [
 										"A wire stretches across the floor at ankle height. A character who has a passive {@skill Perception} score of 16 or higher notices the trip wire and the stone block in the ceiling above it that is poised to fall when it is triggered. A character who searches carefully and who makes a successful {@dc 14} Wisdom ({@skill Perception}) check also finds the trap. A character can disarm the trap by making a successful {@dc 12} Dexterity check using thieves' tools.",
-										"The trap triggers if a character walks through the trip wire, or if an attempt to disarm it fails. When the trap triggers, the ceiling stone falls onto the creature. That creature must make a successful {@dc 14} Dexterity saving throw or take 18 ({@dice 4d8}) bludgeoning damage."
+										"The trap triggers if a character walks through the trip wire, or if an attempt to disarm it fails. When the trap triggers, the ceiling stone falls onto the creature. That creature must make a successful {@dc 14} Dexterity saving throw or take 18 ({@dice 4d8}) Bludgeoning damage."
 									]
 								},
 								{
@@ -19142,7 +19142,7 @@
 									"page": 107,
 									"id": "2dc",
 									"entries": [
-										"The builders placed several open pits throughout the Winding Way, each measuring 6 feet by 6 feet and with a depth of 10 feet. Covering each pit is an illusory section of floor ({@spell major image} cast at 6th level). A character who has a passive {@skill Perception} score of 19 or higher notices the illusory floor shimmering slightly. A creature that falls into the pit takes 22 ({@dice 4d10}) acid damage from the pool of corrosive slime at the bottom. A character who remains in the pit at the end of their turn takes this damage again. A character must make a successful {@dc 10} Strength ({@skill Athletics}) check to climb out of the pit because of the slick slime and moss growing on its sides."
+										"The builders placed several open pits throughout the Winding Way, each measuring 6 feet by 6 feet and with a depth of 10 feet. Covering each pit is an illusory section of floor ({@spell major image} cast at 6th level). A character who has a passive {@skill Perception} score of 19 or higher notices the illusory floor shimmering slightly. A creature that falls into the pit takes 22 ({@dice 4d10}) Acid damage from the pool of corrosive slime at the bottom. A character who remains in the pit at the end of their turn takes this damage again. A character must make a successful {@dc 10} Strength ({@skill Athletics}) check to climb out of the pit because of the slick slime and moss growing on its sides."
 									]
 								},
 								{
@@ -19152,7 +19152,7 @@
 									"id": "2dd",
 									"entries": [
 										"Each of these pits, measuring 6 feet by 6 feet and with a depth of 10 feet, has long wooden spikes affixed to the bottom. The opening is covered by a wooden trapdoor painted to blend into the stone of the tunnel. A character who has a passive Perception score of 16 or higher notices the trapdoor. A character who is searching carefully and who makes a successful {@dc 14} Wisdom ({@skill Perception}) check also finds the trapdoor.",
-										"The trapdoor opens when a weight greater than 50 pounds is placed on it. Any creatures on the trapdoor when it opens fall into the pit, taking 3 ({@dice 1d6}) bludgeoning damage from the fall and 9 ({@dice 2d8}) piercing damage from the spikes. A character must make a successful {@dc 10} Strength ({@skill Athletics}) check to climb out of the pit because of the slick slime and moss growing on its sides."
+										"The trapdoor opens when a weight greater than 50 pounds is placed on it. Any creatures on the trapdoor when it opens fall into the pit, taking 3 ({@dice 1d6}) Bludgeoning damage from the fall and 9 ({@dice 2d8}) Piercing damage from the spikes. A character must make a successful {@dc 10} Strength ({@skill Athletics}) check to climb out of the pit because of the slick slime and moss growing on its sides."
 									]
 								},
 								{
@@ -19162,7 +19162,7 @@
 									"id": "2de",
 									"entries": [
 										"A false door is installed in the wall in these locations. The handle of the door is connected to a hidden wire that releases a large stone above the door onto anyone who tries to open it. A character who has a passive {@skill Perception} score of 16 or higher notices the wire. A character who is searching carefully and who makes a successful {@dc 14} Wisdom ({@skill Perception}) check also finds the wire. A character can disarm the trap by making a successful {@dc 12} Dexterity check using thieves' tools.",
-										"The trap triggers if a character tries to open the door, or if an attempt to disarm it fails. When the trap triggers, a large stone falls onto the creature standing next to the door. That creature must make a successful {@dc 14} Dexterity saving throw or take 36 ({@dice 8d8}) bludgeoning damage."
+										"The trap triggers if a character tries to open the door, or if an attempt to disarm it fails. When the trap triggers, a large stone falls onto the creature standing next to the door. That creature must make a successful {@dc 14} Dexterity saving throw or take 36 ({@dice 8d8}) Bludgeoning damage."
 									]
 								},
 								{
@@ -19171,7 +19171,7 @@
 									"page": 108,
 									"id": "2df",
 									"entries": [
-										"A loaded ballista is trained on the doorway, and it fires on anyone who opens the door. The ballista makes an attack ({@hit 6} bonus to hit) with advantage against that individual. The attack deals 16 ({@dice 3d10}) piercing damage on a hit.",
+										"A loaded ballista is trained on the doorway, and it fires on anyone who opens the door. The ballista makes an attack ({@hit 6} bonus to hit) with advantage against that individual. The attack deals 16 ({@dice 3d10}) Piercing damage on a hit.",
 										{
 											"type": "image",
 											"href": {
@@ -19228,7 +19228,7 @@
 									"id": "2e4",
 									"entries": [
 										"The door leading to this room is trapped with a vial of poisonous gas hidden above the door. A thin wire connects it to the latch of the door. A character who has a passive {@skill Perception} score of 16 or higher notices the wire. A character who is searching carefully and who makes a successful {@dc 14} Wisdom ({@skill Perception}) check also finds the trap. A character can disarm the trap by making a successful {@dc 12} Dexterity check using thieves' tools.",
-										"The trap triggers if a character opens the door, or if an attempt to disarm it fails. When the trap triggers, a vial of poisonous gas falls to the floor and releases gas in a 10-foot-by-10-foot area. Creatures caught in the gas's area must make a {@dc 14} Constitution saving throw, taking 9 ({@dice 2d8}) poison damage on a failed save or half as much on a successful one. Creatures that fail this saving throw are {@condition poisoned} for 1 minute.",
+										"The trap triggers if a character opens the door, or if an attempt to disarm it fails. When the trap triggers, a vial of poisonous gas falls to the floor and releases gas in a 10-foot-by-10-foot area. Creatures caught in the gas's area must make a {@dc 14} Constitution saving throw, taking 9 ({@dice 2d8}) Poison damage on a failed save or half as much on a successful one. Creatures that fail this saving throw are {@condition poisoned} for 1 minute.",
 										"When the party enters the room, read:",
 										{
 											"type": "insetReadaloud",
@@ -19245,7 +19245,7 @@
 											"id": "2e6",
 											"entries": [
 												"The strongbox is locked and trapped. A character who studies the chest carefully before trying to open it and who makes a successful {@dc 16} Intelligence ({@skill Investigation}) check finds the trap. A character can disarm the trap by making a successful {@dc 12} Dexterity check using thieves' tools. A character who makes a successful {@dc 12} Dexterity check using thieves' tools can open the strongbox, whether or not the trap is disarmed.",
-												"The trap triggers if it is not disarmed before the strongbox is opened or if an attempt to disarm it fails. When the trap triggers, a poisoned needle fires out. A creature standing in front of the chest's locking mechanism when the needle fires must make a {@dc 14} Dexterity saving throw or take 18 ({@dice 4d8}) poison damage.",
+												"The trap triggers if it is not disarmed before the strongbox is opened or if an attempt to disarm it fails. When the trap triggers, a poisoned needle fires out. A creature standing in front of the chest's locking mechanism when the needle fires must make a {@dc 14} Dexterity saving throw or take 18 ({@dice 4d8}) Poison damage.",
 												"The strongbox contains nothing but old rags, bits of metal, and a small piece of paper with the message: \"Dear thief: A lot of work for nothing, wasn't it?\"",
 												"A character who has a passive {@skill Perception} score of 16 or higher notices the secret door behind the strongbox. A character who searches the room carefully and who makes a successful {@dc 16} Wisdom ({@skill Perception}) check also finds the door."
 											]
@@ -20822,7 +20822,7 @@
 											"id": "315",
 											"entries": [
 												"A large net trap is installed in the ceiling of the corridor leading from area 1 to the gate that blocks entry into area 2. The net falls when a creature in area 2 releases the rope that holds it in place. The net can easily be spotted by anyone who looks toward the ceiling.",
-												"When a creature releases the net, a 10-foot-square net falls from the ceiling, covering the area in front of the gate in area 1. Each creature standing under the net as it falls must make a successful {@dc 16} Dexterity saving throw or be {@condition restrained}. A creature must make a successful {@dc 14} Strength check to free itself or another creature from the net. If the net takes 30 slashing damage, it is destroyed and all creatures {@condition restrained} by it are freed."
+												"When a creature releases the net, a 10-foot-square net falls from the ceiling, covering the area in front of the gate in area 1. Each creature standing under the net as it falls must make a successful {@dc 16} Dexterity saving throw or be {@condition restrained}. A creature must make a successful {@dc 14} Strength check to free itself or another creature from the net. If the net takes 30 Slashing damage, it is destroyed and all creatures {@condition restrained} by it are freed."
 											]
 										}
 									]
@@ -21230,7 +21230,7 @@
 											]
 										},
 										"A character who makes a successful {@dc 16} Wisdom ({@skill Perception}) check finds the secret door to room 18. The door is protected by a {@spell glyph of warding} spell.",
-										"The glyph can be spotted by a character who makes a successful {@dc 15} Intelligence ({@skill Investigation}) check while studying the door. The glyph triggers if the door is opened before the glyph is dispelled. If that happens, all creatures within 20 feet of the door must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 5d8}) cold damage on a failed save, or half as much on a successful one."
+										"The glyph can be spotted by a character who makes a successful {@dc 15} Intelligence ({@skill Investigation}) check while studying the door. The glyph triggers if the door is opened before the glyph is dispelled. If that happens, all creatures within 20 feet of the door must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 5d8}) Cold damage on a failed save, or half as much on a successful one."
 									]
 								},
 								{
@@ -21255,7 +21255,7 @@
 											"page": 121,
 											"id": "344",
 											"entries": [
-												"The locked coffer can be opened by a character who makes a successful {@dc 14} Dexterity check using thieves' tools. It is also trapped with a thrusting blade trap. Noticing the trap requires a successful {@dc 14} Intelligence ({@skill Investigation}) check. A successful {@dc 15} Dexterity check is required to disarm the trap. Opening the coffer without disarming the trap, or failing to disarm it, triggers the trap. Once triggered, a short blade thrusts from the coffer, stabbing any creature next to the coffer's lock. The creature must make a successful {@dc 14} Dexterity saving throw or take 9 ({@dice 2d8}) piercing damage."
+												"The locked coffer can be opened by a character who makes a successful {@dc 14} Dexterity check using thieves' tools. It is also trapped with a thrusting blade trap. Noticing the trap requires a successful {@dc 14} Intelligence ({@skill Investigation}) check. A successful {@dc 15} Dexterity check is required to disarm the trap. Opening the coffer without disarming the trap, or failing to disarm it, triggers the trap. Once triggered, a short blade thrusts from the coffer, stabbing any creature next to the coffer's lock. The creature must make a successful {@dc 14} Dexterity saving throw or take 9 ({@dice 2d8}) Piercing damage."
 											]
 										},
 										{
@@ -22775,7 +22775,7 @@
 											"id": "37e",
 											"entries": [
 												"A character who examines the table and makes a successful {@dc 14} Wisdom ({@skill Perception}) check discovers a secret compartment in its underside. The compartment is locked and can be opened by a character who makes a successful {@dc 14} Dexterity check using thieves' tools. The compartment is trapped with a thrusting blade trap. Noticing the trap requires a successful {@dc 14} Intelligence ({@skill Investigation}) check. A successful {@dc 15} Dexterity check is required to disarm the trap. Opening the coffer without disarming the trap, or failing to disarm it, triggers the trap.",
-												"When the trap is triggered, a short blade thrusts from the coffer, stabbing any creature next to the coffer's lock. The creature must make a successful {@dc 14} Dexterity saving throw or take 9 ({@dice 2d8}) piercing damage."
+												"When the trap is triggered, a short blade thrusts from the coffer, stabbing any creature next to the coffer's lock. The creature must make a successful {@dc 14} Dexterity saving throw or take 9 ({@dice 2d8}) Piercing damage."
 											]
 										},
 										{
@@ -22896,7 +22896,7 @@
 											"id": "389",
 											"entries": [
 												"The coffer is locked and can be opened by a character who makes a successful {@dc 17} Dexterity check using thieves' tools. It is also trapped with a thrusting blade trap. Noticing the trap requires a successful {@dc 14} Intelligence ({@skill Investigation}) check. A successful {@dc 15} Dexterity check is required to disarm the trap. Opening the coffer without disarming the trap, or failing to disarm it, triggers the trap.",
-												"When the trap is triggered, a short blade thrusts from the coffer, stabbing any creature next to the coffer's lock. The creature must make a successful {@dc 14} Dexterity saving throw or take 9 ({@dice 2d8}) piercing damage.",
+												"When the trap is triggered, a short blade thrusts from the coffer, stabbing any creature next to the coffer's lock. The creature must make a successful {@dc 14} Dexterity saving throw or take 9 ({@dice 2d8}) Piercing damage.",
 												"The coffer contains fourteen precious items worn by the sahuagin priestesses during their most important and holy festivals:",
 												{
 													"type": "list",
@@ -23182,7 +23182,7 @@
 											"id": "3a6",
 											"entries": [
 												"The coffer has a keyhole meant to trick would-be thieves. There is no lock behind the keyhole\u2014the actual locking mechanism is a slot hidden under the lid of the coffer. This slot cannot be opened by using thieves' tools. A character who succeeds on a {@dc 16} Intelligence ({@skill Investigation}) check notices the slot and realizes that the coffer is trapped. The trap can be disarmed by a character who makes a successful {@dc 16} Dexterity check using thieves' tools. Also, sliding the medallion found in area 46 into the slot disarms the trap and opens the coffer.",
-												"Attempting to pick the keyhole or opening the chest without disarming the trap triggers the trap. If the trap is triggered, a large blade swings out, slicing anyone within 5 feet of the coffer. Creatures caught in the blade's path must make a successful {@dc 16} Dexterity saving throw, taking 18 ({@dice 4d8}) slashing damage on a failed save or half the damage on a successful one.",
+												"Attempting to pick the keyhole or opening the chest without disarming the trap triggers the trap. If the trap is triggered, a large blade swings out, slicing anyone within 5 feet of the coffer. Creatures caught in the blade's path must make a successful {@dc 16} Dexterity saving throw, taking 18 ({@dice 4d8}) Slashing damage on a failed save or half the damage on a successful one.",
 												"The coffer contains the following items:",
 												{
 													"type": "list",
@@ -24224,7 +24224,7 @@
 											]
 										},
 										"The threshold of the chamber at the south end of the passage is trapped with a {@spell glyph of warding} spell.",
-										"The glyph can be spotted by a character who makes a successful {@dc 15} Intelligence ({@skill Investigation}) check while examining the floor in this area. The glyph is triggered if any creature passes from the corridor into the chamber. If that occurs, each creature within 20 feet of the glyph must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 5d8}) cold damage on a failed save, or half as much on a successful one.",
+										"The glyph can be spotted by a character who makes a successful {@dc 15} Intelligence ({@skill Investigation}) check while examining the floor in this area. The glyph is triggered if any creature passes from the corridor into the chamber. If that occurs, each creature within 20 feet of the glyph must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 5d8}) Cold damage on a failed save, or half as much on a successful one.",
 										{
 											"type": "entries",
 											"name": "Coffer",
@@ -24233,7 +24233,7 @@
 											"entries": [
 												"The coffer is locked; the key to open it is carried by Baron Kepmak in area 42. It can be opened by a character who makes a successful {@dc 14} Dexterity check using thieves' tools.",
 												"The coffer is also trapped. A character who searches the coffer and makes a successful {@dc 14} Intelligence ({@skill Investigation}) check discovers the trap. A character who makes a successful {@dc 15} Dexterity check using thieves' tools can disarm the trap. The trap is triggered if a character fails to disarm it, or if the coffer is opened without first disarming the trap.",
-												"When the trap is triggered, a stone slab springs out of the ceiling in the passage, knocking the secret door closed (and with sufficient force to break the tridents if they are being used to support the secret door). Any creatures standing near the door must make a successful {@dc 14} Dexterity saving throw or take 18 ({@dice 4d8}) bludgeoning damage from the door as it closes."
+												"When the trap is triggered, a stone slab springs out of the ceiling in the passage, knocking the secret door closed (and with sufficient force to break the tridents if they are being used to support the secret door). Any creatures standing near the door must make a successful {@dc 14} Dexterity saving throw or take 18 ({@dice 4d8}) Bludgeoning damage from the door as it closes."
 											]
 										},
 										{
@@ -24464,7 +24464,7 @@
 											"id": "3db",
 											"entries": [
 												"Installed in the ceiling of the short corridor leading south from area 58 to area 60 is a large net trap. The net falls when a creature in area 58 releases the rope holding it in place. The net is not hidden.",
-												"When a creature releases the net, a 10-foot-by-20-foot net falls from the ceiling. Each creature standing under the net as it falls must make a successful {@dc 16} Dexterity saving throw or be {@condition restrained} by the net. A creature trying to free itself or another creature from the net must make a successful {@dc 14} Strength check. If the net takes 30 slashing damage, it is destroyed, and all creatures {@condition restrained} by it are freed."
+												"When a creature releases the net, a 10-foot-by-20-foot net falls from the ceiling. Each creature standing under the net as it falls must make a successful {@dc 16} Dexterity saving throw or be {@condition restrained} by the net. A creature trying to free itself or another creature from the net must make a successful {@dc 14} Strength check. If the net takes 30 Slashing damage, it is destroyed, and all creatures {@condition restrained} by it are freed."
 											]
 										}
 									]
@@ -24493,7 +24493,7 @@
 											"id": "3de",
 											"entries": [
 												"Installed in the ceiling of the short corridor leading south from area 59 to area 60 is a large net trap. The net falls when a creature in area 59 releases the rope holding it in place. The net is not hidden.",
-												"When a creature releases the net, a 10-foot-by-20-foot net falls from the ceiling. Each creature standing under the net as it falls must make a successful {@dc 16} Dexterity saving throw or be {@condition restrained} by the net. A creature trying to free itself or another creature from the net must make a successful {@dc 14} Strength check. If the net takes 30 slashing damage, it is destroyed, and all creatures {@condition restrained} by it are freed."
+												"When a creature releases the net, a 10-foot-by-20-foot net falls from the ceiling. Each creature standing under the net as it falls must make a successful {@dc 16} Dexterity saving throw or be {@condition restrained} by the net. A creature trying to free itself or another creature from the net must make a successful {@dc 14} Strength check. If the net takes 30 Slashing damage, it is destroyed, and all creatures {@condition restrained} by it are freed."
 											]
 										}
 									]
@@ -25184,7 +25184,7 @@
 							"id": "411",
 							"entries": [
 								"Unless otherwise noted, the walls of the hermitage are made of mortared masonry. The interior ceilings are 10 feet high, and the floors are paved with flagstones. The roof is covered in slate tiles except in places where those tiles have fallen or broken, and those areas have been subsequently repaired and replaced with thatch.",
-								"The wooden doors in the hermitage are usually unlocked. A locked door can be bashed open with a successful {@dc 12} Strength ({@skill Athletics}) check, or smashed through (AC 15, 18 hit points, immunity to poison and psychic damage)."
+								"The wooden doors in the hermitage are usually unlocked. A locked door can be bashed open with a successful {@dc 12} Strength ({@skill Athletics}) check, or smashed through (AC 15, 18 hit points, immunity to poison and Psychic damage)."
 							]
 						},
 						{
@@ -28014,7 +28014,7 @@
 											"id": "46a",
 											"entries": [
 												"The hermits initially remained hidden for fear that the silence above was a ploy by the lurking undead to draw them from their hiding place. But it quickly became obvious that the wounds Morley and Barret suffered have caused a horrible disease.",
-												"Both Barret and Morley have contracted the disease called bluerot from the drowned ones (see {@adventure appendix C|GoS|11}). Barret is very ill and has lost 4 points of Constitution and Charisma from the disease. Unless he is cured, one hour after the characters discover him, Barret must succeed on a {@dc 12} Constitution saving throw or take 18 ({@dice 4d8}) necrotic damage. A failed save likely kills him.",
+												"Both Barret and Morley have contracted the disease called bluerot from the drowned ones (see {@adventure appendix C|GoS|11}). Barret is very ill and has lost 4 points of Constitution and Charisma from the disease. Unless he is cured, one hour after the characters discover him, Barret must succeed on a {@dc 12} Constitution saving throw or take 18 ({@dice 4d8}) Necrotic damage. A failed save likely kills him.",
 												"Morley fared better and has lost only 1 point of Constitution and Charisma. He must make his first {@dc 12} Constitution saving throw against the disease in roughly 20 hours. This means that he is alive for the drowned ones' second assault."
 											]
 										},
@@ -28132,7 +28132,7 @@
 									"entries": [
 										"There are five entrances into the hermitage\u2014the double doors at the front ({@area area 4|421|x}), two doors at the back of the fortress ({@area areas 11|43b|x} and {@area 12|43e}), the door leading in from the rampart ({@area area 17|451|x}), and the watchtower door ({@area area 21|45b|x}).",
 										"Enough wood and nails can be found inside the hermitage to reinforce all the doors. The main obstacle is time. It takes a character 1 hour to gather the required materials and reinforce one door. The time is cut in half if another character (including one of the survivors) helps.",
-										"A reinforced door cannot be broken through with a Strength check, but must be battered down (AC 15, 30 hit points, immunity to poison and psychic damage). This fact helps slow the undead, since they are forced to fight their way through doors."
+										"A reinforced door cannot be broken through with a Strength check, but must be battered down (AC 15, 30 hit points, immunity to poison and Psychic damage). This fact helps slow the undead, since they are forced to fight their way through doors."
 									]
 								},
 								{
@@ -28418,7 +28418,7 @@
 									"id": "48c",
 									"entries": [
 										"The evil energy seeping from the rift has suffused a 300-foot-radius hemisphere with magic similar to that of a {@spell hallow} spell. The effect acts as a spell cast at 9th level, and it requires a successful {@dc 19} check to be neutralized using {@spell dispel magic}. If the effect is dispelled, it returns in 24 hours.",
-										"While the effect is active, celestials cannot enter the area. Each time another sort of non-undead creature enters the area, it must make a {@dc 16} Constitution saving throw, taking 18 ({@dice 4d8}) cold damage on a failed save, or half as much damage on a successful one. The creature must also make a {@dc 16} Charisma saving throw when it enters the area, gaining vulnerability to necrotic damage on a failed save. This vulnerability ends when the creature leaves the area."
+										"While the effect is active, celestials cannot enter the area. Each time another sort of non-undead creature enters the area, it must make a {@dc 16} Constitution saving throw, taking 18 ({@dice 4d8}) Cold damage on a failed save, or half as much damage on a successful one. The creature must also make a {@dc 16} Charisma saving throw when it enters the area, gaining vulnerability to Necrotic damage on a failed save. This vulnerability ends when the creature leaves the area."
 									]
 								},
 								{
@@ -30120,9 +30120,9 @@
 											"page": 174,
 											"id": "4d5",
 											"entries": [
-												"The alchemical contents of the crates make the warehouse a risky place to have a fight. At the end of each round in which weapon damage or the movement of combatants might accidentally disturb a pile of crates, or if any effect deals damage in an area other than necrotic, poison, or psychic damage, there's a {@chance 20} chance that a nearby crate explodes, setting off a chain reaction that engulfs the entire warehouse in flames. The initial explosion deals 28 ({@dice 8d6}) fire damage to each creature in the warehouse, or half damage to creatures that succeed on a {@dc 15} Dexterity saving throw.",
-												"Every creature that starts its turn in the burning warehouse takes 3 ({@dice 1d6}) fire damage. Additionally, the upper floors of the warehouse collapse {@dice 2d4} rounds after the fire starts. Each creature in the warehouse when it collapses takes 14 ({@dice 4d6}) fire damage and must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes an additional 28 ({@dice 8d6}) bludgeoning damage and is {@condition restrained} beneath the rubble. On a successful save, the creature takes half the bludgeoning damage and is not {@condition restrained}.",
-												"The collapse makes the entire area of the warehouse {@quickref difficult terrain||3}, and each creature that starts its turn in the warehouse thereafter takes 7 ({@dice 2d6}) fire damage. A {@condition restrained} creature can escape by using an action and succeeding on a {@dc 15} Strength or Dexterity check, or can be pulled free by another creature within 5 feet that uses an action and succeeds on a {@dc 15} Strength check.",
+												"The alchemical contents of the crates make the warehouse a risky place to have a fight. At the end of each round in which weapon damage or the movement of combatants might accidentally disturb a pile of crates, or if any effect deals damage in an area other than necrotic, poison, or Psychic damage, there's a {@chance 20} chance that a nearby crate explodes, setting off a chain reaction that engulfs the entire warehouse in flames. The initial explosion deals 28 ({@dice 8d6}) Fire damage to each creature in the warehouse, or half damage to creatures that succeed on a {@dc 15} Dexterity saving throw.",
+												"Every creature that starts its turn in the burning warehouse takes 3 ({@dice 1d6}) Fire damage. Additionally, the upper floors of the warehouse collapse {@dice 2d4} rounds after the fire starts. Each creature in the warehouse when it collapses takes 14 ({@dice 4d6}) Fire damage and must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes an additional 28 ({@dice 8d6}) Bludgeoning damage and is {@condition restrained} beneath the rubble. On a successful save, the creature takes half the Bludgeoning damage and is not {@condition restrained}.",
+												"The collapse makes the entire area of the warehouse {@quickref difficult terrain||3}, and each creature that starts its turn in the warehouse thereafter takes 7 ({@dice 2d6}) Fire damage. A {@condition restrained} creature can escape by using an action and succeeding on a {@dc 15} Strength or Dexterity check, or can be pulled free by another creature within 5 feet that uses an action and succeeds on a {@dc 15} Strength check.",
 												"If the warehouse catches fire, a huge crowd gathers to help put out the flames before they spread to nearby buildings. This firefighting effort takes up to an hour, so it won't help characters who were trapped in the blaze. The crane holding Dory's home aloft is made mostly of metal, so it doesn't collapse in the fire. Dory's minions aboard the ship prevent the fire from spreading to it. Then they spend the next several days repairing the crane, clearing rubble, and installing rickety ladders to replace the stairs, while Dory devotes himself to plotting revenge on whoever he suspects of burning down his warehouse."
 											]
 										},
@@ -30205,7 +30205,7 @@
 												"A narrow, rotting walkway with missing boards and no railing surrounds the rusting bulk of this ancient crane. The hull of the ship dangles from the crane's arm, fifty feet above the broad mud pool below. A wooden trough connects the ship to a nearby water tower, and a crude bridge suspended between the crane and the ship's deck promises a treacherous climb. Steam rises from the hulk, and rivulets of water spill out from between the planks of the hull, raining down to the mud below."
 											]
 										},
-										"The walkway around the crane is rickety but is more solid than it looks. The real danger on the walkway and the bridge comes from their uneven surface and the lack of a railing. A character who moves no more than 10 feet per turn and devotes all their attention to watching where they place their feet is in no danger while moving through this area. But a character who moves more quickly or who performs any other action in addition to moving must succeed on a {@dc 13} Dexterity saving throw or fall {@condition prone}. If the saving throw fails by more than 5, the character slips and falls 60 feet. The fall deals only 10 ({@dice 3d6}) bludgeoning damage because of the soft, deep mud below, but the mud is contaminated. Anyone who falls in must also succeed on a {@dc 11} Constitution saving throw or contract {@disease sewer plague} (see \"{@book Diseases|DMG|8|Diseases}\" in chapter 8 of the {@book Dungeon Master's Guide|DMG}).",
+										"The walkway around the crane is rickety but is more solid than it looks. The real danger on the walkway and the bridge comes from their uneven surface and the lack of a railing. A character who moves no more than 10 feet per turn and devotes all their attention to watching where they place their feet is in no danger while moving through this area. But a character who moves more quickly or who performs any other action in addition to moving must succeed on a {@dc 13} Dexterity saving throw or fall {@condition prone}. If the saving throw fails by more than 5, the character slips and falls 60 feet. The fall deals only 10 ({@dice 3d6}) Bludgeoning damage because of the soft, deep mud below, but the mud is contaminated. Anyone who falls in must also succeed on a {@dc 11} Constitution saving throw or contract {@disease sewer plague} (see \"{@book Diseases|DMG|8|Diseases}\" in chapter 8 of the {@book Dungeon Master's Guide|DMG}).",
 										"The crane's gears and controls are heavily rusted and frozen in place.",
 										"Three {@creature skum|GoS} (see {@adventure appendix C|GoS|11} and the \"Skum\" sidebar) hidden inside the crane's shed stand guard over this area. They confront anyone who tries to cross the footbridge to the ship, simultaneously calling out to alert the ship's occupants. These skum are intimately familiar with the walkway and the precarious bridge, so they can move and act normally with no risk of falling. If they can, they try to push intruders off the walkway rather than fight them."
 									]
@@ -30250,7 +30250,7 @@
 											"page": 177,
 											"id": "4e2",
 											"entries": [
-												"The water in areas {@dice D7}, {@dice D8}, and {@dice D9} isn't boiling, but it is uncomfortably hot and exceedingly foul. Any creature that starts its turn in the steaming water takes 1 fire damage and is {@condition poisoned} until the start of its next turn. (The creatures that serve Dory spend all their time in the water and have become immune to it.)"
+												"The water in areas {@dice D7}, {@dice D8}, and {@dice D9} isn't boiling, but it is uncomfortably hot and exceedingly foul. Any creature that starts its turn in the steaming water takes 1 Fire damage and is {@condition poisoned} until the start of its next turn. (The creatures that serve Dory spend all their time in the water and have become immune to it.)"
 											]
 										}
 									]
@@ -31140,7 +31140,7 @@
 											]
 										},
 										"This area is used by cult members as a gathering point before they stage their ceremonies inside the temple. A flight of rickety steps half hidden behind detritus leads up to the ship's prow (area T3).",
-										"Unless a meeting is taking place, the heavy doors into area T4 are locked. They can be finessed open with a successful {@dc 15} Dexterity check using thieves' tools, forced open with a successful {@dc 20} Strength ({@skill Athletics}) check, or broken down by physical damage (AC 15, 25 hit points, immunity to psychic and poison damage, resistance to piercing and slashing damage). If the characters manage to get to this point without attracting the notice of the skum in area T3, those guards are alerted by any noise at the doors."
+										"Unless a meeting is taking place, the heavy doors into area T4 are locked. They can be finessed open with a successful {@dc 15} Dexterity check using thieves' tools, forced open with a successful {@dc 20} Strength ({@skill Athletics}) check, or broken down by physical damage (AC 15, 25 hit points, immunity to psychic and Poison damage, resistance to piercing and Slashing damage). If the characters manage to get to this point without attracting the notice of the skum in area T3, those guards are alerted by any noise at the doors."
 									]
 								},
 								{
@@ -31227,7 +31227,7 @@
 										"The stairs descend 20 feet into a completely submerged chamber that's 20 feet square. Water fills the staircase to within a foot of the top of the stairs. A 10-foot-wide tunnel (not shown on the map) extends from the west side of the chamber, leading eventually to the kraken's hiding place at Landgrave's Folly (see the \"{@area Mysterious Tunnel|4ff|x}\" section below).",
 										"Several hours before the characters' arrival at the temple, Sgothgah fled here from Landgrave's Folly after losing a battle against two hostile aboleths from the Endless Nadir. It intends to rest here while it plots its retaliation.",
 										"The {@creature aboleth} lurks at the base of the stairs (just outside the map), but it is aware of intruders as soon as they enter area T5. If the four chuuls in area T4 haven't sprung their attack yet, it waits for them to do so before joining in.",
-										"While remaining hidden, Sgothgah uses its lair action to cast {@spell phantasmal force} to make it appear to the characters that the dead shark has reanimated and is swimming through the air to attack them. Until one of the characters detects the illusion, pretend to use the statistics of a {@creature giant shark} for the creature, but its attacks always hit and deal 3 ({@dice 1d6}) psychic damage. Even though the illusory shark doesn't actually take damage, the characters' attacks appear to injure it.",
+										"While remaining hidden, Sgothgah uses its lair action to cast {@spell phantasmal force} to make it appear to the characters that the dead shark has reanimated and is swimming through the air to attack them. Until one of the characters detects the illusion, pretend to use the statistics of a {@creature giant shark} for the creature, but its attacks always hit and deal 3 ({@dice 1d6}) Psychic damage. Even though the illusory shark doesn't actually take damage, the characters' attacks appear to injure it.",
 										"The aboleth doesn't reveal its presence unless a tempting target approaches within its 10-foot reach of the flooded stairwell. It can also use its Enslave attack from under the water against a creature it can see.",
 										"If all four chuuls are killed and the characters are aware that their real enemy is in the water, Sgothgah awaits the characters in the submerged chamber below this area.",
 										{
@@ -31718,7 +31718,7 @@
 											"id": "506",
 											"entries": [
 												"Sgothgah's advanced magical knowledge has allowed it to set up dozens of wards to protect the temple, each treated as a casting of {@spell glyph of warding} using the explosive runes option. All but one of the wards have been dismantled or triggered by the aboleths that attacked the site. The sole remaining glyph is at the bottom level of the tower, in the doorway into area L2.",
-												"The glyph is triggered when anyone who isn't a worshiper of Tharizdun moves or swims through the doorway from area L1 to area L2. When the glyph is triggered, each creature in area L1 takes 22 ({@dice 5d8}) lightning damage. Because the lightning diffuses evenly through the water, no saving throw is allowed against this effect.",
+												"The glyph is triggered when anyone who isn't a worshiper of Tharizdun moves or swims through the doorway from area L1 to area L2. When the glyph is triggered, each creature in area L1 takes 22 ({@dice 5d8}) Lightning damage. Because the lightning diffuses evenly through the water, no saving throw is allowed against this effect.",
 												"The glyph can be found by any creature that inspects the doorway and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check. The glyph can be dispelled by {@spell dispel magic}, but there is no nonmagical way to disarm it. It can be avoided only by entering the temple through another entrance."
 											]
 										}
@@ -31795,7 +31795,7 @@
 											"entries": [
 												"The glowing marks that writhe around the pit are a unique magical channeling device concocted by Sgothgah. The two aboleths from the Endless Nadir didn't recognize it or understand its purpose, which led to their hesitation about attacking the kraken. If the characters heard {@creature Mr. Dory|GoS}'s explanation of how the cultists are incubating their spawn in the fear and misery of the Styes, the players might figure out the function of this magical conduit. Otherwise, a character who has proficiency in {@skill Arcana} who studies the glyph for a few minutes and succeeds on a {@dc 18} Intelligence ({@skill Arcana}) check determines its purpose.",
 												"The pit's magic acts as a beacon for negative emotional energy generated within five miles of it, drawing wisps of all such energy from the dismal environment of the Styes. Channeled through the unholy symbol of Tharizdun that the kraken bears, that energy accelerates the kraken's growth and fuels its hostility. Normally such a beast would take decades to reach maturity, but Sgothgah's magic has reduced that time to mere months\u2014and now the kraken will reach maturity in only a few weeks unless it is destroyed.",
-												"The magic of the pit can be destroyed with a successful casting of {@spell dispel magic} ({@dc 19}), or by physically destroying the sigils on the floor of area L3 and the similar marks on the top 20 feet of the pit wall. The floor and the pit each have AC 17; 75 hit points; immunity to necrotic, poison, and psychic damage; and resistance to all other damage while the magic endures."
+												"The magic of the pit can be destroyed with a successful casting of {@spell dispel magic} ({@dc 19}), or by physically destroying the sigils on the floor of area L3 and the similar marks on the top 20 feet of the pit wall. The floor and the pit each have AC 17; 75 hit points; immunity to necrotic, poison, and Psychic damage; and resistance to all other damage while the magic endures."
 											]
 										}
 									]
@@ -32210,7 +32210,7 @@
 									"entries": [
 										"This enormous orange, red, and purple anemone anchored to the side of a boulder is a trap from the time of Ogrorlo meant to guard the cove.",
 										"When a creature starts its turn within 20 feet of the anemone, it must make a {@dc 14} Wisdom saving throw. On a failure, the creature abandons whatever it is doing and gives in to a sudden overwhelming urge to touch the anemone, attacking creatures that get in its way. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Aberrations, beasts, and creatures that can't be {@condition charmed} are immune to this effect. If a creature's saving throw is successful or the effect ends for it, the creature is immune to this effect for the next 24 hours.",
-										"The anemone's tentacles deliver a poisonous sting. A creature that touches the anemone must make a {@dc 12} Constitution saving throw, taking 11 ({@dice 2d10}) poison damage on a failed save, or half as much damage on a successful one.",
+										"The anemone's tentacles deliver a poisonous sting. A creature that touches the anemone must make a {@dc 12} Constitution saving throw, taking 11 ({@dice 2d10}) Poison damage on a failed save, or half as much damage on a successful one.",
 										"The anemone has AC 10 and 45 hit points."
 									],
 									"id": "55d"
@@ -32425,7 +32425,7 @@
 											"page": 218,
 											"entries": [
 												"Recently the hags captured a female {@creature young bronze dragon} named Dalixiateara. The dragon is chained to the side of the gorge ({@area area C7|55f|x}) at a depth of 1,200 feet, muzzled, and {@condition restrained}. The hags are trying to break the dragon's mind to force it to serve them but have had no luck so far.",
-												"The locked chains have AC 19, 50 hit points, and immunity to poison and psychic damage. Auntie Canker holds the key to the chains. A character who makes a successful {@dc 17} Dexterity check using {@item thieves' tools|PHB} can pick the lock, freeing Dalixiateara. If freed, the dragon attacks the hags and rewards the characters who freed her with a {@item cloak of the manta ray} from her hoard."
+												"The locked chains have AC 19, 50 hit points, and immunity to poison and Psychic damage. Auntie Canker holds the key to the chains. A character who makes a successful {@dc 17} Dexterity check using {@item thieves' tools|PHB} can pick the lock, freeing Dalixiateara. If freed, the dragon attacks the hags and rewards the characters who freed her with a {@item cloak of the manta ray} from her hoard."
 											],
 											"id": "56d"
 										},
@@ -32488,11 +32488,11 @@
 							"page": 219,
 							"entries": [
 								"The {@i Marshal} has the following features:",
-								"{@b Barnacles}. The outside of the {@i Marshal} is covered in all manner of sharp barnacles. A creature that is pushed against the outside of the ship by magic like the {@spell thunderwave} spell, or by a shove attack, or that falls {@condition prone} onto a barnacle-covered surface takes 3 ({@dice 1d6}) slashing damage.",
+								"{@b Barnacles}. The outside of the {@i Marshal} is covered in all manner of sharp barnacles. A creature that is pushed against the outside of the ship by magic like the {@spell thunderwave} spell, or by a shove attack, or that falls {@condition prone} onto a barnacle-covered surface takes 3 ({@dice 1d6}) Slashing damage.",
 								"{@b Ceilings}. The ceilings of the {@i Marshal}'s lower deck are 8 feet high, with 6-foot-high doorways connecting the chambers.",
 								"{@b Depth}. The sea floor is 40 feet below the surface of the water. The {@i Marshal}'s highest point is 5 feet below the surface of the water. The depth of the rocks and various decks of the ship are noted on map A.6.",
 								"{@b Light}. The exposed decks of the {@i Marshal} and areas outside the ship are brightly lit by the sun during the day and dimly lit by the moon at night. The interior of the ship and the sea cave are concealed in darkness.",
-								"{@b Structure}. The wood of the {@i Marshal}'s hull, deck, and doors is rotting. Unless otherwise noted, a door or a 5-foot-square section of wall, ceiling, or floor of the ship has AC 10, 10 hit points, and immunity to poison and psychic damage."
+								"{@b Structure}. The wood of the {@i Marshal}'s hull, deck, and doors is rotting. Unless otherwise noted, a door or a 5-foot-square section of wall, ceiling, or floor of the ship has AC 10, 10 hit points, and immunity to poison and Psychic damage."
 							],
 							"id": "573"
 						},
@@ -32920,7 +32920,7 @@
 											"name": "Rusty Chains",
 											"page": 219,
 											"entries": [
-												"The chains that bind the statue of St. Cuthbert have AC 14, 18 hit points, and immunity to poison and psychic damage. The chains are rusty but solidly locked. A character can pick the lock with a successful {@dc 15} Dexterity check using {@item thieves' tools|PHB}. A character can break the chains with a successful {@dc 14} Strength check."
+												"The chains that bind the statue of St. Cuthbert have AC 14, 18 hit points, and immunity to poison and Psychic damage. The chains are rusty but solidly locked. A character can pick the lock with a successful {@dc 15} Dexterity check using {@item thieves' tools|PHB}. A character can break the chains with a successful {@dc 14} Strength check."
 											],
 											"id": "57a"
 										},
@@ -33311,7 +33311,7 @@
 								"{@b Ceilings}. The ceilings in enclosed buildings are 10 feet high, with 8-foot-high doorways between the chambers.",
 								"{@b Depth}. The seafloor on which the ruins sit is at a depth of 100 feet. The depth of ledges below the surface of the water and the height of those above are noted on map A.7.",
 								"{@b Light}. Areas exposed to the outside are brightly lit by the sun during the day and dimly lit by the moon at night. Enclosed areas have no light sources.",
-								"{@b Structure}. The ruins are made of stone. A door or a 5-foot-cubic section of wall, ceiling, or floor has AC 17, 27 hit points, and immunity to poison and psychic damage.",
+								"{@b Structure}. The ruins are made of stone. A door or a 5-foot-cubic section of wall, ceiling, or floor has AC 17, 27 hit points, and immunity to poison and Psychic damage.",
 								"{@b Submerged}. The ruins are filled with seawater."
 							],
 							"id": "59c"
@@ -34386,7 +34386,7 @@
 											"page": 224,
 											"entries": [
 												"The door to the vault is locked with an {@spell arcane lock} spell. A character can pick the lock with a successful {@dc 25} Dexterity check using thieves' tool or force the door open with a successful {@dc 30} Strength check. Touching the door with a bone from the high priest's skeleton (in {@area area W7d|5b0|x}) unlocks the door.",
-												"If a creature touches or attacks the door while it is locked, the door produces a spectral tendril that makes an attack against the creature with a +7 bonus. If the tendril hits, it deals 11 ({@dice 2d6 + 4}) psychic damage.",
+												"If a creature touches or attacks the door while it is locked, the door produces a spectral tendril that makes an attack against the creature with a +7 bonus. If the tendril hits, it deals 11 ({@dice 2d6 + 4}) Psychic damage.",
 												"Most of the vault's treasures were removed from the vault when Warthalkeel's citizens converted to the worship of Procan, but a stone chest in the vault contains 1,232 gp and 213 pp."
 											],
 											"id": "5a4"
@@ -34567,7 +34567,7 @@
 											"name": "W7j. Tower Roof",
 											"page": 226,
 											"entries": [
-												"The top of this tower holds an indentation of one of Vaalastroth's tentacles, marking where the kraken touched the building to bless it. A creature that touches the indentation feels an overwhelming desire to pray to the kraken. If a creature offers a prayer to Vaalastroth, the creature must make a {@dc 15} Wisdom saving throw. On a successful save, the creature gains a {@reward charm of animal conjuring} (see \"{@book Charms|DMG|7|Charms}\" in chapter 7 of the {@book Dungeon Master's Guide|DMG}), but can conjure only {@creature Octopus||octopuses} and {@creature Giant Octopus||giant octopuses}. On a failed save, the creature takes 16 ({@dice 3d10}) psychic damage."
+												"The top of this tower holds an indentation of one of Vaalastroth's tentacles, marking where the kraken touched the building to bless it. A creature that touches the indentation feels an overwhelming desire to pray to the kraken. If a creature offers a prayer to Vaalastroth, the creature must make a {@dc 15} Wisdom saving throw. On a successful save, the creature gains a {@reward charm of animal conjuring} (see \"{@book Charms|DMG|7|Charms}\" in chapter 7 of the {@book Dungeon Master's Guide|DMG}), but can conjure only {@creature Octopus||octopuses} and {@creature Giant Octopus||giant octopuses}. On a failed save, the creature takes 16 ({@dice 3d10}) Psychic damage."
 											],
 											"id": "5b6"
 										}
@@ -34963,8 +34963,8 @@
 							"id": "519",
 							"entries": [
 								"This disease targets humanoids. While afflicted with bluerot, a victim grows grotesque blue boils on their face and back. This disease is carried by undead (including the drowned ones in Tammeraut's Fate), and victims most often acquire it through wounds caused by infected creatures.",
-								"The disease's boils manifest in {@dice 1d4} hours, causing the victim's Constitution and Charisma scores to decrease by {@dice 1d4} each, to a minimum of 3. This is quickly followed by a fever and tingling in the extremities. An infected creature is vulnerable to radiant damage and gains the ability to breathe underwater.",
-								"At the end of each long rest, an infected creature makes a {@dc 12} Constitution saving throw. On a success, the victim regains 1 point of Constitution and 1 point of Charisma lost to the disease. If the infected creature regains all the points lost to the disease, it is cured. Other effects that raise the victim's ability scores do not cure the disease. On a failed saving throw, the victim takes 18 ({@dice 4d8}) necrotic damage as the boils burst and spread. A creature reduced to 0 hit points by this damage cannot regain hit points until the disease is cured, though it can be stabilized as normal."
+								"The disease's boils manifest in {@dice 1d4} hours, causing the victim's Constitution and Charisma scores to decrease by {@dice 1d4} each, to a minimum of 3. This is quickly followed by a fever and tingling in the extremities. An infected creature is vulnerable to Radiant damage and gains the ability to breathe underwater.",
+								"At the end of each long rest, an infected creature makes a {@dc 12} Constitution saving throw. On a success, the victim regains 1 point of Constitution and 1 point of Charisma lost to the disease. If the infected creature regains all the points lost to the disease, it is cured. Other effects that raise the victim's ability scores do not cure the disease. On a failed saving throw, the victim takes 18 ({@dice 4d8}) Necrotic damage as the boils burst and spread. A creature reduced to 0 hit points by this damage cannot regain hit points until the disease is cured, though it can be stabilized as normal."
 							]
 						}
 					]
@@ -35541,7 +35541,7 @@
 					"entries": [
 						"{@creature Swarm of Rot Grubs|MPMM|Rot grubs} are finger-sized maggots that eat living or dead flesh, although they can subsist on plant matter. They infest corpses and piles of decaying matter and attack living creatures that disturb them. After burrowing into the flesh of a living creature, a rot grub instinctively chews its way toward the heart in order to kill its host.",
 						"Rot grubs pose a threat both singly and as a swarm. See the accompanying stat block for the mechanics of a swarm of rot grubs.",
-						"A single rot grub has no stat block. Any creature that comes into contact with one must make a {@dc 10} Dexterity saving throw. On a failed save, the rot grub burrows into the creature's flesh and deals 3 ({@dice 1d6}) piercing damage at the start of each of the host creature's turns. Applying fire to the wound before the end of the host creature's next turn deals 1 fire damage to the host and kills the infesting rot grub. After this time, the rot grub is too far under the host creature's skin to be burned. If a creature infested by one or more rot grubs ends its turn with 0 hit points, it dies as the grubs burrow into its heart and kill it. Any effect that cures disease kills all rot grubs infesting the target. Burning a body kills any rot grubs infesting it."
+						"A single rot grub has no stat block. Any creature that comes into contact with one must make a {@dc 10} Dexterity saving throw. On a failed save, the rot grub burrows into the creature's flesh and deals 3 ({@dice 1d6}) Piercing damage at the start of each of the host creature's turns. Applying fire to the wound before the end of the host creature's next turn deals 1 Fire damage to the host and kills the infesting rot grub. After this time, the rot grub is too far under the host creature's skin to be burned. If a creature infested by one or more rot grubs ends its turn with 0 hit points, it dies as the grubs burrow into its heart and kill it. Any effect that cures disease kills all rot grubs infesting the target. Burning a body kills any rot grubs infesting it."
 					]
 				},
 				{

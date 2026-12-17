@@ -606,7 +606,7 @@
 										{
 											"type": "item",
 											"name": "Impeded Melee",
-											"entry": "When making a melee attack with a weapon, a creature that doesn't have a flying or swimming speed (either naturally or provided by magic) has disadvantage on the attack roll unless the weapon deals piercing damage."
+											"entry": "When making a melee attack with a weapon, a creature that doesn't have a flying or swimming speed (either naturally or provided by magic) has disadvantage on the attack roll unless the weapon deals Piercing damage."
 										},
 										{
 											"type": "item",

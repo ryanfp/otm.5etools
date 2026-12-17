@@ -3211,7 +3211,7 @@
 											"page": 210,
 											"id": "4db",
 											"entries": [
-												"Destroying part of the porch reveals a 3-foot-high crawl space below. Any 5-foot-square space of the porch has AC 13, 10 hit points, and immunity to poison and psychic damage. Medium creatures must squeeze to enter the crawl space, but Small or smaller creatures can enter unimpeded. Those who wriggle into the crawl space upset a swarm of unnaturally aggressive earwigs (use the {@creature swarm of maggots|VRGR} stat block in {@book chapter 5|VRGR|5})."
+												"Destroying part of the porch reveals a 3-foot-high crawl space below. Any 5-foot-square space of the porch has AC 13, 10 hit points, and immunity to poison and Psychic damage. Medium creatures must squeeze to enter the crawl space, but Small or smaller creatures can enter unimpeded. Those who wriggle into the crawl space upset a swarm of unnaturally aggressive earwigs (use the {@creature swarm of maggots|VRGR} stat block in {@book chapter 5|VRGR|5})."
 											]
 										},
 										{
@@ -3352,7 +3352,7 @@
 											"page": 212,
 											"id": "4eb",
 											"entries": [
-												"Those who investigate the statue realize it is hollow and the figure's eyes open into the cavity inside. The statue has AC 14, 10 hit points, and immunity to poison and psychic damage. If it is destroyed, characters discover a crumbling scrap of parchment inside. It bears a short message from the statue's tormented sculptor: \"Shadowed fingers. Eyes like glass. Beware the below.\u2014L. Dolan.\""
+												"Those who investigate the statue realize it is hollow and the figure's eyes open into the cavity inside. The statue has AC 14, 10 hit points, and immunity to poison and Psychic damage. If it is destroyed, characters discover a crumbling scrap of parchment inside. It bears a short message from the statue's tormented sculptor: \"Shadowed fingers. Eyes like glass. Beware the below.\u2014L. Dolan.\""
 											]
 										},
 										{
@@ -3402,7 +3402,7 @@
 											"page": 213,
 											"id": "4f1",
 											"entries": [
-												"Blood runs down the northwestern wall, outlining the hidden alcove. This part of the wall has AC 16, 20 hit points, and immunity to poison and psychic damage. Opening the alcove reveals a cramped space packed with those Mara buried in her castle's walls, specifically two {@creature boneless|VRGR} (see {@book chapter 5|VRGR|5}) and the corpse of Dalk Dranzorg.",
+												"Blood runs down the northwestern wall, outlining the hidden alcove. This part of the wall has AC 16, 20 hit points, and immunity to poison and Psychic damage. Opening the alcove reveals a cramped space packed with those Mara buried in her castle's walls, specifically two {@creature boneless|VRGR} (see {@book chapter 5|VRGR|5}) and the corpse of Dalk Dranzorg.",
 												"Dranzorg has the statistics of a {@creature revenant} with one exception: his Rejuvenation trait restores him and the boneless after 1 minute, returning them to the alcove in this area. He wears the sinister armor and demon skull helmet he wore in life, but centuries of rust ensure they don't affect his statistics. Dranzorg can be permanently destroyed only if he's slain by Mara or a creature possessed by Mara. Consult \"{@adventure Tyrant's Escape|HoL|0|Tyrant's Escape}\" at the end of the adventure for details."
 											]
 										}
@@ -3428,7 +3428,7 @@
 											"id": "4f4",
 											"entries": [
 												"Any creature that climbs the tower hears a horrified scream. The sound of the scream originates from above, passes any climbers, moves to the tower's floor, and then repeats. The effect sounds like someone repeatedly falling through the tower. This scream is an effect created by a malicious spirit called the Leaper.",
-												"While the house is dormant, the Leaper manifests as a sound and a powerful wind issuing from above. Any creature that climbs more than 30 feet up the tower, using the stairs or otherwise, must make a {@dc 15} Strength saving throw. On a successful save, the creature is halted in its movement and can't climb higher due to the strong wind. On a failed save, it is thrown from the stairs and takes 10 ({@dice 3d6}) bludgeoning damage upon landing in area 5a. The wind supernaturally prevents flying creatures from rising more than 30 feet."
+												"While the house is dormant, the Leaper manifests as a sound and a powerful wind issuing from above. Any creature that climbs more than 30 feet up the tower, using the stairs or otherwise, must make a {@dc 15} Strength saving throw. On a successful save, the creature is halted in its movement and can't climb higher due to the strong wind. On a failed save, it is thrown from the stairs and takes 10 ({@dice 3d6}) Bludgeoning damage upon landing in area 5a. The wind supernaturally prevents flying creatures from rising more than 30 feet."
 											]
 										},
 										{
@@ -3494,7 +3494,7 @@
 											"page": 213,
 											"id": "4fc",
 											"entries": [
-												"When the scene ends, a haunted trap with a +2 Haunt Bonus activates (see \"{@variantrule Haunted Traps|VRGR}\" earlier in this chapter). Any creature in the room with a passive {@skill Perception} score of 12 or higher notices rusty gardening tools levitating from the tables and floors. Those who notice can take an action. After this, the haunted trap activates. Numerous troughs and gardening implements lance through the room. Every creature in the room is targeted by a ranged attack with a +2 bonus. A target that is hit takes 2 ({@dice 1d4}) piercing damage and must make a {@dc 14} Strength saving throw. Those who fail are {@condition restrained} and begin suffocating as black vines erupt from their clothes and mouths then tighten around their bodies. Any creature adjacent to an affected creature can remove the vines by spending an action and succeeding on a {@dc 14} Strength check.",
+												"When the scene ends, a haunted trap with a +2 Haunt Bonus activates (see \"{@variantrule Haunted Traps|VRGR}\" earlier in this chapter). Any creature in the room with a passive {@skill Perception} score of 12 or higher notices rusty gardening tools levitating from the tables and floors. Those who notice can take an action. After this, the haunted trap activates. Numerous troughs and gardening implements lance through the room. Every creature in the room is targeted by a ranged attack with a +2 bonus. A target that is hit takes 2 ({@dice 1d4}) Piercing damage and must make a {@dc 14} Strength saving throw. Those who fail are {@condition restrained} and begin suffocating as black vines erupt from their clothes and mouths then tighten around their bodies. Any creature adjacent to an affected creature can remove the vines by spending an action and succeeding on a {@dc 14} Strength check.",
 												"After the trap activates, cracks run through the conservatory's windows. The fractures form the word \"Uninvited.\""
 											]
 										},
@@ -3556,7 +3556,7 @@
 														{
 															"type": "item",
 															"name": "Forsake Lady Silvra or Silence",
-															"entry": "Those who say they'll abandon Lady Silvra or who stay silent must make a {@dc 14} Wisdom saving throw, taking 10 ({@dice 3d6}) psychic damage on a failed save, or half as much damage on a successful one. In either case, the character's ears bleed until the end of their next turn."
+															"entry": "Those who say they'll abandon Lady Silvra or who stay silent must make a {@dc 14} Wisdom saving throw, taking 10 ({@dice 3d6}) Psychic damage on a failed save, or half as much damage on a successful one. In either case, the character's ears bleed until the end of their next turn."
 														},
 														{
 															"type": "item",
@@ -3658,12 +3658,12 @@
 														{
 															"type": "item",
 															"name": "Witch Fingers",
-															"entry": "The Chimney Witch can manifest a claw that reaches from the chimney on a gaunt, too-many-elbowed arm once per hour. As an action, the witch can make a melee attack with a +3 bonus against a target it can see within 10 feet of one of the hearths. If hit, a target takes 2 ({@dice 1d4}) piercing damage and is pulled into the nearest hearth."
+															"entry": "The Chimney Witch can manifest a claw that reaches from the chimney on a gaunt, too-many-elbowed arm once per hour. As an action, the witch can make a melee attack with a +3 bonus against a target it can see within 10 feet of one of the hearths. If hit, a target takes 2 ({@dice 1d4}) Piercing damage and is pulled into the nearest hearth."
 														},
 														{
 															"type": "item",
 															"name": "Witch Fire",
-															"entry": "The Chimney Witch can use an action to cause a roaring fire to blaze in one of its hearths once per hour. Any creature that starts its turn inside a blazing hearth or that enters an ignited oven or fireplace for the first time on a turn takes 7 ({@dice 2d6}) fire damage. The flames vanish after 1 minute."
+															"entry": "The Chimney Witch can use an action to cause a roaring fire to blaze in one of its hearths once per hour. Any creature that starts its turn inside a blazing hearth or that enters an ignited oven or fireplace for the first time on a turn takes 7 ({@dice 2d6}) Fire damage. The flames vanish after 1 minute."
 														},
 														{
 															"type": "item",
@@ -3754,7 +3754,7 @@
 											"id": "516",
 											"entries": [
 												"This haunted harp stands 6 feet tall and weighs nearly 300 pounds. It's in fine condition and looks as if it's been oiled regularly.",
-												"Any character who touches the harp must succeed on a {@dc 14} Wisdom saving throw or be compelled to play it. A character compelled to play must make a {@dc 16} Charisma ({@skill Performance}) check. If the character succeeds, they spend the next minute flawlessly playing a fast-paced, glass-sharp tune they've never heard before. If the character fails, they play the song brilliantly, but cut themselves messily on the harp strings, taking {@dice 1d2} slashing damage at the start of each of their turns for 1 minute. The character can't stop playing, but another creature can yank them away from the harp by succeeding on a {@dc 12} Strength check. After this, the harp ceases to compel characters to play it.",
+												"Any character who touches the harp must succeed on a {@dc 14} Wisdom saving throw or be compelled to play it. A character compelled to play must make a {@dc 16} Charisma ({@skill Performance}) check. If the character succeeds, they spend the next minute flawlessly playing a fast-paced, glass-sharp tune they've never heard before. If the character fails, they play the song brilliantly, but cut themselves messily on the harp strings, taking {@dice 1d2} Slashing damage at the start of each of their turns for 1 minute. The character can't stop playing, but another creature can yank them away from the harp by succeeding on a {@dc 12} Strength check. After this, the harp ceases to compel characters to play it.",
 												"Anyone compelled to play the harp learns the song {@i Blood-Tears of Claveria}, knows it was written by the composer Lyron Evensong, and has advantage on subsequent Charisma ({@skill Performance}) checks made to play the chilling tune on any instrument."
 											]
 										}
@@ -4019,7 +4019,7 @@
 							"page": 217,
 							"id": "534",
 							"entries": [
-								"This sturdy, ivy entangled balcony stands 15 feet over the porch ({@adventure area 1|HoL|0|1. Porch}). A glass door leads from the balcony into area 18, but it's bolted closed from the other side. The door has AC 14, 8 hit points, and immunity to poison and psychic damage."
+								"This sturdy, ivy entangled balcony stands 15 feet over the porch ({@adventure area 1|HoL|0|1. Porch}). A glass door leads from the balcony into area 18, but it's bolted closed from the other side. The door has AC 14, 8 hit points, and immunity to poison and Psychic damage."
 							]
 						},
 						{
@@ -4125,7 +4125,7 @@
 											"id": "540",
 											"entries": [
 												"A malicious spirit animates the family portrait. The spirit isn't one of the Halvhrests, despite its claims. The Halvhrests' painted bodies perpetually melt and recongeal as the spirit speaks through each of them. It demands to know who the characters are, why they're in its house, and how they'll make amends for their trespasses. Whether the spirit can be placated and how is up to you\u2014encourage the players to suggest ways to satisfy it. If the spirit grows displeased, the Halvhrest images push through the painting, toppling out one per round until four {@creature Ghoul||ghouls} emerge. Each oil-paint-smeared ghoul attacks as soon as it appears from the painting.",
-												"The portrait has AC 12, 20 hit points, and immunity to poison and psychic damage. It can also be exorcised as a haunted trap with a +2 Haunt Bonus. If destroyed or exorcised, the painting returns to normal, the spirit no longer speaks through it, and no further ghouls emerge."
+												"The portrait has AC 12, 20 hit points, and immunity to poison and Psychic damage. It can also be exorcised as a haunted trap with a +2 Haunt Bonus. If destroyed or exorcised, the painting returns to normal, the spirit no longer speaks through it, and no further ghouls emerge."
 											]
 										},
 										{
@@ -4166,7 +4166,7 @@
 											"id": "545",
 											"entries": [
 												"The door to area 24 is under divine protection that manifests as an {@spell arcane lock} spell. The first time a creature touches the door, an incomplete symbol of the god Ezra appears amid the woodwork for an instant, then vanishes. This shield symbol doesn't bear the belladonna sprig that traditionally crosses it. If a character presents a belladonna sprig, such as from the plant in {@adventure area 7|HoL|0|7. Conservatory}, the {@spell arcane lock} is suppressed for 10 minutes.",
-												"Each time the door is damaged, a blast of energy erupts from it, dealing 7 ({@dice 2d6}) radiant damage to all creatures within 10 feet of the door. The door takes no damage."
+												"Each time the door is damaged, a blast of energy erupts from it, dealing 7 ({@dice 2d6}) Radiant damage to all creatures within 10 feet of the door. The door takes no damage."
 											]
 										},
 										{
@@ -4267,7 +4267,7 @@
 											"page": 218,
 											"id": "550",
 											"entries": [
-												"The roof beyond the Widow's Walk is treacherously angled, covered in loose shingles, and slick with moss. A character moving across the roof without the aid of magic or gear to steady themselves must succeed on a {@dc 15} Strength ({@skill Athletics}) check or slide off the roof to the ground, taking 14 ({@dice 4d6}) bludgeoning damage."
+												"The roof beyond the Widow's Walk is treacherously angled, covered in loose shingles, and slick with moss. A character moving across the roof without the aid of magic or gear to steady themselves must succeed on a {@dc 15} Strength ({@skill Athletics}) check or slide off the roof to the ground, taking 14 ({@dice 4d6}) Bludgeoning damage."
 											]
 										},
 										{
@@ -4461,7 +4461,7 @@
 											"id": "568",
 											"entries": [
 												"The amber monolith is a rough block of solid amber 8 feet tall, 5 feet wide, and 5 feet thick. Within drifts a smoky wisp, the last lingering vestige of a dead, hateful deity of any origin you choose. This vestige can't be harmed or controlled, and it is immune to all conditions. Any creature that touches the amber monolith forms a telepathic link with the vestige inside. The vestige tries to coax the creature into its service by offering it a Dark Gift (see {@book chapter 1|VRGR|1}).",
-												"The amber monolith has AC 16, 80 hit points, and immunity to poison and psychic damage. If the monolith is damaged or if a character openly bears Theodora's Mark of the Raven, inky tendrils rise from the dark water and attack. These limbs use the statistics for five {@creature Shadow||shadows} and don't leave area 31. Destroying the monolith causes the limbs and the vestige within to vanish without a trace. Whether the vestige is destroyed or released is for you to decide."
+												"The amber monolith has AC 16, 80 hit points, and immunity to poison and Psychic damage. If the monolith is damaged or if a character openly bears Theodora's Mark of the Raven, inky tendrils rise from the dark water and attack. These limbs use the statistics for five {@creature Shadow||shadows} and don't leave area 31. Destroying the monolith causes the limbs and the vestige within to vanish without a trace. Whether the vestige is destroyed or released is for you to decide."
 											]
 										},
 										{
@@ -4606,7 +4606,7 @@
 											"page": 221,
 											"id": "579",
 											"entries": [
-												"Dranzorg focuses his attacks on the character wearing Mara's armor. If a character wearing Mara's armor is reduced to fewer than half their hit points, Mara's spirit possesses the character. From then on, the character has advantage on attacks against Dranzorg, and their attacks deal an extra {@dice 1d6} thunder damage against him, as Mara screams through the character with every attack."
+												"Dranzorg focuses his attacks on the character wearing Mara's armor. If a character wearing Mara's armor is reduced to fewer than half their hit points, Mara's spirit possesses the character. From then on, the character has advantage on attacks against Dranzorg, and their attacks deal an extra {@dice 1d6} Thunder damage against him, as Mara screams through the character with every attack."
 											]
 										},
 										{

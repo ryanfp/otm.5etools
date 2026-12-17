@@ -1543,11 +1543,11 @@
 										],
 										[
 											"5",
-											"{@b Reinforced Construction.} The clockwork has resistance to force, lightning, and thunder damage."
+											"{@b Reinforced Construction.} The clockwork has resistance to force, lightning, and Thunder damage."
 										],
 										[
 											"6",
-											"{@b Self-Repairing.} If the clockwork starts its turn with fewer than half its hit points but at least 1 hit point, it regains 5 hit points. If it takes lightning damage, this ability doesn't function at the start of its next turn."
+											"{@b Self-Repairing.} If the clockwork starts its turn with fewer than half its hit points but at least 1 hit point, it regains 5 hit points. If it takes Lightning damage, this ability doesn't function at the start of its next turn."
 										],
 										[
 											"7",
@@ -1589,7 +1589,7 @@
 										],
 										[
 											"3",
-											"{@b Ground Fault.} The clockwork has vulnerability to lightning damage."
+											"{@b Ground Fault.} The clockwork has vulnerability to Lightning damage."
 										],
 										[
 											"4",
@@ -3372,7 +3372,7 @@
 					"name": "Gunpowder by the Keg",
 					"type": "entries",
 					"entries": [
-						"In addition to their personal gunpowder weapons, giff ships and mercenary companies carry spare gunpowder in kegs. In an emergency, or if a large explosion is needed, a whole keg can be detonated. A giff lights the fuse on the keg and can then throw the keg up to 15 feet as part of the same action. The keg explodes at the start of the giff's next turn. Each creature within 20 feet of the exploding keg must make a {@dc 12} Dexterity saving throw. On a failed save, a creature takes 24 ({@damage 7d6}) fire damage and is knocked {@condition prone}. On a successful save, a creature takes half as much damage and isn't knocked {@condition prone}.",
+						"In addition to their personal gunpowder weapons, giff ships and mercenary companies carry spare gunpowder in kegs. In an emergency, or if a large explosion is needed, a whole keg can be detonated. A giff lights the fuse on the keg and can then throw the keg up to 15 feet as part of the same action. The keg explodes at the start of the giff's next turn. Each creature within 20 feet of the exploding keg must make a {@dc 12} Dexterity saving throw. On a failed save, a creature takes 24 ({@damage 7d6}) Fire damage and is knocked {@condition prone}. On a successful save, a creature takes half as much damage and isn't knocked {@condition prone}.",
 						"Every other keg of gunpowder within 20 feet of an exploding keg has a {@chance 50} chance of also exploding. Check each keg only once per turn, no matter how many other kegs explode around it."
 					]
 				}
@@ -4806,7 +4806,7 @@
 					"name": "Telepathic Torment",
 					"type": "entries",
 					"entries": [
-						"Up to four meenlocks can telepathically torment one {@condition incapacitated} creature, filling its mind with disturbing sounds and dreadful imagery. Participating meenlocks can't use their telepathy for any other purpose during this time, though they can move about and take actions and reactions as normal. This torment has no effect on a creature that is immune to the {@condition frightened} condition. If the creature is susceptible and remains {@condition incapacitated} for 1 hour, the creature must make a Wisdom saving throw, taking 10 ({@damage 3d6}) psychic damage on a failed save, or half as much damage on a successful one. The save DC is 10 + the number of meenlocks participating in the torment, considering only those that remain within sight of the victim for the entire hour and aren't {@condition incapacitated} during it. The process can be repeated. A Humanoid that drops to 0 hit points as a result of this damage instantly transforms into a meenlock at full health and under the DM's control. Only a {@spell wish} spell or divine intervention can restore a transformed creature to its former state."
+						"Up to four meenlocks can telepathically torment one {@condition incapacitated} creature, filling its mind with disturbing sounds and dreadful imagery. Participating meenlocks can't use their telepathy for any other purpose during this time, though they can move about and take actions and reactions as normal. This torment has no effect on a creature that is immune to the {@condition frightened} condition. If the creature is susceptible and remains {@condition incapacitated} for 1 hour, the creature must make a Wisdom saving throw, taking 10 ({@damage 3d6}) Psychic damage on a failed save, or half as much damage on a successful one. The save DC is 10 + the number of meenlocks participating in the torment, considering only those that remain within sight of the victim for the entire hour and aren't {@condition incapacitated} during it. The process can be repeated. A Humanoid that drops to 0 hit points as a result of this damage instantly transforms into a meenlock at full health and under the DM's control. Only a {@spell wish} spell or divine intervention can restore a transformed creature to its former state."
 					]
 				}
 			],
@@ -6373,7 +6373,7 @@
 							"entries": [
 								"A star spawn seer is most often encountered as the leader of a cult dedicated to one or more Elder Evils. Usually, the seer is the only cult member that grasps the full extent of the horror the cult is venerating. The seer's goal is to tap into vast energy sources and perform the dire rites that will extend a bridge between the Material Plane and the squirming chaos of an Elder Evil's realm.",
 								"An entity that appears as a star spawn seer in the Material Plane usually arrives disembodied. When a warlock or other spellcaster establishes communication with it, the seer-entity takes control of the mortal, transforming it into a star spawn seer. Whoever the mortal once was largely vanishes beneath the mass of tumorous skin than builds up in strange whorls all over the seer's body. The mortal's hands become bulky, flipper-like appendages able to grasp the seer's strange staff formed of a blend of flesh, bone, and star stuff.",
-								"A star spawn seer is almost always accompanied by one or more star spawn hulks (also in this book). Not only is a hulk a powerful combatant, but when a seer deals psychic damage to a hulk, the hulk isn't hurt, and the effect ricochets off and expands to assault other creatures."
+								"A star spawn seer is almost always accompanied by one or more star spawn hulks (also in this book). Not only is a hulk a powerful combatant, but when a seer deals Psychic damage to a hulk, the hulk isn't hurt, and the effect ricochets off and expands to assault other creatures."
 							]
 						}
 					}
@@ -6616,7 +6616,7 @@
 					"page": 237,
 					"entries": [
 						"Rot grubs pose a threat both singly and as a swarm. See the stat block for the mechanics of a swarm of rot grubs. A single rot grub has no stat block.",
-						"Any creature that comes into contact with a single rot grub must succeed on a {@dc 10} Constitution saving throw or be {@condition poisoned}, as the rot grub burrows into the creature. The {@condition poisoned} creature takes 3 ({@damage 1d6}) poison damage at the end of each of its turns. Whenever the {@condition poisoned} creature takes fire damage, the creature can repeat the saving throw, ending the effect on itself on a success. If the {@condition poisoned} creature ends its turn with 0 hit points, it dies, as the rot grub kills it."
+						"Any creature that comes into contact with a single rot grub must succeed on a {@dc 10} Constitution saving throw or be {@condition poisoned}, as the rot grub burrows into the creature. The {@condition poisoned} creature takes 3 ({@damage 1d6}) Poison damage at the end of each of its turns. Whenever the {@condition poisoned} creature takes Fire damage, the creature can repeat the saving throw, ending the effect on itself on a success. If the {@condition poisoned} creature ends its turn with 0 hit points, it dies, as the rot grub kills it."
 					]
 				}
 			],

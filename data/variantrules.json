@@ -715,7 +715,7 @@
 			"type": "entries",
 			"entries": [
 				"A spelljammer can run their ship into another object or a creature by moving the ship into the target's space and making a special attack roll ({@dice 1d20} + the spelljammer's proficiency bonus) against the target's Armor Class. If the attack roll hits, a crash occurs; otherwise, the target moves out of the ship's path, avoiding the crash. If the DM decides that a crash is unavoidable, no attack roll is necessary, and the crash occurs automatically.",
-				"When a spelljamming ship crashes into something that could reasonably damage it, both the ship and the creature or object it struck take bludgeoning damage based on the size of the struck object, as shown in the Crash Damage table. If the ship runs into something that doesn't have hit points (such as a planet or a moon), apply the damage only to the ship. The ship stops after crashing into a Gargantuan or immovable creature or object; otherwise, the ship can continue moving if it has any movement left, and whatever it struck moves to the nearest unoccupied space that isn't in the ship's path.",
+				"When a spelljamming ship crashes into something that could reasonably damage it, both the ship and the creature or object it struck take Bludgeoning damage based on the size of the struck object, as shown in the Crash Damage table. If the ship runs into something that doesn't have hit points (such as a planet or a moon), apply the damage only to the ship. The ship stops after crashing into a Gargantuan or immovable creature or object; otherwise, the ship can continue moving if it has any movement left, and whatever it struck moves to the nearest unoccupied space that isn't in the ship's path.",
 				"After resolving the effect of the crash, determine whether the ship's gravity plane is suppressed (see \"{@book Overlapping Gravity Planes|AAG|2|Overlapping Gravity Planes}\" earlier in the chapter). If the suppression of a ship's gravity plane would cause the creatures on or inside that ship to fall, they fall in whatever direction is appropriate for the sudden change in gravity. To determine the damage from a fall, see the {@book falling|PHB|8|Falling} rules in the {@book Player's Handbook|PHB}.",
 				{
 					"type": "table",
@@ -4057,7 +4057,7 @@
 					"type": "entries",
 					"name": "Bomb",
 					"entries": [
-						"As an action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must succeed on a {@dc 12} Dexterity saving throw or take {@damage 3d6} fire damage."
+						"As an action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must succeed on a {@dc 12} Dexterity saving throw or take {@damage 3d6} Fire damage."
 					]
 				},
 				{
@@ -4065,14 +4065,14 @@
 					"name": "Gunpowder",
 					"entries": [
 						"Gunpowder is chiefly used to propel a bullet out of the barrel of a pistol or rifle, or it is formed into a bomb. Gunpowder is sold in small wooden kegs and in water-resistant powder horns.",
-						"Setting fire to a container full of gunpowder can cause it to explode, dealing fire damage to creatures within 10 feet of it ({@dice 3d6} for a powder horn, {@dice 7d6} for a keg). A successful {@dc 12} Dexterity saving throw halves the damage. Setting fire to an ounce of gunpowder causes it to flare for 1 round, shedding bright light in a 30-foot radius and dim light for an additional 30 feet."
+						"Setting fire to a container full of gunpowder can cause it to explode, dealing Fire damage to creatures within 10 feet of it ({@dice 3d6} for a powder horn, {@dice 7d6} for a keg). A successful {@dc 12} Dexterity saving throw halves the damage. Setting fire to an ounce of gunpowder causes it to flare for 1 round, shedding bright light in a 30-foot radius and dim light for an additional 30 feet."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Dynamite",
 					"entries": [
-						"As an action, a creature can light a stick of dynamite and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must make a {@dc 12} Dexterity saving throw, taking {@damage 3d6} bludgeoning damage on a failed save, or half as much damage on a successful one.",
+						"As an action, a creature can light a stick of dynamite and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must make a {@dc 12} Dexterity saving throw, taking {@damage 3d6} Bludgeoning damage on a failed save, or half as much damage on a successful one.",
 						"A character can bind sticks of dynamite together so they explode at the same time. Each additional stick increases the damage by {@damage 1d6} (to a maximum of {@damage 10d6}) and the burst radius by 5 feet (to a maximum of 20 feet).",
 						"Dynamite can be rigged with a longer fuse to explode after a set amount of time, usually 1 to 6 rounds. Roll initiative for the dynamite. After the set number of rounds goes by, the dynamite explodes on that initiative."
 					]
@@ -4082,7 +4082,7 @@
 					"name": "Grenades",
 					"entries": [
 						"As an action, a character can throw a grenade at a point up to 60 feet away. With a grenade launcher, the character can propel the grenade up to 120 feet away.",
-						"Each creature within 20 feet of an exploding fragmentation grenade must make a {@dc 15} Dexterity saving throw, taking {@damage 5d6} piercing damage on a failed save, or half as much damage on a successful one.",
+						"Each creature within 20 feet of an exploding fragmentation grenade must make a {@dc 15} Dexterity saving throw, taking {@damage 5d6} Piercing damage on a failed save, or half as much damage on a successful one.",
 						"One round after a smoke grenade lands, it emits a cloud of smoke that creates a heavily obscured area in a 20-foot radius. A moderate wind (at least 10 miles per hour) disperses the smoke in 4 rounds; a strong wind (20 or more miles per hour) disperses it in 1 round."
 					]
 				}
@@ -4115,7 +4115,7 @@
 			"ruleType": "O",
 			"type": "section",
 			"entries": [
-				"Falling from a great height is a significant risk for adventurers and their foes. The rule given in the {@book Player's Handbook|PHB|8|Falling} is simple: at the end of a fall, you take {@damage 1d6} bludgeoning damage for every 10 feet you fell, to a maximum of {@damage 20d6}. You also land {@condition prone}, unless you somehow avoid taking damage from the fall. Here are two optional rules that expand on that simple rule.",
+				"Falling from a great height is a significant risk for adventurers and their foes. The rule given in the {@book Player's Handbook|PHB|8|Falling} is simple: at the end of a fall, you take {@damage 1d6} Bludgeoning damage for every 10 feet you fell, to a maximum of {@damage 20d6}. You also land {@condition prone}, unless you somehow avoid taking damage from the fall. Here are two optional rules that expand on that simple rule.",
 				{
 					"type": "entries",
 					"name": "Rate of Falling",
@@ -5697,7 +5697,7 @@
 					"rows": [
 						[
 							"01",
-							"The mixture creates a magical explosion, dealing {@damage 6d10} force damage to the mixer and {@damage 1d10} force damage to each creature within 5 feet of the mixer."
+							"The mixture creates a magical explosion, dealing {@damage 6d10} Force damage to the mixer and {@damage 1d10} Force damage to each creature within 5 feet of the mixer."
 						],
 						[
 							"02-08",
@@ -7270,7 +7270,7 @@
 										"Making direct contact with the mind of an alien creature",
 										"Being subjected to spells that affect mental stability, such as the insanity option of the {@spell symbol} spell",
 										"Passing through a demiplane built on alien physics",
-										"Resisting an effect conferred by an attack or spell that deals psychic damage"
+										"Resisting an effect conferred by an attack or spell that deals Psychic damage"
 									]
 								},
 								"A failed Sanity save might result in {@table short-term madness||short-term}, {@table long-term madness||long-term}, or {@table indefinite madness}, as described in chapter 8, \"Running the Game.\" Any time a character suffers from long-term or indefinite madness, the character's Sanity is reduced by 1. A {@spell greater restoration} spell can restore Sanity lost in this way, and a character can increase his or her Sanity through level advancement."
@@ -7387,7 +7387,7 @@
 					"name": "Coral Reefs",
 					"entries": [
 						"Coral reefs grow all over the ocean floor, though most are found within depths of less than 150 feet near the shoreline. Reefs range from a few feet to over 1,000 miles in length and width. These colorful ecosystems house small fish, crustaceans, and mollusks. As a result, predators come to reefs looking for prey.",
-						"Uneven and sharp, coral reefs can harm those forced into them. A creature forcibly moved on the reef\u2014without using the creature's action, bonus action, or reaction\u2014takes 3 ({@damage 1d6}) slashing damage per 5 feet of reef that it is pushed over."
+						"Uneven and sharp, coral reefs can harm those forced into them. A creature forcibly moved on the reef\u2014without using the creature's action, bonus action, or reaction\u2014takes 3 ({@damage 1d6}) Slashing damage per 5 feet of reef that it is pushed over."
 					]
 				},
 				{
@@ -7596,7 +7596,7 @@
 							"entries": [
 								"Ghost fog contains the souls of murder victims whose bodies were thrown into the sea. A {@dc 15} Intelligence ({@skill Arcana}) check reveals that this mist is ghost fog.",
 								"The souls of the dead want the living to join them. Every hour a ship is immersed in ghost fog, roll any die. On an even number, {@dice 2d4} hostile {@creature Specter||specters} appear and attack those on the ship. If a humanoid creature dies in ghost fog, its spirit rises as a specter that is hostile toward all creatures that aren't undead.",
-								"All non-undead creatures immersed in ghost fog are vulnerable to necrotic damage."
+								"All non-undead creatures immersed in ghost fog are vulnerable to Necrotic damage."
 							]
 						},
 						{
@@ -7630,7 +7630,7 @@
 					"name": "Kraken's Grave",
 					"entries": [
 						"When krakens die, their bodies often rot on the seafloor. In such cases, the ground absorbs the decaying kraken's supernatural energy, marking the area with a dark stain in the shape of the kraken's body. This stain is called a kraken's grave.",
-						"When a creature moves within 30 feet of a kraken's grave or starts its turn there, that creature must succeed on a {@dc 14} Dexterity ({@skill Stealth}) check or it disturbs the grave. If a creature disturbs the grave, a tendril made of lightning stretches from the ground and attacks the creature with a {@hit 7} bonus to hit. On a hit, the target takes 10 ({@damage 3d6}) lightning damage, and it must succeed on a {@dc 14} Constitution saving throw or become {@condition blinded} for the next {@dice 2d4} hours."
+						"When a creature moves within 30 feet of a kraken's grave or starts its turn there, that creature must succeed on a {@dc 14} Dexterity ({@skill Stealth}) check or it disturbs the grave. If a creature disturbs the grave, a tendril made of lightning stretches from the ground and attacks the creature with a {@hit 7} bonus to hit. On a hit, the target takes 10 ({@damage 3d6}) Lightning damage, and it must succeed on a {@dc 14} Constitution saving throw or become {@condition blinded} for the next {@dice 2d4} hours."
 					]
 				},
 				{
@@ -7640,7 +7640,7 @@
 						"When aboleths die, their souls sometimes gather in clusters called lure lights. These 100-foot-diameter collections of pale, yellow lights are found in the deep ocean below depths of 1,000 feet. They glow with bright light in a 100-foot radius and dim light for another 100 feet.",
 						"Any creature that can see the lure lights must succeed on a {@dc 14} Wisdom saving throw or be {@condition charmed} by the lights for 24 hours or until the lights are destroyed. A creature that succeeds on the saving throw is immune to the effect of the lure lights for 24 hours.",
 						"While {@condition charmed} by the lights, a creature can't willingly move out of line of sight of them and defends them to the death. If forcibly moved away from the lights, the creature tries to find its way back to them. The creature can't take a short or long rest while under this effect. After 24 hours, the {@condition charmed} creature gains one level of {@condition exhaustion} and must repeat the saving throw if it is within line of sight of the lights, ending the effect on itself on a success. If the lights aren't within line of sight at this time, the creature succeeds automatically.",
-						"Each cluster of lure lights has AC 17, 100 hit points, and immunity to necrotic and poison damage."
+						"Each cluster of lure lights has AC 17, 100 hit points, and immunity to necrotic and Poison damage."
 					]
 				},
 				{
@@ -7726,7 +7726,7 @@
 							"type": "entries",
 							"name": "Evocation",
 							"entries": [
-								"These ferocious storms are wracked with thunderbolts, driving sheets of acid rain, exploding meteors, and other dangers. After each day of the storm, every component aboard the ship takes {@damage 1d10} fire, {@damage 1d10} acid, and {@damage 1d10} lightning damage. In addition, roll a {@damage d20} and add the crew's quality. On a 10 or less, the crew's quality decreases by 1, and {@dice 1d6} members of the crew are killed."
+								"These ferocious storms are wracked with thunderbolts, driving sheets of acid rain, exploding meteors, and other dangers. After each day of the storm, every component aboard the ship takes {@damage 1d10} fire, {@damage 1d10} acid, and {@damage 1d10} Lightning damage. In addition, roll a {@damage d20} and add the crew's quality. On a 10 or less, the crew's quality decreases by 1, and {@dice 1d6} members of the crew are killed."
 							]
 						},
 						{
@@ -7747,7 +7747,7 @@
 							"type": "entries",
 							"name": "Transmutation",
 							"entries": [
-								"These violently unpredictable storms cause the waves to warp and twist. The storm transforms the water around the ship into an amalgamation of ice, stone, and stranger materials, making travel difficult and damaging the ship. The ship's hull takes {@damage 4d10} bludgeoning damage, and the ship's speed decreases by half during the storm."
+								"These violently unpredictable storms cause the waves to warp and twist. The storm transforms the water around the ship into an amalgamation of ice, stone, and stranger materials, making travel difficult and damaging the ship. The ship's hull takes {@damage 4d10} Bludgeoning damage, and the ship's speed decreases by half during the storm."
 							]
 						}
 					]
@@ -7797,7 +7797,7 @@
 					"name": "Sapping Snow",
 					"entries": [
 						"Sapping snow\u2014that's what aquatic explorers call the powdery remains of dead organisms that cover the ocean floor. When this substance is imbued with necromantic magic, it becomes a life-leeching detritus.",
-						"Whenever a creature starts its turn touching sapping snow, that creature must succeed on a {@dc 15} Constitution saving throw or take 10 ({@damage 3d6}) necrotic damage. The creature's hit point maximum decreases by an amount equal to the necrotic damage taken. This reduction lasts until the creature finishes a long rest. If this effect reduces the creature's hit point maximum to 0, the creature dies, and its body immediately crumbles into sapping snow."
+						"Whenever a creature starts its turn touching sapping snow, that creature must succeed on a {@dc 15} Constitution saving throw or take 10 ({@damage 3d6}) Necrotic damage. The creature's hit point maximum decreases by an amount equal to the Necrotic damage taken. This reduction lasts until the creature finishes a long rest. If this effect reduces the creature's hit point maximum to 0, the creature dies, and its body immediately crumbles into sapping snow."
 					]
 				},
 				{
@@ -8495,7 +8495,7 @@
 							"source": "CoS",
 							"page": 242,
 							"entries": [
-								"A character cursed with wereraven lycanthropy gains a Dexterity of 15 if his or her score isn't already higher. Attack and damage rolls for the wereraven's bite are based on whichever is higher of the character's Strength and Dexterity. The bite of a wereraven in raven form deals 1 piercing damage (no ability modifier applies to this damage) and carries the curse of lycanthropy."
+								"A character cursed with wereraven lycanthropy gains a Dexterity of 15 if his or her score isn't already higher. Attack and damage rolls for the wereraven's bite are based on whichever is higher of the character's Strength and Dexterity. The bite of a wereraven in raven form deals 1 Piercing damage (no ability modifier applies to this damage) and carries the curse of lycanthropy."
 							]
 						},
 						{
@@ -9334,8 +9334,8 @@
 									"type": "list",
 									"items": [
 										"The ship has resistance to the following damage types: acid, fire, lightning, and thunder, as well as bludgeoning, piercing, and slashing from nonmagical attacks.",
-										"The ship is immune to cold, necrotic, poison, and psychic damage.",
-										"The ship can move through other creatures and objects as if they were {@quickref difficult terrain||3}. It takes 5 ({@damage 1d10}) force damage if it ends its turn inside an object."
+										"The ship is immune to cold, necrotic, poison, and Psychic damage.",
+										"The ship can move through other creatures and objects as if they were {@quickref difficult terrain||3}. It takes 5 ({@damage 1d10}) Force damage if it ends its turn inside an object."
 									]
 								},
 								"Crew members and officers on good and neutral ghost ships are {@creature Ghost||ghosts}. On evil ghost ships, the crew members are 90 percent {@creature Skeleton||skeletons} and {@creature Zombie||zombies} (even mix of each), 10 percent are {@creature Specter||specters}, and the officers are {@creature Wraith||wraiths}."
@@ -9867,7 +9867,7 @@
 					"rows": [
 						[
 							"1",
-							"A surge of magical energy deals the caster {@damage 1d6} force damage per level of the spell."
+							"A surge of magical energy deals the caster {@damage 1d6} Force damage per level of the spell."
 						],
 						[
 							"2",
@@ -10262,7 +10262,7 @@
 							"name": "Vulnerabilities, Resistances, and Immunities",
 							"entries": [
 								"A ship's vulnerabilities, resistances, and immunities apply to all its components, unless otherwise noted in the stat block.",
-								"Ships are typically immune to poison and psychic damage. Ships are also usually immune to the following conditions: {@condition blinded}, {@condition charmed}, {@condition deafened}, {@condition exhaustion}, {@condition frightened}, {@condition incapacitated}, {@condition paralyzed}, {@condition petrified}, {@condition poisoned}, {@condition prone}, {@condition stunned}, and {@condition unconscious}."
+								"Ships are typically immune to poison and Psychic damage. Ships are also usually immune to the following conditions: {@condition blinded}, {@condition charmed}, {@condition deafened}, {@condition exhaustion}, {@condition frightened}, {@condition incapacitated}, {@condition paralyzed}, {@condition petrified}, {@condition poisoned}, {@condition prone}, {@condition stunned}, and {@condition unconscious}."
 							]
 						}
 					]
@@ -14143,15 +14143,15 @@
 										],
 										[
 											"Success",
-											"The fire is extinguished, but the hull and {@dice 1d3} other random components take {@damage 6d6} fire damage."
+											"The fire is extinguished, but the hull and {@dice 1d3} other random components take {@damage 6d6} Fire damage."
 										],
 										[
 											"Failure",
-											"The hull and {@dice 1d3} other random components take {@damage 6d6} fire damage, and the fire continues. Make another set of checks."
+											"The hull and {@dice 1d3} other random components take {@damage 6d6} Fire damage, and the fire continues. Make another set of checks."
 										],
 										[
 											"Total Failure",
-											"The crew's quality score decreases by 1 due to injuries, while the hull and {@dice 1d3} other random components take {@damage 6d6} fire damage. The fire continues. Make another set of checks."
+											"The crew's quality score decreases by 1 due to injuries, while the hull and {@dice 1d3} other random components take {@damage 6d6} Fire damage. The fire continues. Make another set of checks."
 										]
 									]
 								}
@@ -14436,11 +14436,11 @@
 										],
 										[
 											"Failure",
-											"The ship's components each take {@damage 4d10} bludgeoning damage. The crew's quality score decreases by 1. The ship struggles, moving at half speed that day."
+											"The ship's components each take {@damage 4d10} Bludgeoning damage. The crew's quality score decreases by 1. The ship struggles, moving at half speed that day."
 										],
 										[
 											"Total Failure",
-											"The ship's components each take {@damage 10d10} bludgeoning damage. The crew's quality score decreases by 2, and 10 percent of the crew is washed overboard and lost. The ship is blown off course and struggles to recover its bearings, moving in a random direction."
+											"The ship's components each take {@damage 10d10} Bludgeoning damage. The crew's quality score decreases by 2, and 10 percent of the crew is washed overboard and lost. The ship is blown off course and struggles to recover its bearings, moving in a random direction."
 										]
 									]
 								}

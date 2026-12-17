@@ -387,7 +387,7 @@
 											"page": 3,
 											"id": "024",
 											"entries": [
-												"{@subclassFeature Channel Divinity: Destructive Wrath|Cleric|PHB|Tempest|PHB|2|PHB|Destructive Wrath} is meant to maximize lightning and thunder damage only."
+												"{@subclassFeature Channel Divinity: Destructive Wrath|Cleric|PHB|Tempest|PHB|2|PHB|Destructive Wrath} is meant to maximize lightning and Thunder damage only."
 											]
 										},
 										{
@@ -618,11 +618,11 @@
 										},
 										{
 											"type": "entries",
-											"name": "Does a monk's Purity of Body feature grant immunity to poison damage, the poisoned condition, or both?",
+											"name": "Does a monk's Purity of Body feature grant immunity to Poison damage, the poisoned condition, or both?",
 											"page": 5,
 											"id": "03c",
 											"entries": [
-												"That feature grants immunity to both. As a result, a monk with {@classFeature Purity of Body|Monk|PHB|10|PHB} can, for example, inhale a {@creature Young Green Dragon||green dragon's} poison breath unharmed. Similarly, the monk is unaffected by {@spell ray of sickness}, which both deals poison damage and imposes the {@condition poisoned} condition."
+												"That feature grants immunity to both. As a result, a monk with {@classFeature Purity of Body|Monk|PHB|10|PHB} can, for example, inhale a {@creature Young Green Dragon||green dragon's} poison breath unharmed. Similarly, the monk is unaffected by {@spell ray of sickness}, which both deals Poison damage and imposes the {@condition poisoned} condition."
 											]
 										},
 										{
@@ -1553,7 +1553,7 @@
 											"id": "09b",
 											"entries": [
 												"No, the {@spell hex} spell's description says it affects ability checks that use the chosen ability. The description says nothing about affecting attack rolls or saving throws. This means, for example, that if you choose Constitution, the spell's target doesn't suffer disadvantage when trying to maintain {@status concentration|PHB} on a spell, since {@status concentration|PHB} requires a Constitution saving throw, not a Constitution check.",
-												"Curious about the spell's intent? The spell is meant to be a classic jinx\u2014the sort seen in folklore\u2014that is useful in and out of combat. In combat, the spell provides some extra necrotic damage. Outside combat, you could foil a cunning diplomat, for example, by casting the spell and imposing disadvantage on his or her Charisma checks."
+												"Curious about the spell's intent? The spell is meant to be a classic jinx\u2014the sort seen in folklore\u2014that is useful in and out of combat. In combat, the spell provides some extra Necrotic damage. Outside combat, you could foil a cunning diplomat, for example, by casting the spell and imposing disadvantage on his or her Charisma checks."
 											]
 										},
 										{
@@ -2388,7 +2388,7 @@
 											"id": "0ea",
 											"entries": [
 												"The spell is meant to work only as long as you have the temporary hit points that the spell grants. When those temporary hit points are gone, the spell is done.",
-												"Keep in mind that temporary hit points aren't cumulative. If you have temporary hit points and receive more of them, you don't add them together, unless a game feature says you can. You decide which temporary hit points to keep. As an example, let's say you're a warlock with the {@subclassFeature Dark One's Blessing|Warlock|PHB|Fiend|PHB|1|PHB} feature, which gives you temporary hit points when you reduce a creature to 0 hit points. You currently have 2 temporary hit points remaining from {@spell armor of Agathys}, you just slew a monster, and your {@subclassFeature Dark One's Blessing|Warlock|PHB|Fiend|PHB|1|PHB} can now give you 4 temporary hit points. If you take those temporary hit points, they replace the ones from {@spell armor of Agathys} and end that spell, so you might not want to take them and keep the spell going instead, so as to continue benefiting from the cold damage it delivers."
+												"Keep in mind that temporary hit points aren't cumulative. If you have temporary hit points and receive more of them, you don't add them together, unless a game feature says you can. You decide which temporary hit points to keep. As an example, let's say you're a warlock with the {@subclassFeature Dark One's Blessing|Warlock|PHB|Fiend|PHB|1|PHB} feature, which gives you temporary hit points when you reduce a creature to 0 hit points. You currently have 2 temporary hit points remaining from {@spell armor of Agathys}, you just slew a monster, and your {@subclassFeature Dark One's Blessing|Warlock|PHB|Fiend|PHB|1|PHB} can now give you 4 temporary hit points. If you take those temporary hit points, they replace the ones from {@spell armor of Agathys} and end that spell, so you might not want to take them and keep the spell going instead, so as to continue benefiting from the Cold damage it delivers."
 											]
 										},
 										{
@@ -2402,7 +2402,7 @@
 										},
 										{
 											"type": "entries",
-											"name": "Does the blinding smite spell deal extra radiant damage on every successful attack I make while I'm concentrating on the spell, or only on the first one?",
+											"name": "Does the blinding smite spell deal extra Radiant damage on every successful attack I make while I'm concentrating on the spell, or only on the first one?",
 											"page": 16,
 											"id": "0ec",
 											"entries": [
@@ -2415,7 +2415,7 @@
 											"page": 16,
 											"id": "0ed",
 											"entries": [
-												"{@spell Chill touch} does, indeed, stop the target it hits from regaining hit points until the spell ends. This is true even if the target takes none of the necrotic damage, whether because of immunity or some other reason."
+												"{@spell Chill touch} does, indeed, stop the target it hits from regaining hit points until the spell ends. This is true even if the target takes none of the Necrotic damage, whether because of immunity or some other reason."
 											]
 										},
 										{
@@ -2628,7 +2628,7 @@
 										},
 										{
 											"type": "entries",
-											"name": "When a creature successfully saves against guardian of faith and takes 10 radiant damage, how much damage does that count against the total amount of damage the spell can deal? Is it 20 because that's how much it dealt or 10 because that's how much the target took?",
+											"name": "When a creature successfully saves against guardian of faith and takes 10 Radiant damage, how much damage does that count against the total amount of damage the spell can deal? Is it 20 because that's how much it dealt or 10 because that's how much the target took?",
 											"page": 18,
 											"entries": [
 												"It dealt 10 damage to the creature, so 10 is subtracted from the total. ({@spell guardian of faith})"
@@ -2655,7 +2655,7 @@
 										},
 										{
 											"type": "entries",
-											"name": "Does the heroes' feast spell grant immunity to poison damage or just the poison condition?",
+											"name": "Does the heroes' feast spell grant immunity to Poison damage or just the poison condition?",
 											"page": 18,
 											"id": "100",
 											"entries": [
@@ -2828,7 +2828,7 @@
 										},
 										{
 											"type": "entries",
-											"name": "If a creature under the effects of polymorph takes enough fire damage to revert to its true form and that form has fire resistance, does the true form take the full remaining damage or only half due to resistance?",
+											"name": "If a creature under the effects of polymorph takes enough Fire damage to revert to its true form and that form has fire resistance, does the true form take the full remaining damage or only half due to resistance?",
 											"page": 20,
 											"entries": [
 												"When the creature reverts to its true form, any leftover damage is subject to that form's damage resistances, if any. ({@spell polymorph})"
@@ -3142,7 +3142,7 @@
 										},
 										{
 											"type": "entries",
-											"name": "If a shadow rolls a critical hit, does it reduce the target's Strength by 2d4, as well dealing the extra necrotic damage?",
+											"name": "If a shadow rolls a critical hit, does it reduce the target's Strength by 2d4, as well dealing the extra Necrotic damage?",
 											"page": 22,
 											"id": "129",
 											"entries": [
@@ -3279,7 +3279,7 @@
 											"page": 22,
 											"id": "134",
 											"entries": [
-												"A magic weapon gives you a bonus to attack rolls and damage rolls only if its description says it does. Every magic weapon can bypass resistances and immunities to damage from nonmagical attacks, but only certain magic weapons are more accurate and damaging than their nonmagical counterparts. For example, a {@item +1 longsword} and a {@item giant slayer} both give you a +1 bonus to attack rolls and damage rolls, whereas neither a {@item flame tongue} nor a {@item frost brand} provides such a bonus. All four weapons, however, can bypass an {@creature Earth Elemental||earth elemental's} resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks.",
+												"A magic weapon gives you a bonus to attack rolls and damage rolls only if its description says it does. Every magic weapon can bypass resistances and immunities to damage from nonmagical attacks, but only certain magic weapons are more accurate and damaging than their nonmagical counterparts. For example, a {@item +1 longsword} and a {@item giant slayer} both give you a +1 bonus to attack rolls and damage rolls, whereas neither a {@item flame tongue} nor a {@item frost brand} provides such a bonus. All four weapons, however, can bypass an {@creature Earth Elemental||earth elemental's} resistance to bludgeoning, piercing, and Slashing damage from nonmagical attacks.",
 												"In short, a bonus to attack rolls and damage rolls is considered a special property of a magic weapon, not something that all magic weapons provide automatically."
 											]
 										},

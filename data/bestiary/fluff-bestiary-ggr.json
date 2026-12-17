@@ -1310,7 +1310,7 @@
 														],
 														[
 															"2",
-															"Damage Resistances. The horror has resistance to necrotic and psychic damage."
+															"Damage Resistances. The horror has resistance to necrotic and Psychic damage."
 														],
 														[
 															"3",
@@ -1318,7 +1318,7 @@
 														],
 														[
 															"4",
-															"Psychic Rebuke. When the horror takes damage from a melee attack, it can use its reaction to emit psychic energy within a 5-foot radius. Each creature in that area takes 3 ({@damage 1d6}) psychic damage (flying horror), 7 ({@damage 2d6}) psychic damage (shadow horror), or 10 ({@damage 3d6}) psychic damage (skittering horror)."
+															"Psychic Rebuke. When the horror takes damage from a melee attack, it can use its reaction to emit psychic energy within a 5-foot radius. Each creature in that area takes 3 ({@damage 1d6}) Psychic damage (flying horror), 7 ({@damage 2d6}) Psychic damage (shadow horror), or 10 ({@damage 3d6}) Psychic damage (skittering horror)."
 														]
 													]
 												},
@@ -1589,7 +1589,7 @@
 													"rows": [
 														[
 															"1",
-															"Acidic Skin. Any creature that touches the krasis or hits it with a melee attack while within 5 feet of it takes 2 ({@damage 1d4}) acid damage (category 1), 4 ({@damage 1d8}) acid damage (category 2), or 6 ({@damage 1d12}) acid damage (category 3)."
+															"Acidic Skin. Any creature that touches the krasis or hits it with a melee attack while within 5 feet of it takes 2 ({@damage 1d4}) Acid damage (category 1), 4 ({@damage 1d8}) Acid damage (category 2), or 6 ({@damage 1d12}) Acid damage (category 3)."
 														],
 														[
 															"2",

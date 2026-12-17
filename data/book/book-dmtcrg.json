@@ -824,7 +824,7 @@
 										{
 											"type": "item",
 											"name": "Creature or Trap",
-											"entry": "A creature that has resisted the corruption of its nature, or a trap that deals psychic damage."
+											"entry": "A creature that has resisted the corruption of its nature, or a trap that deals Psychic damage."
 										},
 										{
 											"type": "item",
@@ -1451,7 +1451,7 @@
 										{
 											"type": "item",
 											"name": "Creature or Trap",
-											"entry": "A Celestial or other creature that has connections to the gods, or a trap that deals radiant damage."
+											"entry": "A Celestial or other creature that has connections to the gods, or a trap that deals Radiant damage."
 										},
 										{
 											"type": "item",
@@ -5441,7 +5441,7 @@
 										{
 											"type": "item",
 											"name": "Creature or Trap",
-											"entry": "An Undead creature, or a trap that deals necrotic damage."
+											"entry": "An Undead creature, or a trap that deals Necrotic damage."
 										},
 										{
 											"type": "item",

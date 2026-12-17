@@ -281,7 +281,7 @@
 				}
 			],
 			"entries": [
-				"Your eyes become as cold as ice. You gain immunity to cold damage. In addition, you can cast the {@spell cone of cold} spell (save {@dc 15}) once. You regain the ability to cast this spell when you finish a long rest."
+				"Your eyes become as cold as ice. You gain immunity to Cold damage. In addition, you can cast the {@spell cone of cold} spell (save {@dc 15}) once. You regain the ability to cast this spell when you finish a long rest."
 			]
 		},
 		{
@@ -618,7 +618,7 @@
 			"page": 232,
 			"type": "Boon",
 			"entries": [
-				"You have resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons."
+				"You have resistance to bludgeoning, piercing, and Slashing damage from nonmagical weapons."
 			]
 		},
 		{
@@ -690,7 +690,7 @@
 				}
 			],
 			"entries": [
-				"You have immunity to fire damage. You can also cast {@spell burning hands} (save {@dc 15}) at will, without using a spell slot or any components. "
+				"You have immunity to Fire damage. You can also cast {@spell burning hands} (save {@dc 15}) at will, without using a spell slot or any components. "
 			]
 		},
 		{
@@ -723,7 +723,7 @@
 				}
 			],
 			"entries": [
-				"You have immunity to lightning and thunder damage. You can also cast {@spell thunderwave} (save {@dc 15}) at will, without using a spell slot or any components."
+				"You have immunity to lightning and Thunder damage. You can also cast {@spell thunderwave} (save {@dc 15}) at will, without using a spell slot or any components."
 			]
 		},
 		{
@@ -1100,7 +1100,7 @@
 			"page": 62,
 			"type": "Charm",
 			"entries": [
-				"When a creature you can see within 60 feet of you damages you, you can use your reaction to deal an amount of force damage to that creature equal to half the damage you took. Once used three times, the charm vanishes from you."
+				"When a creature you can see within 60 feet of you damages you, you can use your reaction to deal an amount of Force damage to that creature equal to half the damage you took. Once used three times, the charm vanishes from you."
 			]
 		},
 		{
@@ -1110,7 +1110,7 @@
 			"type": "Charm",
 			"entries": [
 				"{@note This charm can be bestowed by a {@creature chwinga|ToA} living in Icewind Dale or other cold regions by using their Magical Gift action.}",
-				"This charm has 3 charges. As a bonus action, you can expend 1 of the charm's charges to wreathe your weapon attacks with biting cold for 1 minute. Until this effect ends, you deal an extra {@damage 1d6} cold damage when you hit with a melee or ranged weapon attack. Once all its charges have been expended, this charm vanishes from you."
+				"This charm has 3 charges. As a bonus action, you can expend 1 of the charm's charges to wreathe your weapon attacks with biting cold for 1 minute. Until this effect ends, you deal an extra {@damage 1d6} Cold damage when you hit with a melee or ranged weapon attack. Once all its charges have been expended, this charm vanishes from you."
 			]
 		},
 		{
@@ -1130,7 +1130,7 @@
 			"type": "Charm",
 			"entries": [
 				"{@note This charm can be bestowed by a {@creature chwinga|ToA} living in Icewind Dale or other cold regions by using their Magical Gift action.}",
-				"This charm allows you to give yourself resistance to cold damage as an action. This benefit lasts for 24 hours, after which the charm vanishes from you."
+				"This charm allows you to give yourself resistance to Cold damage as an action. This benefit lasts for 24 hours, after which the charm vanishes from you."
 			]
 		},
 		{
@@ -1602,7 +1602,7 @@
 			"type": "Charm",
 			"entries": [
 				"{@note This charm can be bestowed by a {@creature chwinga|ToA} living in Icewind Dale or other cold regions by using their Magical Gift action.}",
-				"This charm has 5 charges. As a bonus action, you can expend 1 of the charm's charges to create a magical snowball in your hand and throw it. You must have a hand free to hold the snowball, or the charge is wasted. The snowball is a magic ranged weapon with which you are proficient. It has a normal range of 20 feet and a long range of 60 feet, it deals {@damage 1d4} cold damage on a hit, and it scores a critical hit on a roll of 19 or 20. If you score a critical hit with the snowball, the target is {@condition blinded} until the end of its next turn. The snowball vanishes immediately after you hit or miss with it, or at the end of your turn if you don't throw it. Once all its charges have been expended, this charm vanishes from you."
+				"This charm has 5 charges. As a bonus action, you can expend 1 of the charm's charges to create a magical snowball in your hand and throw it. You must have a hand free to hold the snowball, or the charge is wasted. The snowball is a magic ranged weapon with which you are proficient. It has a normal range of 20 feet and a long range of 60 feet, it deals {@damage 1d4} Cold damage on a hit, and it scores a critical hit on a roll of 19 or 20. If you score a critical hit with the snowball, the target is {@condition blinded} until the end of its next turn. The snowball vanishes immediately after you hit or miss with it, or at the end of your turn if you don't throw it. Once all its charges have been expended, this charm vanishes from you."
 			]
 		},
 		{
@@ -1628,7 +1628,7 @@
 			"source": "VNotEE",
 			"type": "Charm",
 			"entries": [
-				"Once per turn, when you hit a creature with an attack roll using a weapon or an unarmed strike, you can infuse your strike with life-stealing energy. Your attack then deals an extra {@damage 1d10} necrotic damage, and you gain 5 {@book temporary hit points|PHB|9|Temporary Hit Points}. Once used five times, the charm vanishes."
+				"Once per turn, when you hit a creature with an attack roll using a weapon or an unarmed strike, you can infuse your strike with life-stealing energy. Your attack then deals an extra {@damage 1d10} Necrotic damage, and you gain 5 {@book temporary hit points|PHB|9|Temporary Hit Points}. Once used five times, the charm vanishes."
 			]
 		},
 		{
@@ -1637,7 +1637,7 @@
 			"page": 167,
 			"type": "Charm",
 			"entries": [
-				"This charm grants you immunity to piercing and slashing damage from nonmagical attacks, but you gain vulnerability to bludgeoning damage. These effects last for 10 days, after which the charm vanishes from you."
+				"This charm grants you immunity to piercing and Slashing damage from nonmagical attacks, but you gain vulnerability to Bludgeoning damage. These effects last for 10 days, after which the charm vanishes from you."
 			]
 		},
 		{
@@ -1729,7 +1729,7 @@
 			"page": 62,
 			"type": "Charm",
 			"entries": [
-				"As an action, you create a spray of {@dice 4d10} gems in a 30-foot cone originating from you. Each creature in that area must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes an amount of bludgeoning damage equal to the number of gems created. On a successful save, a creature takes half as much damage. The gems remain after the effect ends, and each one is worth 10 gp. Once used three times, the charm vanishes from you."
+				"As an action, you create a spray of {@dice 4d10} gems in a 30-foot cone originating from you. Each creature in that area must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes an amount of Bludgeoning damage equal to the number of gems created. On a successful save, a creature takes half as much damage. The gems remain after the effect ends, and each one is worth 10 gp. Once used three times, the charm vanishes from you."
 			]
 		},
 		{
@@ -1770,7 +1770,7 @@
 			"type": "Charm",
 			"entries": [
 				"{@note This charm can be bestowed by a {@creature chwinga|ToA} living in Icewind Dale or other cold regions by using their Magical Gift action.}",
-				"This charm allows you to use your reaction when you take cold damage to reduce the damage to 0. You regain a number of hit points equal to half the cold damage you would have taken. Once you do so, the charm vanishes from you."
+				"This charm allows you to use your reaction when you take Cold damage to reduce the damage to 0. You regain a number of hit points equal to half the Cold damage you would have taken. Once you do so, the charm vanishes from you."
 			]
 		},
 		{
@@ -1801,7 +1801,7 @@
 			"page": 62,
 			"type": "Charm",
 			"entries": [
-				"As a bonus action, you can touch a nonmagical melee weapon and imbue it with magic for 1 hour. For the duration, the weapon deals an extra {@damage 1d8} force damage on a hit and deals double damage to objects and structures. Once used three times, the charm vanishes from you."
+				"As a bonus action, you can touch a nonmagical melee weapon and imbue it with magic for 1 hour. For the duration, the weapon deals an extra {@damage 1d8} Force damage on a hit and deals double damage to objects and structures. Once used three times, the charm vanishes from you."
 			]
 		},
 		{
@@ -1963,7 +1963,7 @@
 					"items": [
 						"You and your allies within 15 feet of you ignore {@quickref difficult terrain||3} caused by snow or ice.",
 						"You can see through areas heavily obscured by snow to a distance of 60 feet.",
-						"You are immune to the effects of extreme cold, as described in the {@book Dungeon Master's Guide|DMG} (though you gain no protection from cold damage)."
+						"You are immune to the effects of extreme cold, as described in the {@book Dungeon Master's Guide|DMG} (though you gain no protection from Cold damage)."
 					]
 				},
 				"Once all its charges have been expended, this charm vanishes from you."
@@ -2736,7 +2736,7 @@
 					"type": "entries",
 					"name": "Drawback",
 					"entries": [
-						"If you start your turn {@condition frightened}, you take {@damage 2d6} psychic damage."
+						"If you start your turn {@condition frightened}, you take {@damage 2d6} Psychic damage."
 					]
 				}
 			]
@@ -2905,14 +2905,14 @@
 					"type": "entries",
 					"name": "Benefit",
 					"entries": [
-						"When you hit a creature with an attack, you can choose to deal either an extra {@damage 2d6} psychic damage to the creature or {@damage 4d6} psychic damage to each other creature within 5 feet of it. After you use this benefit, you must finish a short or long rest before you can use it again."
+						"When you hit a creature with an attack, you can choose to deal either an extra {@damage 2d6} Psychic damage to the creature or {@damage 4d6} Psychic damage to each other creature within 5 feet of it. After you use this benefit, you must finish a short or long rest before you can use it again."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Drawback",
 					"entries": [
-						"Whenever you are not {@condition unconscious} and fail a saving throw, you take {@damage 2d6} psychic damage."
+						"Whenever you are not {@condition unconscious} and fail a saving throw, you take {@damage 2d6} Psychic damage."
 					]
 				}
 			]
@@ -3004,7 +3004,7 @@
 			"type": "Piety Trait",
 			"entries": [
 				"{@i Piety 25+ Heliod trait}",
-				"You grow accustomed to the blazing radiance of the sun; you have advantage on saving throws against being {@condition blinded}, and you have resistance to fire damage."
+				"You grow accustomed to the blazing radiance of the sun; you have advantage on saving throws against being {@condition blinded}, and you have resistance to Fire damage."
 			]
 		},
 		{
@@ -3282,7 +3282,7 @@
 			"type": "Piety Trait",
 			"entries": [
 				"{@i Piety 3+ Keranos trait}",
-				"As a devotee of Keranos, you have proven your wisdom and your allegiance to the storm lord. Once on each of your turns when you hit a creature with a weapon attack, you can deal an extra {@damage 1d6} lightning damage to the target. You can use this trait a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a long rest."
+				"As a devotee of Keranos, you have proven your wisdom and your allegiance to the storm lord. Once on each of your turns when you hit a creature with a weapon attack, you can deal an extra {@damage 1d6} Lightning damage to the target. You can use this trait a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a long rest."
 			]
 		},
 		{
@@ -3994,7 +3994,7 @@
 			"type": "Draconic Gift",
 			"rarity": "very rare",
 			"entries": [
-				"The psionic energy of a gem dragon empowers your mind. You gain resistance to psychic damage.",
+				"The psionic energy of a gem dragon empowers your mind. You gain resistance to Psychic damage.",
 				"In addition, you learn the {@spell telekinesis} spell. You can cast this spell without expending a spell slot. Once you cast this spell in this way, you can't do so again until you finish a long rest. You can also cast this spell using spell slots you have of the appropriate level. The spellcasting ability is Intelligence, Wisdom, or Charisma when you cast the spell with this gift (choose when you gain the gift)."
 			]
 		},
@@ -4160,7 +4160,7 @@
 			"type": "Draconic Gift",
 			"rarity": "legendary",
 			"entries": [
-				"Your skin toughens, making you resistant to certain types of physical harm. You gain resistance to piercing and slashing damage."
+				"Your skin toughens, making you resistant to certain types of physical harm. You gain resistance to piercing and Slashing damage."
 			]
 		},
 		{
@@ -4183,7 +4183,7 @@
 				}
 			],
 			"entries": [
-				"When you activate this charm, you can cast the {@spell aura of vitality} or {@spell conjure animals} spell. Alternatively, as an action, you can give up to three creatures of your choice within 30 feet of you resistance to bludgeoning, piercing, and slashing damage until the end of your next turn. The charm vanishes after you activate it."
+				"When you activate this charm, you can cast the {@spell aura of vitality} or {@spell conjure animals} spell. Alternatively, as an action, you can give up to three creatures of your choice within 30 feet of you resistance to bludgeoning, piercing, and Slashing damage until the end of your next turn. The charm vanishes after you activate it."
 			]
 		},
 		{
@@ -4549,7 +4549,7 @@
 					"type": "entries",
 					"name": "Poison Immunity",
 					"entries": [
-						"You are immune to poison damage and the {@condition poisoned} condition."
+						"You are immune to Poison damage and the {@condition poisoned} condition."
 					]
 				}
 			]

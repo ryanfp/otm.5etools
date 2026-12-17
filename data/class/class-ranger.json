@@ -2646,7 +2646,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 11th-level Drakewarden feature}",
-				"As an action, you can exhale a 30-foot cone of damaging breath or cause your drake to exhale it. Choose acid, cold, fire, lightning, or poison damage (your choice doesn't have to match your drake's Draconic Essence). Each creature in the cone must make a Dexterity saving throw against your spell save DC, taking {@damage 8d6} damage on a failed save, or half as much damage on a successful one.",
+				"As an action, you can exhale a 30-foot cone of damaging breath or cause your drake to exhale it. Choose acid, cold, fire, lightning, or Poison damage (your choice doesn't have to match your drake's Draconic Essence). Each creature in the cone must make a Dexterity saving throw against your spell save DC, taking {@damage 8d6} damage on a failed save, or half as much damage on a successful one.",
 				"This damage increases to {@damage 10d6} when you reach 15th level in this class.",
 				"Once you use this feature, you can't do so again until you finish a long rest, unless you expend a spell slot of 3rd level or higher to use it again."
 			]
@@ -3141,7 +3141,7 @@
 			"header": 1,
 			"entries": [
 				"{@i 3rd-level Fey Wanderer feature}",
-				"You can augment your weapon strikes with mind-scarring magic, drawn from the gloomy hollows of the Feywild. When you hit a creature with a weapon, you can deal an extra {@damage 1d4} psychic damage to the target, which can take this extra damage only once per turn.",
+				"You can augment your weapon strikes with mind-scarring magic, drawn from the gloomy hollows of the Feywild. When you hit a creature with a weapon, you can deal an extra {@damage 1d4} Psychic damage to the target, which can take this extra damage only once per turn.",
 				"The extra damage increases to {@damage 1d6} when you reach 11th level in this class."
 			]
 		},
@@ -3365,7 +3365,7 @@
 				{
 					"type": "list",
 					"items": [
-						"The attack's target takes {@damage 1d6} piercing damage from the swarm.",
+						"The attack's target takes {@damage 1d6} Piercing damage from the swarm.",
 						"The attack's target must succeed on a Strength saving throw against your spell save DC or be moved by the swarm up to 15 feet horizontally in a direction of your choice.",
 						"You are moved by the swarm 5 feet horizontally in a direction of your choice."
 					]
@@ -3731,7 +3731,7 @@
 			"header": 1,
 			"entries": [
 				"At 3rd level, you learn to draw on the energy of the multiverse to augment your attacks.",
-				"As a bonus action, choose one creature you can see within 30 feet of you. The next time you hit that creature on this turn with a weapon attack, all damage dealt by the attack becomes force damage, and the creature takes an extra {@damage 1d8} force damage from the attack. When you reach 11th level in this class, the extra damage increases to {@damage 2d8}."
+				"As a bonus action, choose one creature you can see within 30 feet of you. The next time you hit that creature on this turn with a weapon attack, all damage dealt by the attack becomes Force damage, and the creature takes an extra {@damage 1d8} Force damage from the attack. When you reach 11th level in this class, the extra damage increases to {@damage 2d8}."
 			]
 		},
 		{

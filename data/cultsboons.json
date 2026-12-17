@@ -10,7 +10,7 @@
 					"name": "Gaze of Corruption {@recharge}",
 					"type": "entries",
 					"entries": [
-						"The cultist targets one creature it can see within 30 feet of it. The target must succeed on a {@dc 15} Constitution saving throw or take 16 ({@damage 3d10}) necrotic damage and be {@condition poisoned} for 1 minute. The {@condition poisoned} target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+						"The cultist targets one creature it can see within 30 feet of it. The target must succeed on a {@dc 15} Constitution saving throw or take 16 ({@damage 3d10}) Necrotic damage and be {@condition poisoned} for 1 minute. The {@condition poisoned} target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
 					]
 				}
 			]
@@ -167,15 +167,15 @@
 							"type": "entries",
 							"name": "Liquid Movement",
 							"entries": [
-								"As an action, this creature can move up to 20 feet through spaces no more than an inch in diameter. It must end this movement in a space that can accommodate its full size. Otherwise, it takes 5 force damage and returns to the space where it began this movement."
+								"As an action, this creature can move up to 20 feet through spaces no more than an inch in diameter. It must end this movement in a space that can accommodate its full size. Otherwise, it takes 5 Force damage and returns to the space where it began this movement."
 							]
 						},
 						{
 							"type": "entries",
 							"name": "Slimy Organs",
 							"entries": [
-								"This creature has resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks.",
-								"Whenever this creature suffers a critical hit or is reduced to 0 hit points, it sprays acid; each creature within 5 feet of it takes acid damage equal to its number of Hit Dice."
+								"This creature has resistance to bludgeoning, piercing, and Slashing damage from nonmagical attacks.",
+								"Whenever this creature suffers a critical hit or is reduced to 0 hit points, it sprays acid; each creature within 5 feet of it takes Acid damage equal to its number of Hit Dice."
 							]
 						}
 					]
@@ -203,7 +203,7 @@
 							"type": "entries",
 							"name": "Aura of Death",
 							"entries": [
-								"This creature emanates a deathly aura that extends 30 feet in every direction from its space while it isn't incapacitated. The aura is blocked by {@quickref Cover||3||total cover}. While in the aura, the creature and any friendly Undead are immune to the {@condition frightened} condition and have resistance to radiant damage. Enemies have disadvantage on death saving throws while in the aura."
+								"This creature emanates a deathly aura that extends 30 feet in every direction from its space while it isn't incapacitated. The aura is blocked by {@quickref Cover||3||total cover}. While in the aura, the creature and any friendly Undead are immune to the {@condition frightened} condition and have resistance to Radiant damage. Enemies have disadvantage on death saving throws while in the aura."
 							]
 						}
 					]
@@ -483,7 +483,7 @@
 							"type": "entries",
 							"name": "Gnashing Jaws",
 							"entries": [
-								"{@atk mw} bonus to hit equal to this creature's proficiency bonus plus its Strength modifier, reach 5 ft., one target. {@h}{@damage 1d4} + this creature's Strength modifier piercing damage."
+								"{@atk mw} bonus to hit equal to this creature's proficiency bonus plus its Strength modifier, reach 5 ft., one target. {@h}{@damage 1d4} + this creature's Strength modifier Piercing damage."
 							]
 						},
 						{
@@ -580,7 +580,7 @@
 							"type": "entries",
 							"name": "Spore Kissed",
 							"entries": [
-								"This creature is immune to the {@condition charmed} and {@condition frightened} conditions. In addition, if it is reduced to 0 hit points, each creature within 10 feet of it takes poison damage equal to its number of Hit Dice."
+								"This creature is immune to the {@condition charmed} and {@condition frightened} conditions. In addition, if it is reduced to 0 hit points, each creature within 10 feet of it takes Poison damage equal to its number of Hit Dice."
 							]
 						}
 					]

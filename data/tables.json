@@ -75,27 +75,27 @@
 			"rows": [
 				[
 					"Acid",
-					"The corrosive spray of a black dragon's breath and the dissolving enzymes secreted by a black pudding deal acid damage."
+					"The corrosive spray of a black dragon's breath and the dissolving enzymes secreted by a black pudding deal Acid damage."
 				],
 				[
 					"Bludgeoning",
-					"Blunt force attacks\u2014hammers, falling, constriction, and the like\u2014deal bludgeoning damage."
+					"Blunt force attacks\u2014hammers, falling, constriction, and the like\u2014deal Bludgeoning damage."
 				],
 				[
 					"Cold",
-					"The infernal chill radiating from an ice devil's spear and the frigid blast of a white dragon's breath deal cold damage."
+					"The infernal chill radiating from an ice devil's spear and the frigid blast of a white dragon's breath deal Cold damage."
 				],
 				[
 					"Fire",
-					"Red dragons breathe fire, and many spells conjure flames to deal fire damage."
+					"Red dragons breathe fire, and many spells conjure flames to deal Fire damage."
 				],
 				[
 					"Force",
-					"Force is pure magical energy focused into a damaging form. Most effects that deal force damage are spells, including magic missile and spiritual weapon."
+					"Force is pure magical energy focused into a damaging form. Most effects that deal Force damage are spells, including magic missile and spiritual weapon."
 				],
 				[
 					"Lightning",
-					"A lightning bolt spell and a blue dragon's breath deal lightning damage."
+					"A lightning bolt spell and a blue dragon's breath deal Lightning damage."
 				],
 				[
 					"Necrotic",
@@ -103,15 +103,15 @@
 				],
 				[
 					"Piercing",
-					"Puncturing and impaling attacks, including spears and monsters' bites, deal piercing damage."
+					"Puncturing and impaling attacks, including spears and monsters' bites, deal Piercing damage."
 				],
 				[
 					"Poison",
-					"Venomous stings and the toxic gas of a green dragon's breath deal poison damage."
+					"Venomous stings and the toxic gas of a green dragon's breath deal Poison damage."
 				],
 				[
 					"Psychic",
-					"Mental abilities such as a mind flayer's psionic blast deal psychic damage."
+					"Mental abilities such as a mind flayer's psionic blast deal Psychic damage."
 				],
 				[
 					"Radiant",
@@ -119,11 +119,11 @@
 				],
 				[
 					"Slashing",
-					"Swords, axes, and monsters' claws deal slashing damage."
+					"Swords, axes, and monsters' claws deal Slashing damage."
 				],
 				[
 					"Thunder",
-					"A concussive burst of sound, such as the effect of the thunderwave spell, deals thunder damage."
+					"A concussive burst of sound, such as the effect of the thunderwave spell, deals Thunder damage."
 				]
 			]
 		},
@@ -205,7 +205,7 @@
 			"rows": [
 				[
 					"1",
-					"Acidic Skin. Any creature that touches the krasis or hits it with a melee attack while within 5 feet of it takes 2 (1d4) acid damage (category 1), 4 (1d8) acid damage (category 2), or 6 (1d12) acid damage (category 3)."
+					"Acidic Skin. Any creature that touches the krasis or hits it with a melee attack while within 5 feet of it takes 2 (1d4) Acid damage (category 1), 4 (1d8) Acid damage (category 2), or 6 (1d12) Acid damage (category 3)."
 				],
 				[
 					"2",

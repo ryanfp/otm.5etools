@@ -1180,7 +1180,7 @@
 											"page": 12,
 											"id": "043",
 											"entries": [
-												"For its defense, Axeholm relied heavily on ballistas\u2014massive crossbows that fire heavy bolts. A crew of three dwarves operated each ballista. Before it can be fired, a ballista must be loaded and aimed. It takes one action to load the weapon, one action to aim it, and one action to fire it. {@i Ranged Weapon Attack}: {@hit 6} to hit, range 120/480 ft., one target. {@i Hit}: 16 ({@dice 3d10}) piercing damage."
+												"For its defense, Axeholm relied heavily on ballistas\u2014massive crossbows that fire heavy bolts. A crew of three dwarves operated each ballista. Before it can be fired, a ballista must be loaded and aimed. It takes one action to load the weapon, one action to aim it, and one action to fire it. {@i Ranged Weapon Attack}: {@hit 6} to hit, range 120/480 ft., one target. {@i Hit}: 16 ({@dice 3d10}) Piercing damage."
 											]
 										},
 										{
@@ -1259,7 +1259,7 @@
 						},
 						"Entering the fortress is the characters' first challenge. The portcullis in area A1 is too heavy to lift, and its bars are too narrowly spaced for even Small characters to squeeze through. However, a Small character can squeeze through an arrow slit into {@area area A2|04e|x} or {@area A3|04f}, then attempt to raise the portcullis using the winches there. The winches are rusty and require a successful {@dc 15} Strength ({@skill Athletics}) check to turn. Each successful check allows the portcullis to be raised 5 feet.",
 						"Characters who search for another entrance can attempt {@dc 15} Wisdom ({@skill Perception}) checks. A successful check spots numerous stone chimneys protruding from the mountainside, but an earthquake after Axeholm was abandoned closed off most of those to anything but Tiny creatures. Only the chimneys leading down to {@area area A21|065|x} and {@area area A23|067|x} can be accessed by the adventurers. Scaling the mountain requires a successful {@dc 10} Strength ({@skill Athletics}) check, as there are plenty of handholds and footholds.",
-						"Crawling down a chimney to {@area area A21|065|x} or {@area area A23|067|x} requires another successful {@dc 10} Strength ({@skill Athletics}) check. If this check fails, the character falls 20 feet to the bottom of the chimney, landing in the sooty hearth and taking {@dice 2d6} bludgeoning damage. Characters who use climbing gear to scale the mountain and lower themselves down a chimney have advantage on their checks. See {@book the rulebook|PHB} for more information on {@book advantage|PHB|7|Advantage and Disadvantage}.",
+						"Crawling down a chimney to {@area area A21|065|x} or {@area area A23|067|x} requires another successful {@dc 10} Strength ({@skill Athletics}) check. If this check fails, the character falls 20 feet to the bottom of the chimney, landing in the sooty hearth and taking {@dice 2d6} Bludgeoning damage. Characters who use climbing gear to scale the mountain and lower themselves down a chimney have advantage on their checks. See {@book the rulebook|PHB} for more information on {@book advantage|PHB|7|Advantage and Disadvantage}.",
 						{
 							"type": "entries",
 							"name": "Keyed Locations",
@@ -5925,7 +5925,7 @@
 								},
 								"Ten twig dolls are bound to the charred tree, all within easy reach. A {@spell detect magic} spell reveals an aura of transmutation magic emanating from the tree and the ground in a 60-foot radius around it.",
 								"Close examination of a twig doll reveals something wrapped inside it. By breaking a doll apart, characters can see that it contains a still-beating pig's heart. Any damage to a heart kills it and causes the dead tree's roots to magically animate and erupt from the ground.",
-								"When the constricting roots erupt, each creature standing in the clearing must succeed on a {@dc 12} Dexterity saving throw or take 5 ({@dice 2d4}) bludgeoning damage and be {@condition restrained}. The creature takes this damage again at the start of each of its turns until it escapes. A creature can use an action to free itself or another creature within its reach with a successful {@dc 15} Strength ({@skill Athletics}) check, or by dealing 5 or more slashing damage against a root with a single melee weapon attack. The roots have AC 13 and immunity to all damage except slashing."
+								"When the constricting roots erupt, each creature standing in the clearing must succeed on a {@dc 12} Dexterity saving throw or take 5 ({@dice 2d4}) Bludgeoning damage and be {@condition restrained}. The creature takes this damage again at the start of each of its turns until it escapes. A creature can use an action to free itself or another creature within its reach with a successful {@dc 15} Strength ({@skill Athletics}) check, or by dealing 5 or more Slashing damage against a root with a single melee weapon attack. The roots have AC 13 and immunity to all damage except slashing."
 							]
 						},
 						{
@@ -7024,7 +7024,7 @@
 											"page": 20,
 											"id": "0ac",
 											"entries": [
-												"The sarcophagi found throughout the catacombs are carved from solid blocks of granite and sealed with heavy granite lids. The seals are airtight. Lifting a lid requires a successful {@dc 20} Strength ({@skill Athletics}) check. Each lid is a Medium object with AC 17, 12 hit points, and immunity to poison and psychic damage."
+												"The sarcophagi found throughout the catacombs are carved from solid blocks of granite and sealed with heavy granite lids. The seals are airtight. Lifting a lid requires a successful {@dc 20} Strength ({@skill Athletics}) check. Each lid is a Medium object with AC 17, 12 hit points, and immunity to poison and Psychic damage."
 											]
 										}
 									]
@@ -8207,7 +8207,7 @@
 									"id": "0b2",
 									"entries": [
 										"Each of these pits is 5 feet wide, 10 feet deep, and dug out of the earth. Rows of rusty swords are embedded into the floor of each pit, whose tops are covered by rotted wooden planks hidden under a thin layer of earth. A creature using a pole or similar tool to prod ahead detects the pit with a successful {@dc 10} Wisdom ({@skill Perception}) check.",
-										"Any creature that steps onto a pit falls into it, taking {@dice 1d6} bludgeoning damage and impaling itself on {@dice 1d4} swords, each of which deals {@dice 1d6} piercing damage."
+										"Any creature that steps onto a pit falls into it, taking {@dice 1d6} Bludgeoning damage and impaling itself on {@dice 1d4} swords, each of which deals {@dice 1d6} Piercing damage."
 									]
 								},
 								{
@@ -8234,7 +8234,7 @@
 									"page": 21,
 									"id": "0b5",
 									"entries": [
-										"Two sealed stone sarcophagi rest in alcoves dug into the south wall here. Each sarcophagus releases a cloud of corrosive dust when opened, filling the 10-foot-by-10-foot area north of the sarcophagus. Any creature in the area must make a {@dc 15} Dexterity saving throw, taking 14 ({@dice 4d6}) acid damage on a failed save, or half as much damage on a successful one. The cloud then disappears. The sarcophagi contain nothing of interest."
+										"Two sealed stone sarcophagi rest in alcoves dug into the south wall here. Each sarcophagus releases a cloud of corrosive dust when opened, filling the 10-foot-by-10-foot area north of the sarcophagus. Any creature in the area must make a {@dc 15} Dexterity saving throw, taking 14 ({@dice 4d6}) Acid damage on a failed save, or half as much damage on a successful one. The cloud then disappears. The sarcophagi contain nothing of interest."
 									]
 								},
 								{
@@ -9717,7 +9717,7 @@
 									"id": "0d2",
 									"entries": [
 										"To reach this room, the characters must clear away the rubble that seals it off, which takes a single character 40 hours. Multiple characters working together can reduce the time proportionately.",
-										"An alcove in the south wall holds the rubble of a shattered statue. An alcove to the north holds a statue of a dwarf with horns, which stares greedily at a glowing green gem in its hands. If the gem is taken, it turns to dust and the statue explodes. Any creature within 10 feet of the exploding statue must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 4d10}) piercing damage on a failed save, or half as much damage on a successful one."
+										"An alcove in the south wall holds the rubble of a shattered statue. An alcove to the north holds a statue of a dwarf with horns, which stares greedily at a glowing green gem in its hands. If the gem is taken, it turns to dust and the statue explodes. Any creature within 10 feet of the exploding statue must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 4d10}) Piercing damage on a failed save, or half as much damage on a successful one."
 									]
 								}
 							]
@@ -9824,7 +9824,7 @@
 													"page": 24,
 													"id": "0dd",
 													"entries": [
-														"Doors are made of sturdy oak fitted with iron handles and hinges. Exterior doors are barred from the inside. A creature can use an action to force open a barred door with a successful {@dc 25} Strength ({@skill Athletics}) check. Each door is a Medium object with AC 15, 30 hit points, and immunity to poison and psychic damage."
+														"Doors are made of sturdy oak fitted with iron handles and hinges. Exterior doors are barred from the inside. A creature can use an action to force open a barred door with a successful {@dc 25} Strength ({@skill Athletics}) check. Each door is a Medium object with AC 15, 30 hit points, and immunity to poison and Psychic damage."
 													]
 												},
 												{
@@ -13334,7 +13334,7 @@
 									"page": 28,
 									"id": "101",
 									"entries": [
-										"The waterfall plunges 60 feet, its mist lightly obscuring a 35-foot-long rope bridge firmly anchored to 20-foot-high ledges. The bridge is {@book difficult terrain|PHB|8|Difficult Terrain} (see {@book the rulebook|PHB}), and sags so that its midpoint is only 15 feet above the water. A creature that falls or jumps from the bridge takes no damage if it lands in the water, which is 5 feet deep in the area below the bridge. The bridge has AC 11, 30 hit points, and immunity to poison and psychic damage. The barrel crab contraptions in area G6 are too clumsy to cross the bridge without getting tangled in its ropes."
+										"The waterfall plunges 60 feet, its mist lightly obscuring a 35-foot-long rope bridge firmly anchored to 20-foot-high ledges. The bridge is {@book difficult terrain|PHB|8|Difficult Terrain} (see {@book the rulebook|PHB}), and sags so that its midpoint is only 15 feet above the water. A creature that falls or jumps from the bridge takes no damage if it lands in the water, which is 5 feet deep in the area below the bridge. The bridge has AC 11, 30 hit points, and immunity to poison and Psychic damage. The barrel crab contraptions in area G6 are too clumsy to cross the bridge without getting tangled in its ropes."
 									]
 								},
 								{
@@ -13383,14 +13383,14 @@
 									"entries": [
 										"Parked in alcoves in this otherwise empty room are two gnomish contraptions. Each resembles a crab with a barrel for a shell, six articulated metal legs, and a pair of forward-facing pincer claws. A hatch on the top of each barrel opens to reveal an interior compartment equipped with a small, leather-padded seat surrounded by levers, pedals, and gears. The barrels are not airtight.",
 										"The gnomes built these crablike contraptions to grip and move other objects, rather like crude forklifts. However, the contraptions are so clumsy that they are useless for delicate work. They are just small enough to navigate Gnomengarde's 5-foot-wide passageways.",
-										"Each barrel crab is a Large object with AC 15, 30 hit points, a Strength score of 10, and immunity to poison and psychic damage. It is designed to hold a single Small humanoid, though a Medium humanoid can fit inside with some discomfort. While in the barrel with the hatch closed, a creature has {@quickref Cover||3||total cover} against attacks from outside the contraption. It can use its action to make the contraption scuttle across the ground at a walking speed of 15 feet or make one attack with its pincer claws.",
+										"Each barrel crab is a Large object with AC 15, 30 hit points, a Strength score of 10, and immunity to poison and Psychic damage. It is designed to hold a single Small humanoid, though a Medium humanoid can fit inside with some discomfort. While in the barrel with the hatch closed, a creature has {@quickref Cover||3||total cover} against attacks from outside the contraption. It can use its action to make the contraption scuttle across the ground at a walking speed of 15 feet or make one attack with its pincer claws.",
 										{
 											"type": "entries",
 											"name": "Claws",
 											"page": 28,
 											"id": "106",
 											"entries": [
-												"{@i Melee Weapon Attack}: {@hit 2} to hit, reach 5 ft., one target. {@i Hit}: 5 ({@dice 2d4}) piercing damage, and the target is {@condition grappled} (escape {@dc 10})."
+												"{@i Melee Weapon Attack}: {@hit 2} to hit, reach 5 ft., one target. {@i Hit}: 5 ({@dice 2d4}) Piercing damage, and the target is {@condition grappled} (escape {@dc 10})."
 											]
 										}
 									]
@@ -13401,7 +13401,7 @@
 									"page": 28,
 									"id": "107",
 									"entries": [
-										"Bolted to the floor of this room is a rotating platform equipped with four heavy crossbows that reload automatically. Each crossbow comes with twenty bolts. Mounted above the crossbows at a height of 6 feet is a chair equipped with pedals that causes the entire contraption to spin counterclockwise, and with levers that reload and fire the crossbows. This clanking, clattering contraption is a Large object with AC 13, 45 hit points, and immunity to poison and psychic damage. Every time it loses 10 hit points, one of its crossbows breaks.",
+										"Bolted to the floor of this room is a rotating platform equipped with four heavy crossbows that reload automatically. Each crossbow comes with twenty bolts. Mounted above the crossbows at a height of 6 feet is a chair equipped with pedals that causes the entire contraption to spin counterclockwise, and with levers that reload and fire the crossbows. This clanking, clattering contraption is a Large object with AC 13, 45 hit points, and immunity to poison and Psychic damage. Every time it loses 10 hit points, one of its crossbows breaks.",
 										"A creature sitting in the chair can use an action to rotate the device up to 360 degrees counterclockwise and fire up to two of its crossbows in any direction. Each crossbow makes the following attack.",
 										{
 											"type": "entries",
@@ -13409,7 +13409,7 @@
 											"page": 28,
 											"id": "108",
 											"entries": [
-												"{@i Ranged Weapon Attack}: {@hit 5} to hit, range 50/200 ft., one target. {@i Hit}: 5 ({@dice 1d10}) piercing damage.",
+												"{@i Ranged Weapon Attack}: {@hit 5} to hit, range 50/200 ft., one target. {@i Hit}: 5 ({@dice 1d10}) Piercing damage.",
 												"Sitting in the chair when the characters first enter this area is the device's inventor, a {@creature rock gnome recluse|DIP} named Facktoré. When she sees strangers, Facktoré decides to test out the contraption on them. She stands down only when she or her contraption cease to function, or when she can no longer see any targets. Being deranged and utterly consumed by her work, she can barely string together a cohesive sentence, let alone advise visitors on where to go or whom to talk to."
 											]
 										}
@@ -13449,7 +13449,7 @@
 									"page": 29,
 									"id": "10b",
 									"entries": [
-										"This area is {@quickref Vision and Light||2||lightly obscured} by mist from the waterfall. The larger eastern part of the room contains two rapidly spinning devices that look like turnstiles fitted with stacks of long, sharp blades spaced 1 foot apart. The northern turnstile spins counterclockwise, while the southern one spins clockwise. Any creature that enters or starts its turn in the eastern part of the room while the blades are spinning must make a {@dc 15} Dexterity saving throw, taking 18 ({@dice 4d8}) slashing damage on a failed save, or half as much damage on a successful one.",
+										"This area is {@quickref Vision and Light||2||lightly obscured} by mist from the waterfall. The larger eastern part of the room contains two rapidly spinning devices that look like turnstiles fitted with stacks of long, sharp blades spaced 1 foot apart. The northern turnstile spins counterclockwise, while the southern one spins clockwise. Any creature that enters or starts its turn in the eastern part of the room while the blades are spinning must make a {@dc 15} Dexterity saving throw, taking 18 ({@dice 4d8}) Slashing damage on a failed save, or half as much damage on a successful one.",
 										"Set into the south wall of the smaller western part of the room is a brass lever in the down position. Pulling the lever up causes the turnstiles to stop spinning, allowing safe passage through the chamber. The rock gnomes bypass this trap by using the {@spell mage hand} cantrip to move the lever from the east doorway."
 									]
 								},
@@ -13599,7 +13599,7 @@
 									"page": 30,
 									"id": "11b",
 									"entries": [
-										"The temperature is slightly above freezing during the day and plunges at night. Whenever the temperature is at or below 0 degrees Fahrenheit, a creature exposed to the cold must make a {@dc 10} Constitution saving throw at the end of each hour. Creatures with resistance or immunity to cold damage automatically succeed on the saving throw, as do creatures wearing cold weather gear and creatures naturally adapted to cold climates. On a failed saving throw, the creature has disadvantage on ability checks, attack rolls, and saving throws, and its speed is halved. The creature freezes to death if it suffers these effects for six consecutive hours. These effects end on the creature after it spends at least an hour in a place of warmth."
+										"The temperature is slightly above freezing during the day and plunges at night. Whenever the temperature is at or below 0 degrees Fahrenheit, a creature exposed to the cold must make a {@dc 10} Constitution saving throw at the end of each hour. Creatures with resistance or immunity to Cold damage automatically succeed on the saving throw, as do creatures wearing cold weather gear and creatures naturally adapted to cold climates. On a failed saving throw, the creature has disadvantage on ability checks, attack rolls, and saving throws, and its speed is halved. The creature freezes to death if it suffers these effects for six consecutive hours. These effects end on the creature after it spends at least an hour in a place of warmth."
 									]
 								}
 							]
@@ -20543,7 +20543,7 @@
 											"page": 39,
 											"id": "180",
 											"entries": [
-												"Close examination of the bell reveals that it's thin sides are solid gold covered with peeling copper paint. The bell, which is 3 feet wide and weighs 50 pounds, hangs from an iron fixture bolted to a wooden crossbeam. A character with carpenter's tools or smith's tools can use them to detach the bell from the beam in 1 minute. Any creature under the bell when it falls must succeed on a {@dc 12} Dexterity check to get out of the way, or take 14 ({@dice 4d6}) bludgeoning damage. The gold bell is worth 2,500 gp."
+												"Close examination of the bell reveals that it's thin sides are solid gold covered with peeling copper paint. The bell, which is 3 feet wide and weighs 50 pounds, hangs from an iron fixture bolted to a wooden crossbeam. A character with carpenter's tools or smith's tools can use them to detach the bell from the beam in 1 minute. Any creature under the bell when it falls must succeed on a {@dc 12} Dexterity check to get out of the way, or take 14 ({@dice 4d6}) Bludgeoning damage. The gold bell is worth 2,500 gp."
 											]
 										}
 									]
@@ -21956,7 +21956,7 @@
 											"page": 42,
 											"id": "19b",
 											"entries": [
-												"A 10-foot-tall, wrought-iron lightning rod reaches toward the sky. During a thunderstorm, lightning strikes the rod at random intervals as determined by the DM, and is channeled through the roof to the altar in area T4. A creature that happens to be in contact with the lightning rod when it's struck by a bolt of lightning must succeed on a {@dc 15} Dexterity saving throw, taking 22 ({@dice 4d10}) lightning damage on a failed save, or half as much damage on a successful one."
+												"A 10-foot-tall, wrought-iron lightning rod reaches toward the sky. During a thunderstorm, lightning strikes the rod at random intervals as determined by the DM, and is channeled through the roof to the altar in area T4. A creature that happens to be in contact with the lightning rod when it's struck by a bolt of lightning must succeed on a {@dc 15} Dexterity saving throw, taking 22 ({@dice 4d10}) Lightning damage on a failed save, or half as much damage on a successful one."
 											]
 										}
 									]
@@ -21968,7 +21968,7 @@
 									"id": "19c",
 									"entries": [
 										"The pinnacle of the lighthouse beacon is partly open to the elements and surrounded by a narrow walkway topped by an iron railing. Three open archways allow the beacon's pulsating green light to spill westward over the sea. This light is so bright that any character who dares look directly at it is {@condition blinded} for 1 minute.",
-										"The light originates from Moesko's still-beating heart, which floats in the air 5 feet off the floor. The heart has been magically enlarged to ten times its normal size, and is considered a Small object with AC 10, 10 hit points, and immunity to psychic damage. The heart can't be moved. If reduced to 0 hit points, the heart's light goes out as the organ implodes and is destroyed, leaving no trace behind. Attacks made against the heart have disadvantage unless the attacker is immune to the {@condition blinded} condition or the heart's light is blotted out (by throwing a blanket over it, for example).",
+										"The light originates from Moesko's still-beating heart, which floats in the air 5 feet off the floor. The heart has been magically enlarged to ten times its normal size, and is considered a Small object with AC 10, 10 hit points, and immunity to Psychic damage. The heart can't be moved. If reduced to 0 hit points, the heart's light goes out as the organ implodes and is destroyed, leaving no trace behind. Attacks made against the heart have disadvantage unless the attacker is immune to the {@condition blinded} condition or the heart's light is blotted out (by throwing a blanket over it, for example).",
 										{
 											"type": "inset",
 											"name": "Exploring the Wrecks",
@@ -21976,7 +21976,7 @@
 											"id": "19d",
 											"entries": [
 												"West of the Tower of Storms are five sunken shipwrecks (areas T10 through T14), with only their masts visible. Characters intent on searching the ships for treasure will need {@sense darkvision} or magical light sources to see, as the wrecks are submerged in murky, 20-foot-deep water.",
-												"Characters atop the 80-foot-high lighthouse outcropping might try to climb down its slope to reach the water. The slope has abundant handholds but is wet, so that ascending or descending it requires a successful {@dc 10} Strength ({@skill Athletics}) check. A character who fails the check slips and falls, landing in the water below and taking {@dice 1d6} bludgeoning damage per 10 feet fallen.",
+												"Characters atop the 80-foot-high lighthouse outcropping might try to climb down its slope to reach the water. The slope has abundant handholds but is wet, so that ascending or descending it requires a successful {@dc 10} Strength ({@skill Athletics}) check. A character who fails the check slips and falls, landing in the water below and taking {@dice 1d6} Bludgeoning damage per 10 feet fallen.",
 												"Three 15-foot-long {@creature Hunter Shark||hunter sharks} glide among the wrecks. Daggermaw is the meanest and hungriest of the three, and it attacks characters without provocation after they finish searching two of the wrecks. If Daggermaw wounds a character, that character's blood in the water attracts the other two sharks, which join the fray on Daggermaw's next turn."
 											]
 										}
@@ -22445,7 +22445,7 @@
 									"page": 44,
 									"id": "1af",
 									"entries": [
-										"The ivy enveloping the manse is poisonous and makes the walls difficult to climb. Scaling a wall requires a successful {@dc 15} Strength ({@skill Athletics}) check. A creature that comes into contact with ivy must succeed on a {@dc 12} Constitution saving throw or take 2 ({@dice 1d4}) poison damage."
+										"The ivy enveloping the manse is poisonous and makes the walls difficult to climb. Scaling a wall requires a successful {@dc 15} Strength ({@skill Athletics}) check. A creature that comes into contact with ivy must succeed on a {@dc 12} Constitution saving throw or take 2 ({@dice 1d4}) Poison damage."
 									]
 								},
 								{
@@ -24362,7 +24362,7 @@
 											"page": 45,
 											"id": "1b9",
 											"entries": [
-												"The staircase climbs 10 feet to {@area area W14|1d3|x}. Its upper half has been weakened to the extent that it collapses under 50 pounds or more of weight. A creature on the collapsing stairs must make a {@dc 15} Dexterity saving throw to avoid falling onto a bed of wooden spikes planted underneath the staircase. On a failed save, the creature lands on {@dice 1d6} wooden spikes, each one dealing {@dice 1d6} piercing damage."
+												"The staircase climbs 10 feet to {@area area W14|1d3|x}. Its upper half has been weakened to the extent that it collapses under 50 pounds or more of weight. A creature on the collapsing stairs must make a {@dc 15} Dexterity saving throw to avoid falling onto a bed of wooden spikes planted underneath the staircase. On a failed save, the creature lands on {@dice 1d6} wooden spikes, each one dealing {@dice 1d6} Piercing damage."
 											]
 										}
 									]
@@ -24444,7 +24444,7 @@
 											"entries": [
 												"The well, which is 30 feet deep, contains a Gulthias tree, the roots of which extend deep underground. With little room to spread out, the tree has grown into a malformed column of twisted wood with narrow gaps between its curling branches.",
 												"Hidden in the shaft are a number of {@creature Vine Blight||vine blights}\u2014one blight plus one additional blight for each member of the party, not including sidekicks (maximum five blights). The blights form a descending column, with the closest one 5 feet below the well's mouth. With their {@sense blindsight}, they can sense intruders in the courtyard. However, they emerge to attack only when they or the Gulthias tree take damage, or when Grannoc (see {@area area W10|1c6|x}) commands them to do so. Once the blights are out of the shaft, a Medium or smaller character can climb down it, slipping between the branches of the tree with ease (no ability check needed).",
-												"The Gulthias tree is a Huge plant with blood for sap. It has AC 15, 250 hit points, vulnerability to fire damage, and no actions, reactions, or defenses. Like an ordinary tree, it's immobile. Unless it's completely uprooted, however, it regrows from its roots even if it's reduced to 0 hit points, regaining 1 hit point every 24 hours.",
+												"The Gulthias tree is a Huge plant with blood for sap. It has AC 15, 250 hit points, vulnerability to Fire damage, and no actions, reactions, or defenses. Like an ordinary tree, it's immobile. Unless it's completely uprooted, however, it regrows from its roots even if it's reduced to 0 hit points, regaining 1 hit point every 24 hours.",
 												"On any night when the moon is blood red, the Gulthias tree can spawn {@dice 2d6} {@creature Twig Blight||twig blights}, {@dice 1d6} {@creature Needle Blight||needle blights}, or {@dice 1d4} {@creature Vine Blight||vine blights}. These blights split from the tree and crawl out of the well, ready to do Grannoc's bidding."
 											]
 										},
@@ -24587,7 +24587,7 @@
 												"Hanging on a hook on the far wall is a handsome cloak that billows softly as the door opens. Against the north wall sits a wooden chest with tiny clawed feet."
 											]
 										},
-										"The chest weighs 30 pounds and is magically locked. A {@spell knock} spell unlocks it, or the chest can be smashed open. It's a Small object with AC 15, 20 hit points, and immunity to poison and psychic damage.",
+										"The chest weighs 30 pounds and is magically locked. A {@spell knock} spell unlocks it, or the chest can be smashed open. It's a Small object with AC 15, 20 hit points, and immunity to poison and Psychic damage.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -24633,7 +24633,7 @@
 									"page": 47,
 									"id": "1d6",
 									"entries": [
-										"Sections of this wood-shingled roof have collapsed into {@area area W7|1be|x}, leaving gaping holes. The westernmost 15-foot-square section of roof collapses if 50 pounds or more of weight is placed on it. Any creature standing on this section of the roof when it collapses must succeed on a {@dc 10} Dexterity saving throw or fall into area W7 below, taking 3 ({@dice 1d6}) bludgeoning damage on impact."
+										"Sections of this wood-shingled roof have collapsed into {@area area W7|1be|x}, leaving gaping holes. The westernmost 15-foot-square section of roof collapses if 50 pounds or more of weight is placed on it. Any creature standing on this section of the roof when it collapses must succeed on a {@dc 10} Dexterity saving throw or fall into area W7 below, taking 3 ({@dice 1d6}) Bludgeoning damage on impact."
 									]
 								},
 								{
@@ -25076,7 +25076,7 @@
 											"page": 50,
 											"id": "200",
 											"entries": [
-												"Any damage or other effects that occur as a result of an attack hitting a target are described here. As the DM, you can take average damage or roll the damage; for this reason, both the average damage and the die expression are presented. For example, a monster might deal 4 ({@dice 1d8}) slashing damage with its longsword. That notation means you can have the monster deal 4 damage, or you can roll {@dice 1d8} to determine the damage."
+												"Any damage or other effects that occur as a result of an attack hitting a target are described here. As the DM, you can take average damage or roll the damage; for this reason, both the average damage and the die expression are presented. For example, a monster might deal 4 ({@dice 1d8}) Slashing damage with its longsword. That notation means you can have the monster deal 4 damage, or you can roll {@dice 1d8} to determine the damage."
 											]
 										}
 									]

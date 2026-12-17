@@ -11,7 +11,7 @@
 					"type": "utility",
 					"activation": {
 						"type": "reaction",
-						"condition": "which you take when you take acid, cold, fire, lightning, or thunder damage"
+						"condition": "which you take when you take acid, cold, fire, lightning, or Thunder damage"
 					},
 					"effects": [
 						{

@@ -279,7 +279,7 @@
 											"id": "015",
 											"entries": [
 												"As their characters fight a creature, players expect to learn more about the creature's strengths, weaknesses, and abilities. It's okay to share such information with them as it becomes apparent. For example, you can describe a creature's wounds closing up when it regenerates.",
-												"Characters don't need to fight a creature to know certain facts about it. For example, a character who has the Witchlight hand background and chose a sprite for a carnival companion would know a lot about sprites, including their ability to turn {@condition invisible}. Similarly, if a character intuits that a {@creature treant}, being a creature made of wood, has vulnerability to fire damage, just smile faintly and say, \"That's a reasonable hypothesis.\" If the treant takes double damage from a {@spell fireball} spell, be sure to let players know how badly the fire hurt it.",
+												"Characters don't need to fight a creature to know certain facts about it. For example, a character who has the Witchlight hand background and chose a sprite for a carnival companion would know a lot about sprites, including their ability to turn {@condition invisible}. Similarly, if a character intuits that a {@creature treant}, being a creature made of wood, has vulnerability to Fire damage, just smile faintly and say, \"That's a reasonable hypothesis.\" If the treant takes double damage from a {@spell fireball} spell, be sure to let players know how badly the fire hurt it.",
 												"Don't be afraid to dole out information to characters who have the applicable knowledge. If you're not sure whether the characters possess such knowledge, have them make an Intelligence check (see the {@book Dungeon Master's Guide|DMG} for more guidance about {@book ability checks|DMG|8|Ability Checks}), and share the information if one or more characters succeed on the check."
 											]
 										}
@@ -2327,7 +2327,7 @@
 									"type": "list",
 									"items": [
 										"Zephixo (chaotic good) speaks Common, Dwarvish, Gnomish, and Sylvan.",
-										"He has {@sense darkvision} out to a range of 60 feet, resistance to poison damage, and advantage on saving throws against poison."
+										"He has {@sense darkvision} out to a range of 60 feet, resistance to Poison damage, and advantage on saving throws against poison."
 									]
 								},
 								"Zephixo beckons visitors toward his \"All-Seeing Eye\" contraption. If the characters look into the eye, ask each player to write down their character's name alongside the name of a creature the character fears. Collect their notes and refer to them during the ride. Characters who don't gaze into the All-Seeing Eye can still enter the mine, at the cost of having a much less exhilarating experience.",
@@ -2974,7 +2974,7 @@
 									]
 								},
 								"The carnival's wagons are located behind the Big Top, protected by a 20-foot-high, 5-foot-thick wall of thorns. When a member of the carnival staff stands within 1 foot of the wall, the thorns part to form an 8-foot-high, 4-foot-wide doorway in front of the staff member. This door remains open for 10 seconds, then disappears as thorny vines fill the opening once more. The wall is magical and also impervious to damage. The wall grants {@quickref cover||3||three-quarters cover} to creatures behind it.",
-								"A creature can move through the wall of thorns, albeit slowly and painfully. It costs 8 feet of movement to move through 1 foot of the wall. The first time a creature enters the wall on a turn or ends its turn there, it must make a {@dc 15} Dexterity saving throw, taking 4 ({@dice 1d8}) piercing damage on a failed save, or half as much damage on a successful one. Whenever a creature ends its turn in the wall, trumpet-shaped flowers burst from the brambles nearby and honk an alarm that is audible up to 50 feet away.",
+								"A creature can move through the wall of thorns, albeit slowly and painfully. It costs 8 feet of movement to move through 1 foot of the wall. The first time a creature enters the wall on a turn or ends its turn there, it must make a {@dc 15} Dexterity saving throw, taking 4 ({@dice 1d8}) Piercing damage on a failed save, or half as much damage on a successful one. Whenever a creature ends its turn in the wall, trumpet-shaped flowers burst from the brambles nearby and honk an alarm that is audible up to 50 feet away.",
 								{
 									"type": "entries",
 									"name": "Circle of Wagons",
@@ -4346,7 +4346,7 @@
 									]
 								},
 								"The leaning tower is 50 feet tall and 20 feet in diameter, with an open door at the bottom on the side opposite where the basket is hanging. The interior of the tower is empty except for a flight of stairs that spirals up the inside wall to an opening in the ceiling that leads to the crenellated roof.",
-								"Black brambles cover the ground within 30 feet of the tower, clustering in a dense patch around the open doorway. These brambles are {@quickref difficult terrain||3}. Each 5-foot-square section has AC 11, 15 hit points, immunity to psychic damage, and vulnerability to fire damage.",
+								"Black brambles cover the ground within 30 feet of the tower, clustering in a dense patch around the open doorway. These brambles are {@quickref difficult terrain||3}. Each 5-foot-square section has AC 11, 15 hit points, immunity to Psychic damage, and vulnerability to Fire damage.",
 								{
 									"type": "entries",
 									"name": "Plea for Help",
@@ -4381,7 +4381,7 @@
 													"page": 69,
 													"id": "130",
 													"entries": [
-														"Melee Weapon Attack: {@hit 8} to hit, reach 5 ft., one target. Hit: 8 ({@dice 1d4 + 6}) piercing damage."
+														"Melee Weapon Attack: {@hit 8} to hit, reach 5 ft., one target. Hit: 8 ({@dice 1d4 + 6}) Piercing damage."
 													]
 												}
 											]
@@ -4519,7 +4519,7 @@
 													"page": 70,
 													"id": "13b",
 													"entries": [
-														"Melee Weapon Attack: {@hit 5} to hit, reach 5 ft., one target. Hit: 7 ({@dice 3d4}) bludgeoning damage."
+														"Melee Weapon Attack: {@hit 5} to hit, reach 5 ft., one target. Hit: 7 ({@dice 3d4}) Bludgeoning damage."
 													]
 												}
 											]
@@ -6175,8 +6175,8 @@
 												{
 													"type": "list",
 													"items": [
-														"The wicker basket, which can carry up to 750 pounds, is a Large object with AC 11, 27 hit points, and immunity to poison and psychic damage.",
-														"The balloon, which contains the swamp gas that provides lift, is a Huge object with AC 11, 15 hit points, and immunity to poison and psychic damage. If the balloon drops to 0 hit points, it bursts, and the vehicle loses the ability to fly."
+														"The wicker basket, which can carry up to 750 pounds, is a Large object with AC 11, 27 hit points, and immunity to poison and Psychic damage.",
+														"The balloon, which contains the swamp gas that provides lift, is a Huge object with AC 11, 15 hit points, and immunity to poison and Psychic damage. If the balloon drops to 0 hit points, it bursts, and the vehicle loses the ability to fly."
 													]
 												},
 												"To rise into the air, the balloon must be filled with swamp gas. A flap at the bottom of the balloon lets the gas in, and the balloon takes 10 minutes to fill when empty. Once filled, the balloon rises into the air. One can force the balloon to land by using an action to open a flap at the top of the balloon, which allows the swamp gas to escape. To reach this flap, one must climb or fly to the top of the balloon, 20 feet above the basket. The balloon's rigging makes such a climb possible.",
@@ -6287,7 +6287,7 @@
 													"page": 77,
 													"id": "15e",
 													"entries": [
-														"Typically used to heat Bavlorna's cauldron in {@adventure area D18|WBtW|3|D18. Bavlorna's Cauldron}, six of these coals were brought to the balloon factory by saboteurs who wanted to burn it down. The coals are Tiny animated objects that skip and bounce around. Each one has AC 18; 6 hit points; a speed of 30 feet; and immunity to fire, poison, and psychic damage. A coal's Dexterity is 20, its Constitution is 10, and its other ability scores are 1. Throwing a bucket of water on a coal requires a successful ranged attack, and the bucket is treated as an improvised weapon. A bucket of water deals {@dice 1d6} damage to a coal. An animated coal that is submerged in water takes the damage at the start of each of its turns until it is no longer submerged. A coal reduced to 0 hit points is inanimate and harmless.",
+														"Typically used to heat Bavlorna's cauldron in {@adventure area D18|WBtW|3|D18. Bavlorna's Cauldron}, six of these coals were brought to the balloon factory by saboteurs who wanted to burn it down. The coals are Tiny animated objects that skip and bounce around. Each one has AC 18; 6 hit points; a speed of 30 feet; and immunity to fire, poison, and Psychic damage. A coal's Dexterity is 20, its Constitution is 10, and its other ability scores are 1. Throwing a bucket of water on a coal requires a successful ranged attack, and the bucket is treated as an improvised weapon. A bucket of water deals {@dice 1d6} damage to a coal. An animated coal that is submerged in water takes the damage at the start of each of its turns until it is no longer submerged. A coal reduced to 0 hit points is inanimate and harmless.",
 														"Each coal can take the following action on its turn:",
 														{
 															"type": "inset",
@@ -6299,7 +6299,7 @@
 																	"page": 77,
 																	"id": "160",
 																	"entries": [
-																		"Melee Weapon Attack: {@hit 7} to hit, reach 5 ft., one target. Hit: 2 ({@dice 1d4}) fire damage, and the target catches fire if it is flammable. Until a creature takes an action to douse the fire, the target takes 2 ({@dice 1d4}) fire damage at the start of each of its turns."
+																		"Melee Weapon Attack: {@hit 7} to hit, reach 5 ft., one target. Hit: 2 ({@dice 1d4}) Fire damage, and the target catches fire if it is flammable. Until a creature takes an action to douse the fire, the target takes 2 ({@dice 1d4}) Fire damage at the start of each of its turns."
 																	]
 																}
 															]
@@ -6513,7 +6513,7 @@
 											]
 										},
 										"Justice in the Soggy Court is carried out using trials by combat. Prisoners fight for their freedom here, as do those who want to challenge the monarch for the right to rule.",
-										"The grounds are 20 feet in diameter. Combatants are shackled by one wrist or ankle to a 10-foot length of chain attached to the tree. Each chain has AC 19, 11 hit points, and immunity to poison and psychic damage. Using an action, a creature can pull a chain free of the tree with a successful {@dc 17} Strength ({@skill Athletics}) check.",
+										"The grounds are 20 feet in diameter. Combatants are shackled by one wrist or ankle to a 10-foot length of chain attached to the tree. Each chain has AC 19, 11 hit points, and immunity to poison and Psychic damage. Using an action, a creature can pull a chain free of the tree with a successful {@dc 17} Strength ({@skill Athletics}) check.",
 										{
 											"type": "entries",
 											"id": "174",
@@ -6619,7 +6619,7 @@
 													"page": 82,
 													"id": "17f",
 													"entries": [
-														"If the characters steal this balloon, it delivers them to {@area area M16|32a|x} of Motherhorn (see {@adventure chapter 4|WBtW|4}) unless they have a trained pilot who can fly it elsewhere. The balloon harnesses the energy of a rain cloud to stay aloft. To use the balloon, the harnessed cloud must be charged with electrical energy. This can be accomplished by dealing more than 20 lightning damage to the cloud from a single source, or by surrounding it with electrically charged storm clouds for at least 10 minutes. Once charged, the balloon can stay airborne for 8 hours, moving at up to 8 miles per hour. If the balloon loses its charge while aloft, it plummets to the ground.",
+														"If the characters steal this balloon, it delivers them to {@area area M16|32a|x} of Motherhorn (see {@adventure chapter 4|WBtW|4}) unless they have a trained pilot who can fly it elsewhere. The balloon harnesses the energy of a rain cloud to stay aloft. To use the balloon, the harnessed cloud must be charged with electrical energy. This can be accomplished by dealing more than 20 Lightning damage to the cloud from a single source, or by surrounding it with electrically charged storm clouds for at least 10 minutes. Once charged, the balloon can stay airborne for 8 hours, moving at up to 8 miles per hour. If the balloon loses its charge while aloft, it plummets to the ground.",
 														"The vessel has two separate parts: the wooden basket that doubles as the merchant's stall, and the balloon, which includes the rain cloud plus the net and lines that hold it in place and attach it to the basket. Each part has its own statistics:",
 														{
 															"type": "list",
@@ -6628,12 +6628,12 @@
 																{
 																	"type": "item",
 																	"name": "Basket",
-																	"entry": "The basket, which can hold up to 750 pounds, has AC 13, 27 hit points, and immunity to poison and psychic damage."
+																	"entry": "The basket, which can hold up to 750 pounds, has AC 13, 27 hit points, and immunity to poison and Psychic damage."
 																},
 																{
 																	"type": "item",
 																	"name": "Balloon",
-																	"entry": "The balloon has AC 11, 50 hit points, and immunity to lightning, poison, psychic, and thunder damage. If the balloon drops to 0 hit points, the cloud dissipates, and the vehicle loses the ability to fly."
+																	"entry": "The balloon has AC 11, 50 hit points, and immunity to lightning, poison, psychic, and Thunder damage. If the balloon drops to 0 hit points, the cloud dissipates, and the vehicle loses the ability to fly."
 																}
 															]
 														},
@@ -7756,7 +7756,7 @@
 													"id": "1a9",
 													"entries": [
 														"A {@spell detect magic} spell reveals an aura of conjuration magic around the freestanding mirror, which acts as a portal. Touching the reflective surface of the mirror while speaking the command word, \"bandersnatch,\" causes the surface to become a swirling vortex of mist. A creature that steps into this vortex is instantly transported to the Hall of Illusions in the Witchlight Carnival (see {@area chapter 1|0a6|x}). In the Hall of Illusions, the portal resembles an oval doorway of swirling mist that remains active for 1 minute. While the portal is active, a creature in the Hall of Illusions can pass through it and reappear in front of the mirror or in the nearest unoccupied space. Once the portal closes, it can't be reopened except by touching the mirror's surface and speaking the password again.",
-														"Breaking the mirror renders it nonmagical and closes the portal instantly. The mirror is a Medium object with AC 13, 4 hit points, and immunity to poison and psychic damage."
+														"Breaking the mirror renders it nonmagical and closes the portal instantly. The mirror is a Medium object with AC 13, 4 hit points, and immunity to poison and Psychic damage."
 													]
 												},
 												{
@@ -7851,7 +7851,7 @@
 													"page": 90,
 													"id": "1b4",
 													"entries": [
-														"A 7-foot-long, 5-foot-wide wasp nest clings to a shadowy corner above the door at the top of the stairs, outside area B13. The nest is a Medium object with AC 11, 12 hit points, and immunity to poison and psychic damage. It holds a {@creature Swarm of Wasps||swarm of insects (wasps)} that is {@condition incapacitated} and remains so until the nest is disturbed or damaged. Part of the nest overlaps the door, and opening the door disturbs the nest.",
+														"A 7-foot-long, 5-foot-wide wasp nest clings to a shadowy corner above the door at the top of the stairs, outside area B13. The nest is a Medium object with AC 11, 12 hit points, and immunity to poison and Psychic damage. It holds a {@creature Swarm of Wasps||swarm of insects (wasps)} that is {@condition incapacitated} and remains so until the nest is disturbed or damaged. Part of the nest overlaps the door, and opening the door disturbs the nest.",
 														"While the wasps are in the nest, any damage dealt to the nest applies to the swarm as well. Once it emerges from the nest, the swarm is hostile toward all other creatures on the stairs. The swarm pursues creatures that flee into the cottage, but not creatures that jump or fall into the lake."
 													]
 												}
@@ -8092,7 +8092,7 @@
 															"type": "list",
 															"items": [
 																"The bottom shelf holds three magic potions with labels in Elvish: a {@item potion of diminution} labeled \"Shrink,\" a {@item potion of growth} labeled \"Grow,\" and a {@item potion of invisibility} labeled \"Vanish.\"",
-																"The top shelf holds a stuffed cat that shambles to life when the cabinet is opened. The cat formerly belonged to Bavlorna's sister, Endelyn. (She suspects Bavlorna stole the cat, but she has no proof.) The cat, {@creature Gloam|WBtW}, is hostile toward all creatures except Bavlorna. It uses the {@creature cat} stat block, except it is an Undead, has immunity to poison damage, and is immune to {@condition exhaustion} and the {@condition poisoned} condition. On its first turn in combat or when it is reduced to 0 hit points, the cat expels a cloud of dust that acts as {@item dust of sneezing and choking}."
+																"The top shelf holds a stuffed cat that shambles to life when the cabinet is opened. The cat formerly belonged to Bavlorna's sister, Endelyn. (She suspects Bavlorna stole the cat, but she has no proof.) The cat, {@creature Gloam|WBtW}, is hostile toward all creatures except Bavlorna. It uses the {@creature cat} stat block, except it is an Undead, has immunity to Poison damage, and is immune to {@condition exhaustion} and the {@condition poisoned} condition. On its first turn in combat or when it is reduced to 0 hit points, the cat expels a cloud of dust that acts as {@item dust of sneezing and choking}."
 															]
 														}
 													]
@@ -8122,7 +8122,7 @@
 													]
 												},
 												"This is Bavlorna's aviary, where she uses taxidermy birds to send and receive messages from her coven sisters. Outside two of the room's windows are small wooden balconies, each one corresponding to a sister. The word \"Thither\" is scrawled above the window to the east balcony, while the word \"Yon\" is scrawled above the window to the north balcony. Messages meant for a particular sister are sent from the corresponding balcony.",
-												"On the pedestals are cages that hold seven birds, each of which has the head of one avian species and the body of another. They squawk and flutter about anxiously if the drapes covering their cages are removed. Each bird uses the {@creature hawk} stat block, except it is an Undead, has immunity to poison damage, and is immune to {@condition exhaustion} and the {@condition poisoned} condition."
+												"On the pedestals are cages that hold seven birds, each of which has the head of one avian species and the body of another. They squawk and flutter about anxiously if the drapes covering their cages are removed. Each bird uses the {@creature hawk} stat block, except it is an Undead, has immunity to Poison damage, and is immune to {@condition exhaustion} and the {@condition poisoned} condition."
 											]
 										},
 										{
@@ -8230,7 +8230,7 @@
 													]
 												},
 												"Bavlorna distills her supply of mushroom-based alcohol here. The complex network of copper tubes takes up much of the room. Six buckets collect the stinking alcohol. The barrels are filled with this homemade brew, and each one weighs 250 pounds.",
-												"The still's structural integrity is on the brink of failure. Any creature that disturbs the distillery must succeed on a {@dc 12} Dexterity saving throw or knock something loose or out of alignment. On a failed save, roll a {@dice d8}. On a 1, the still explodes, blowing out the glass window but leaving the barrels intact. When the explosion occurs, each creature in the room must make a {@dc 15} Dexterity saving throw, taking 10 ({@dice 3d6}) fire damage on a failed save, or half as much damage on a successful one."
+												"The still's structural integrity is on the brink of failure. Any creature that disturbs the distillery must succeed on a {@dc 12} Dexterity saving throw or knock something loose or out of alignment. On a failed save, roll a {@dice d8}. On a 1, the still explodes, blowing out the glass window but leaving the barrels intact. When the explosion occurs, each creature in the room must make a {@dc 15} Dexterity saving throw, taking 10 ({@dice 3d6}) Fire damage on a failed save, or half as much damage on a successful one."
 											]
 										},
 										{
@@ -8363,7 +8363,7 @@
 															]
 														},
 														"To grab hold of something and pull it from the statue's mouth, a character must say the name of what they desire. If the desired thing is in the extradimensional space, it materializes in the character's hand. If you're using the \"Lost Things\" adventure hook and Bavlorna has turned one or more of the characters' long-lost possessions into magic items, these items can be retrieved from the statue's extradimensional space.",
-														"The bronze frog statue weighs 750 pounds and is a Medium object with AC 19, 32 hit points, and immunity to poison and psychic damage. If the statue is destroyed, the extradimensional space collapses, and everything once contained there becomes lost in the Astral Plane.",
+														"The bronze frog statue weighs 750 pounds and is a Medium object with AC 19, 32 hit points, and immunity to poison and Psychic damage. If the statue is destroyed, the extradimensional space collapses, and everything once contained there becomes lost in the Astral Plane.",
 														{
 															"type": "image",
 															"href": {
@@ -9034,7 +9034,7 @@
 								},
 								"The tree is a {@creature treant} named Little Oak. If they see strangers, the children scamper up ladders and take cover in their treehouse. Their leader, Will of the Feywild, barks at the adventurers, \"Stand down or face merry hell!\" Little Oak provides a home for this gang of rascals, all of whom escaped captivity in Loomlurch with Will's help.",
 								"Adventurers who threaten the children incur the wrath of Little Oak, which uproots itself and thunders to their defense. If the treant or one of its animated trees reduces a character to 0 hit points with a melee attack, it knocks the character {@condition unconscious} instead of dealing a mortal wound. {@condition Unconscious} characters are either tied up and questioned by Will or dragged to another part of the forest away from Little Oak.",
-								"If Little Oak is reduced to 0 hit points, the treant topples, destroying the Getaway Gang's treehouse and dealing 10 ({@dice 3d6}) bludgeoning damage to each creature inside it.",
+								"If Little Oak is reduced to 0 hit points, the treant topples, destroying the Getaway Gang's treehouse and dealing 10 ({@dice 3d6}) Bludgeoning damage to each creature inside it.",
 								{
 									"type": "entries",
 									"name": "Will of the Feywild",
@@ -11985,7 +11985,7 @@
 													"page": 121,
 													"id": "24e",
 													"entries": [
-														"Five scarecrows are staked in a line near the pumpkin patch, and a {@spell detect magic} spell reveals an aura of abjuration magic around each one. If an intruder moves within 50 feet of any of them, all five scarecrows scream loudly enough to alert everyone inside Loomlurch. Each scarecrow is a Medium object with AC 11, 5 hit points, vulnerability to fire damage, and immunity to poison and psychic damage."
+														"Five scarecrows are staked in a line near the pumpkin patch, and a {@spell detect magic} spell reveals an aura of abjuration magic around each one. If an intruder moves within 50 feet of any of them, all five scarecrows scream loudly enough to alert everyone inside Loomlurch. Each scarecrow is a Medium object with AC 11, 5 hit points, vulnerability to Fire damage, and immunity to poison and Psychic damage."
 													]
 												}
 											]
@@ -12069,7 +12069,7 @@
 												"The beat of a drum erupts from out of the woodwork as all six small doors spring open at once. A troop of cask-shaped tin soldiers marches into view. A drum waddles behind one of them on stocky legs, striking itself with a pair of tiny drumstick arms."
 											]
 										},
-										"The six tin soldiers operate as a unit and march to the beat of the drum, which is a Small animated object with AC 16, 25 hit points, a walking speed of 30 feet, {@sense blindsight} out to a range of 30 feet, and no effective attacks. Its ability scores are Strength 6, Dexterity 14, Constitution 10, Intelligence 3, Wisdom 3, and Charisma 1. The drum can't be {@condition blinded}, {@condition charmed}, {@condition deafened}, {@condition frightened}, {@condition paralyzed}, {@condition petrified}, or {@condition poisoned}, and it's immune to poison and psychic damage. Its drumbeat can be heard out to a range of 60 feet. All tin soldiers that can hear the beating drum gain a +2 bonus to their damage rolls. If the drum is destroyed, every tin soldier within 60 feet of it is {@condition stunned} until the end of its next turn.",
+										"The six tin soldiers operate as a unit and march to the beat of the drum, which is a Small animated object with AC 16, 25 hit points, a walking speed of 30 feet, {@sense blindsight} out to a range of 30 feet, and no effective attacks. Its ability scores are Strength 6, Dexterity 14, Constitution 10, Intelligence 3, Wisdom 3, and Charisma 1. The drum can't be {@condition blinded}, {@condition charmed}, {@condition deafened}, {@condition frightened}, {@condition paralyzed}, {@condition petrified}, or {@condition poisoned}, and it's immune to poison and Psychic damage. Its drumbeat can be heard out to a range of 60 feet. All tin soldiers that can hear the beating drum gain a +2 bonus to their damage rolls. If the drum is destroyed, every tin soldier within 60 feet of it is {@condition stunned} until the end of its next turn.",
 										{
 											"type": "entries",
 											"id": "256",
@@ -12334,7 +12334,7 @@
 													"id": "26f",
 													"entries": [
 														"Three children are working here when the characters arrive: Yevelda (an 8-year-old female goblin), Callybon (an 11-year-old female forest gnome), and her brother, Pogo (a 9-year-old male forest gnome). The children are eager to escape Loomlurch but won't converse with strangers until the area is cleared of boggles.",
-														"If the characters ask the children for help navigating the hag's lair, Yevelda reveals that she knows a secret route into Skabatha's bedroom ({@area area L16|284|x}). To take that route, a character must climb out of the storeroom window, clamber across branches that grow out of the upright trees and pass above {@area area L13|271|x}, and then hop onto the windowsill of the hag's bedroom. To reach the windowsill, a character must succeed on a {@dc 13} Dexterity ({@skill Acrobatics}) check. On a failed check, the character falls 20 feet onto the roof of area L13, taking 7 ({@dice 2d6}) bludgeoning damage.",
+														"If the characters ask the children for help navigating the hag's lair, Yevelda reveals that she knows a secret route into Skabatha's bedroom ({@area area L16|284|x}). To take that route, a character must climb out of the storeroom window, clamber across branches that grow out of the upright trees and pass above {@area area L13|271|x}, and then hop onto the windowsill of the hag's bedroom. To reach the windowsill, a character must succeed on a {@dc 13} Dexterity ({@skill Acrobatics}) check. On a failed check, the character falls 20 feet onto the roof of area L13, taking 7 ({@dice 2d6}) Bludgeoning damage.",
 														"On one of her forays into the hag's private quarters, Yevelda witnessed Pud (see {@area area L8|258|x}) reporting to the hag. She hasn't told anyone about this yet and is unwilling to share her knowledge about the secret route to {@area area L16|284|x} while Pud is present."
 													]
 												},
@@ -12404,8 +12404,8 @@
 													"id": "276",
 													"entries": [
 														"This oven is large enough to cook a Medium creature whole. A 5-foot-wide iron door in the front of the oven allows one to reach into the oven's interior without disturbing the fuming cauldron that rests atop it. The oven's flames are produced by a {@creature fire elemental} that is bound inside the clay enclosure. Its coal-black eyes are visible inside the flames to anyone who peers inside the oven. While it is trapped in this manner, the elemental can't be targeted or harmed directly.",
-														"Any creature that enters the hot oven or starts its turn inside it takes 10 ({@dice 2d6 + 3}) fire damage. A character can try to shove a Medium or smaller creature into the oven, if the creature is within 5 feet of the oven's open door (see \"{@book Shoving a Creature|PHB|9|Shoving a Creature}\" in the {@book Player's Handbook|PHB}). If the creature is looking into the oven when it is shoved, the Strength ({@skill Athletics}) check to shove the creature is made with advantage.",
-														"The oven is a Large object with AC 13, 30 hit points, vulnerability to cold damage, and immunity to fire, poison, and psychic damage. If the oven is reduced to 15 hit points or fewer, the elemental escapes from captivity and occupies an open space next to the oven. The elemental waits in the kitchen for Granny Nightshade to appear, then attacks her. It attacks the characters only if they harm it."
+														"Any creature that enters the hot oven or starts its turn inside it takes 10 ({@dice 2d6 + 3}) Fire damage. A character can try to shove a Medium or smaller creature into the oven, if the creature is within 5 feet of the oven's open door (see \"{@book Shoving a Creature|PHB|9|Shoving a Creature}\" in the {@book Player's Handbook|PHB}). If the creature is looking into the oven when it is shoved, the Strength ({@skill Athletics}) check to shove the creature is made with advantage.",
+														"The oven is a Large object with AC 13, 30 hit points, vulnerability to Cold damage, and immunity to fire, poison, and Psychic damage. If the oven is reduced to 15 hit points or fewer, the elemental escapes from captivity and occupies an open space next to the oven. The elemental waits in the kitchen for Granny Nightshade to appear, then attacks her. It attacks the characters only if they harm it."
 													]
 												},
 												{
@@ -12435,7 +12435,7 @@
 													"page": 127,
 													"id": "278",
 													"entries": [
-														"The cauldron is nearly full of hot melted candy, which bubbles gently. As an action, a creature can spill the cauldron's contents onto another creature within 5 feet of it. The target must succeed on a {@dc 12} Dexterity saving throw or take 2 ({@dice 1d4}) fire damage; in addition, the creature is covered with a sticky, crunchy candy coating that is easily washed off with water."
+														"The cauldron is nearly full of hot melted candy, which bubbles gently. As an action, a creature can spill the cauldron's contents onto another creature within 5 feet of it. The target must succeed on a {@dc 12} Dexterity saving throw or take 2 ({@dice 1d4}) Fire damage; in addition, the creature is covered with a sticky, crunchy candy coating that is easily washed off with water."
 													]
 												},
 												{
@@ -12585,7 +12585,7 @@
 										"If {@creature Skabatha Nightshade|WBtW} (see {@area appendix B|462|x}) is here, she is asleep inside the dollhouse in her miniaturized form. While Granny Nightshade is sleeping, a character must succeed on a {@dc 12} Dexterity ({@skill Stealth}) check to sneak up on her without waking her. Talking near the dollhouse also awakens her.",
 										"The dollhouse is fully enclosed, rather than being open at the back as a normal dollhouse would be. A Tiny creature can enter the dollhouse through its front door or one of its windows and explore its interior, which has a gloomy foyer, parlor, kitchen, and dining room on the ground floor; two bedrooms, a sewing room, and a nonfunctional bath on the second floor; and a spooky, spacious attic. If you used the \"Lost Things\" adventure hook and Granny Nightshade stole from the characters, any items that their lost things were transformed into are kept inside the dollhouse's attic, along with the items listed in the \"Treasure\" section below.",
 										"Characters who inspect the outside of the dollhouse closely can see that the roof is hinged, like the lid of a toy box. It is held shut by an {@spell arcane lock} spell that only Granny Nightshade can bypass without using magic. No amount of brute force will open the sealed roof, but a {@spell knock} spell or similar magic opens it, granting access to the attic and its contents. Granny Nightshade also set a password (\"rumpleclump\") that, when spoken within 5 feet of the dollhouse, suppresses the {@spell arcane lock} spell for 1 minute. Cradlefall and Pincushion know the password but won't divulge it unless their very existence is threatened. Mishka (see {@area area L13|271|x}) also knows the password and shares it with any characters who are willing to help her.",
-										"Creatures inside the dollhouse can't be affected by spells or attacks that originate outside the dollhouse, and the dollhouse is enchanted to be immune to all damage. If it is knocked over, each creature inside the dollhouse must succeed on a {@dc 15} Dexterity saving throw or take {@dice 1d6} bludgeoning damage from colliding with walls, furniture, and junk.",
+										"Creatures inside the dollhouse can't be affected by spells or attacks that originate outside the dollhouse, and the dollhouse is enchanted to be immune to all damage. If it is knocked over, each creature inside the dollhouse must succeed on a {@dc 15} Dexterity saving throw or take {@dice 1d6} Bludgeoning damage from colliding with walls, furniture, and junk.",
 										{
 											"type": "entries",
 											"id": "286",
@@ -12654,7 +12654,7 @@
 												"Old, empty birdhouses are nailed to the walls of this cramped room, and a dozen birdcages hang from the ceiling. The cages are filled with tiny clockwork sparrows. As the birds' gears turn, the air thrums with rhythmic ticking. Paper and quills are heaped on a small writing desk under the cages. A pair of open windows overlook the forest beyond. Carved into the wall above one window is the word \"Hither,\" and above the other is the word \"Yon.\""
 											]
 										},
-										"Granny Nightshade uses the mechanical sparrows to relay messages to her sisters. The sparrows use the {@creature hawk} stat block but are Constructs that are immune to poison and psychic damage; the effects of exhaustion; and the {@condition charmed}, {@condition frightened}, {@condition petrified}, and {@condition poisoned} conditions.",
+										"Granny Nightshade uses the mechanical sparrows to relay messages to her sisters. The sparrows use the {@creature hawk} stat block but are Constructs that are immune to poison and Psychic damage; the effects of exhaustion; and the {@condition charmed}, {@condition frightened}, {@condition petrified}, and {@condition poisoned} conditions.",
 										"The sparrows have their names engraved on their breasts. (Example names include Glyff, Pim, and Zwee. Create others as needed.) If a creature speaks a sparrow's name aloud and gives it a task, it flies off as though affected by an {@spell animal messenger} spell. In addition to delivering spoken messages, a mechanical sparrow can also carry written letters.",
 										{
 											"type": "entries",
@@ -12864,7 +12864,7 @@
 							"id": "298",
 							"entries": [
 								"{@creature Endelyn Moongrave|WBtW} has erected copper lightning rods on mountaintops throughout Yon and uses them to harness electricity from the storms, which in turn powers the contraptions in her theater. Each lightning rod is 30 feet tall and topped with a 10-foot-diameter symbol of a sun or moon made of copper. Each hour, the rods discharge the electricity they've accumulated, sending arcs of lightning across the sky to lightning rods atop Motherhorn.",
-								"Each lightning rod is a Huge object with AC 17, 75 hit points, and immunity to lightning, poison, and psychic damage. A lightning rod has abundant handholds and footholds that allow it to be climbed without a check. It can be toppled by lashing ropes to the top of it and then pulling it over, which requires either a successful {@dc 30} Strength ({@skill Athletics}) check or the effort of multiple creatures with a combined Strength of 60 or higher. A rod can't be toppled by pulling or pushing at its base."
+								"Each lightning rod is a Huge object with AC 17, 75 hit points, and immunity to lightning, poison, and Psychic damage. A lightning rod has abundant handholds and footholds that allow it to be climbed without a check. It can be toppled by lashing ropes to the top of it and then pulling it over, which requires either a successful {@dc 30} Strength ({@skill Athletics}) check or the effort of multiple creatures with a combined Strength of 60 or higher. A rod can't be toppled by pulling or pushing at its base."
 							]
 						}
 					]
@@ -13205,7 +13205,7 @@
 									"id": "2ae",
 									"entries": [
 										"The sky darkens as a huge tornado forms and careens toward the characters. Everyone in the party (characters and nonplayer characters) must make a {@dc 17} Strength saving throw. If at least half of the party members succeed on the saving throw, none of them are swept away by the tornado.",
-										"If less than half of them succeed on the saving throw, the tornado whisks the group to a location determined by rolling on the Tornado Destinations table. Each party member takes 10 ({@dice 3d6}) force damage and falls {@condition prone} upon landing. In addition, any character whose saving throw failed by 5 or more loses one nonmagical item in transit (determined by you). The item should be something that could reasonably be snatched away by the wind, such as a belt pouch or a helmet. This item is not recoverable.",
+										"If less than half of them succeed on the saving throw, the tornado whisks the group to a location determined by rolling on the Tornado Destinations table. Each party member takes 10 ({@dice 3d6}) Force damage and falls {@condition prone} upon landing. In addition, any character whose saving throw failed by 5 or more loses one nonmagical item in transit (determined by you). The item should be something that could reasonably be snatched away by the wind, such as a belt pouch or a helmet. This item is not recoverable.",
 										{
 											"type": "table",
 											"caption": "Tornado Destinations",
@@ -13595,7 +13595,7 @@
 												"\"Well,\" declares {@creature Molliver|WBtW}, \"here we are at jolly old Rivenwish Chasm. Best stay on the bridge and not dillydally.\""
 											]
 										},
-										"The bridge is 5 feet wide, 100 feet long, and sturdy. Each 5-foot section of the wooden structure has AC 15, 30 hit points, and immunity to fire, poison, and psychic damage.",
+										"The bridge is 5 feet wide, 100 feet long, and sturdy. Each 5-foot section of the wooden structure has AC 15, 30 hit points, and immunity to fire, poison, and Psychic damage.",
 										"The chasm is haunted by three {@creature Flameskull||flameskulls}\u2014the remains of darklings who suffered from vertigo and fell to their doom before reaching the bridge's halfway point. The flameskulls hide under the bridge's midpoint. Characters who have passive Wisdom ({@skill Perception}) scores of 10 or higher aren't {@status surprised} when the flameskulls emerge from hiding and take up positions 10 feet above the bridge.",
 										"The flameskulls speak Elvish and Sylvan. Their names are Weaugh, Teaugh, and Peaugh. The flameskulls are hostile toward all other creatures in the chasm and attack without provocation. They become indifferent toward any creature that walks or runs across the bridge and makes it past the midpoint (regardless of the direction it is traveling). Weaugh, Teaugh, and Peaugh congratulate the creature on making it this far.",
 										"A character toward whom the flameskulls are indifferent can use an action to try to convince the flameskulls to let the party pass, doing so with a successful {@dc 13} Charisma ({@skill Persuasion}) check. If the flameskulls are persuaded to allow safe passage, they apologize for their unprovoked hostility before returning to their hiding spots under the bridge. From that point on, all characters in the party can cross the chasm safely in either direction.",
@@ -16598,7 +16598,7 @@
 																"If Endelyn is plotting the onlooker's demise, the image is a skeleton wearing the onlooker's clothes."
 															]
 														},
-														"Each of the three mirrors is a Small object with AC 13, 3 hit points, and immunity to poison and psychic damage. If a mirror is destroyed, poison gas billows up from its shards, filling the room. Each creature in the room must make a {@dc 11} Constitution saving throw, taking 22 ({@dice 4d10}) poison damage on a failed save, or half as much damage on a successful one. The gas doesn't spread beyond this room and dissipates quickly."
+														"Each of the three mirrors is a Small object with AC 13, 3 hit points, and immunity to poison and Psychic damage. If a mirror is destroyed, poison gas billows up from its shards, filling the room. Each creature in the room must make a {@dc 11} Constitution saving throw, taking 22 ({@dice 4d10}) Poison damage on a failed save, or half as much damage on a successful one. The gas doesn't spread beyond this room and dissipates quickly."
 													]
 												}
 											]
@@ -16772,8 +16772,8 @@
 												"A tall, thin, cloaked figure stands in the shadows. A rictus grin forms beneath the cowl as the figure pulls a lever that juts from a wall. An instant later, golden lightning leaps between the spheres, catching the shackled goblin in its path. Before you can react, the goblin transforms into a wooden mask that falls to the floor. \"Binky!\" shrieks the caged goblin."
 											]
 										},
-										"Endelyn uses the lightning-powered arcane device in this room to punish those who irritate her. The device has 3 charges and regains all expended charges after 8 hours. Pulling the lever expends 1 charge and causes a line of golden lightning, 10 feet long and 5 feet wide, to flash between the two copper spheres. Any creature in this line must succeed on a {@dc 16} Wisdom saving throw or be magically transformed into an inanimate wooden mask, along with whatever it is wearing or carrying. The mask bears a striking resemblance to the creature's visage, and the transformation lasts until the mask is targeted by a successful {@spell dispel magic} spell ({@dc 19}). Every mask created in this fashion is a Tiny wooden object with AC 15, 5 hit points, and immunity to poison and psychic damage. A mask that is reduced to 0 hit points is destroyed and can't be transformed back into the creature it once was.",
-										"Each copper rod is a Medium object with AC 15, 18 hit points, and immunity to lightning, poison, and psychic damage. The lever is a Small object with AC 15, 10 hit points, and immunity to poison and psychic damage. Destroying the lever or either rod renders the device inoperable until it is repaired.",
+										"Endelyn uses the lightning-powered arcane device in this room to punish those who irritate her. The device has 3 charges and regains all expended charges after 8 hours. Pulling the lever expends 1 charge and causes a line of golden lightning, 10 feet long and 5 feet wide, to flash between the two copper spheres. Any creature in this line must succeed on a {@dc 16} Wisdom saving throw or be magically transformed into an inanimate wooden mask, along with whatever it is wearing or carrying. The mask bears a striking resemblance to the creature's visage, and the transformation lasts until the mask is targeted by a successful {@spell dispel magic} spell ({@dc 19}). Every mask created in this fashion is a Tiny wooden object with AC 15, 5 hit points, and immunity to poison and Psychic damage. A mask that is reduced to 0 hit points is destroyed and can't be transformed back into the creature it once was.",
+										"Each copper rod is a Medium object with AC 15, 18 hit points, and immunity to lightning, poison, and Psychic damage. The lever is a Small object with AC 15, 10 hit points, and immunity to poison and Psychic damage. Destroying the lever or either rod renders the device inoperable until it is repaired.",
 										"The creature holding the lever is a {@creature darkling elder|MPMM} (see {@adventure appendix C|WBtW|8}) who takes sadistic pleasure in turning other creatures into masks. A female {@creature goblin} (neutral) named Vig is locked in one of the cages and is doomed to suffer the same fate as her friend, Binky, unless the characters intervene on her behalf. Both goblins worked the cranes in {@area area M2|2e8|x} until they accidentally dropped a backdrop in the middle of a performance, ruining the show and angering Endelyn. If the characters attack the darkling elder, it fights back. At the same time, Vig shouts in Common, \"Leave me to my fate! Bitter End can do worse than turn me into a mask!\"",
 										"As an action, a character using thieves' tools can try to pick the lock on either cage or the shackles on the chair, doing so with a successful {@dc 12} Dexterity check. The darkling carries a ring of three keys, two of which open the padlocks on the cages; the third key unlocks the chair's shackles.",
 										"Endelyn's poor treatment of her notwithstanding, Vig wants to please the hag. The goblin enjoys working at Motherhorn, though she dislikes Stagefright, the goblin master of ceremonies. Vig knows her way around Motherhorn and shares the following information with her rescuers:",
@@ -17081,9 +17081,9 @@
 													"id": "326",
 													"entries": [
 														"The Orrery of Tragedies is 20 feet tall and 60 feet in diameter. It uses magic and mathematics to produce its prognostications, and it can sift through possible futures to identify the most likely ones. As the contraption turns, it emits smoke in the form of letters that spell out predictions, which Endelyn transcribes in a black book like the ones shelved in the oracular library ({@area area M7|2ff|x}). The orrery magically predicts the future of creatures whose paths are destined to become entwined with the Hourglass Coven and who are doomed to meet a tragic end. It serves no other purpose.",
-														"The device is powered by electricity transmitted through its central element: an 80-foot-tall lightning rod that forms its vertical axis. A creature that touches any part of the lightning rod, enters the contraption's space for the first time on a turn, or starts its turn in the contraption's space must make a {@dc 15} Dexterity saving throw, taking 44 ({@dice 8d10}) lightning damage on a failed save, or half as much damage on a successful one. A creature in metal armor makes the saving throw with disadvantage.",
-														"The Orrery of Tragedies isn't one object, but dozens of smaller objects joined together. To destroy the whole thing, at least eight of its components (not including the lightning rod) must be reduced to 0 hit points. Each component is a Large object with AC 19, 27 hit points, and immunity to lightning, poison, and psychic damage.",
-														"The central lightning rod is eight 10-foot-long lightning rods attached end to end. Each smaller rod weighs 100 pounds and has AC 17, 25 hit points, and immunity to lightning, poison, and psychic damage. Reducing one of these rods to 0 hit points destroys it and causes the rods above it to fall, making the lowest rod the most obvious target. If three or more of these rods fall or are destroyed, the assembly is no longer tall enough to conduct lightning; the contraption shuts down after 1 minute and remains powerless until the lightning rod assembly is rebuilt.",
+														"The device is powered by electricity transmitted through its central element: an 80-foot-tall lightning rod that forms its vertical axis. A creature that touches any part of the lightning rod, enters the contraption's space for the first time on a turn, or starts its turn in the contraption's space must make a {@dc 15} Dexterity saving throw, taking 44 ({@dice 8d10}) Lightning damage on a failed save, or half as much damage on a successful one. A creature in metal armor makes the saving throw with disadvantage.",
+														"The Orrery of Tragedies isn't one object, but dozens of smaller objects joined together. To destroy the whole thing, at least eight of its components (not including the lightning rod) must be reduced to 0 hit points. Each component is a Large object with AC 19, 27 hit points, and immunity to lightning, poison, and Psychic damage.",
+														"The central lightning rod is eight 10-foot-long lightning rods attached end to end. Each smaller rod weighs 100 pounds and has AC 17, 25 hit points, and immunity to lightning, poison, and Psychic damage. Reducing one of these rods to 0 hit points destroys it and causes the rods above it to fall, making the lowest rod the most obvious target. If three or more of these rods fall or are destroyed, the assembly is no longer tall enough to conduct lightning; the contraption shuts down after 1 minute and remains powerless until the lightning rod assembly is rebuilt.",
 														"Contact with an antimagic field shuts down the contraption for the field's duration. A successful {@spell dispel magic} spell ({@dc 19}) causes the contraption to shut down for 1 minute, though it remains charged with lightning during this time.",
 														{
 															"type": "image",
@@ -17125,7 +17125,7 @@
 												"Two stone balconies are fringed with thick drapes of musty velvet trimmed with black lace, and the black marble railings are decorated with leering alabaster masks. A large, square mirror set in the wall behind each balcony is flanked by wooden panels painted with thunderclouds and lightning bolts. An upholstered bench on each balcony faces a grand view of the stage and the stormy sky."
 											]
 										},
-										"Each mirror is an 8-foot-square pane of two-way glass with AC 13, 4 hit points, vulnerability to bludgeoning damage, and immunity to poison and psychic damage. Hidden behind the two-way mirror is a semicircular room containing a pair of padded armchairs that face the mirror, allowing those in the chamber to observe the theater boxes without being seen."
+										"Each mirror is an 8-foot-square pane of two-way glass with AC 13, 4 hit points, vulnerability to Bludgeoning damage, and immunity to poison and Psychic damage. Hidden behind the two-way mirror is a semicircular room containing a pair of padded armchairs that face the mirror, allowing those in the chamber to observe the theater boxes without being seen."
 									]
 								},
 								{
@@ -17405,7 +17405,7 @@
 											"type": "list",
 											"items": [
 												"The paper birds are Constructs.",
-												"They have vulnerability to fire damage, immunity to poison and psychic damage, immunity to {@condition exhaustion}, and immunity to the {@condition charmed}, {@condition frightened}, and {@condition poisoned} conditions.",
+												"They have vulnerability to Fire damage, immunity to poison and Psychic damage, immunity to {@condition exhaustion}, and immunity to the {@condition charmed}, {@condition frightened}, and {@condition poisoned} conditions.",
 												"They deal damage by slicing creatures with their sharp edges (the attack is otherwise identical to the hawk's Talons attack)."
 											]
 										},
@@ -17451,8 +17451,8 @@
 													"page": 167,
 													"id": "345",
 													"entries": [
-														"The hag drinks a bottle of lightning before sitting at her desk to write, granting her flashes of inspiration. The shelves hold thirty bottles of lightning. Any creature other than Endelyn that tries to drink the lightning in a bottle takes 7 ({@dice 2d6}) lightning damage, emptying the bottle in the process.",
-														"As an action, a creature can hurl a bottle of lightning up to 30 feet, where it shatters on impact. A creature that hurls a bottle at a specific target in range must make a ranged attack against that target. On a hit, the target takes 7 ({@dice 2d6}) lightning damage."
+														"The hag drinks a bottle of lightning before sitting at her desk to write, granting her flashes of inspiration. The shelves hold thirty bottles of lightning. Any creature other than Endelyn that tries to drink the lightning in a bottle takes 7 ({@dice 2d6}) Lightning damage, emptying the bottle in the process.",
+														"As an action, a creature can hurl a bottle of lightning up to 30 feet, where it shatters on impact. A creature that hurls a bottle at a specific target in range must make a ranged attack against that target. On a hit, the target takes 7 ({@dice 2d6}) Lightning damage."
 													]
 												},
 												{
@@ -17531,7 +17531,7 @@
 									"page": 168,
 									"id": "34c",
 									"entries": [
-										"A {@spell detect magic} spell reveals an aura of abjuration magic on the door to this room. If a creature other than Endelyn touches the door, a hand of force similar to that created by the {@spell Bigby's hand} spell tries to shove the creature away from the door. The creature must succeed on a {@dc 15} Strength saving throw or be pushed off the balcony, falling onto the Orrery of Tragedies and then tumbling 20 feet to the floor in {@area area M14|323|x}. The treacherous fall deals 14 ({@dice 4d6}) bludgeoning damage, and if the orrery is operational, the creature takes lightning damage as well (see area M14 for details).",
+										"A {@spell detect magic} spell reveals an aura of abjuration magic on the door to this room. If a creature other than Endelyn touches the door, a hand of force similar to that created by the {@spell Bigby's hand} spell tries to shove the creature away from the door. The creature must succeed on a {@dc 15} Strength saving throw or be pushed off the balcony, falling onto the Orrery of Tragedies and then tumbling 20 feet to the floor in {@area area M14|323|x}. The treacherous fall deals 14 ({@dice 4d6}) Bludgeoning damage, and if the orrery is operational, the creature takes Lightning damage as well (see area M14 for details).",
 										"The magic trap on the door can be dispelled ({@dc 15}). A character who examines the door and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check spots a faint glyph etched into the doorknob. If this glyph is defaced using the point of a dagger or some other tool, the magic is negated, and the door can be opened safely.",
 										"When the characters can see into the room, read the following boxed text aloud, modifying it accordingly if Endelyn is present:",
 										{
@@ -17554,7 +17554,7 @@
 													"page": 168,
 													"id": "34f",
 													"entries": [
-														"To move quietly about the room, a character must succeed on a {@dc 12} Dexterity ({@skill Stealth}) check. On a failed check, the marionettes hanging from the ceiling scream \"Intruders!\" over and over until Endelyn commands them to stop or until they are all destroyed. Each marionette has AC 15, 1 hit point, and immunity to poison and psychic damage. Any character who has interacted with korreds can tell that the marionettes are strung with iron wires made from korred hair, and any character who knows the korreds' special jig (see \"{@area Korred Dance|2b7|x}\" earlier in the chapter) can command the hair to wind itself around the marionettes' jaws, preventing them from screaming.",
+														"To move quietly about the room, a character must succeed on a {@dc 12} Dexterity ({@skill Stealth}) check. On a failed check, the marionettes hanging from the ceiling scream \"Intruders!\" over and over until Endelyn commands them to stop or until they are all destroyed. Each marionette has AC 15, 1 hit point, and immunity to poison and Psychic damage. Any character who has interacted with korreds can tell that the marionettes are strung with iron wires made from korred hair, and any character who knows the korreds' special jig (see \"{@area Korred Dance|2b7|x}\" earlier in the chapter) can command the hair to wind itself around the marionettes' jaws, preventing them from screaming.",
 														{
 															"type": "image",
 															"href": {
@@ -20444,7 +20444,7 @@
 										{
 											"type": "list",
 											"items": [
-												"Sumai, a farmer (lawful good, male, human {@creature commoner}) from the world of Toril, carries a carnivorous pumpkin named Yamzu (an {@creature awakened shrub} that speaks Common, with a Bite attack identical to the shrub's Rake attack except it deals piercing damage instead of slashing damage). Sumai wants Yamzu to stop devouring his livestock, but he doesn't want to harm the pumpkin.",
+												"Sumai, a farmer (lawful good, male, human {@creature commoner}) from the world of Toril, carries a carnivorous pumpkin named Yamzu (an {@creature awakened shrub} that speaks Common, with a Bite attack identical to the shrub's Rake attack except it deals Piercing damage instead of Slashing damage). Sumai wants Yamzu to stop devouring his livestock, but he doesn't want to harm the pumpkin.",
 												"Lord Eld, a faultlessly polite aristocrat (chaotic good, male, high elf {@creature noble}) from the world of Oerth, was transformed into a living statue by wild magic emanating from a family crypt. He wants the effect to be undone and to be restored to his true form. While in this form, he has resistance to all damage, but his speed is halved.",
 												"Obal Obb, a headless dwarf (lawful good, male, mountain dwarf {@creature commoner}) hailing from the world of Oerth, is searching for his missing head, which was stolen. The magic that deprived Obal of his head left him {@condition blinded} but, miraculously, he can hear just fine. He stomps his foot once to communicate \"yes,\" and twice for \"no.\"",
 												"Bodger, a {@creature brown bear} from a world of your choice, hopes to undo a curse put on him by a cruel river spirit who resented him eating its fish. Thanks to the {@spell awaken} spell that was cast on him by a friendly druid, Bodger has an Intelligence of 10 and speaks Common.",
@@ -20661,7 +20661,7 @@
 											"type": "list",
 											"items": [
 												"The iron lion speaks Common and Sylvan, referring to itself using the pronouns \"we\" and \"us.\"",
-												"It has a Bite attack instead of a Gore attack, and it has a Claws attack that deals slashing damage instead of a Hooves attack that deals bludgeoning damage. (The attacks are functionally the same otherwise.)"
+												"It has a Bite attack instead of a Gore attack, and it has a Claws attack that deals Slashing damage instead of a Hooves attack that deals Bludgeoning damage. (The attacks are functionally the same otherwise.)"
 											]
 										},
 										"{@creature Envy|WBtW} dislikes its counterpart, Wrath (see {@area area P10|38a|x}), but the two are prevented by Zybilna's magic from harming one another. When the characters first grace the iron lion with their presence, it demands their obeisance and commands them to kneel before it. If the characters do as {@creature Envy|WBtW} commands, the lion is pleased and allows them to remain in its presence. Characters who fail to show it deference are instructed to leave the tower at once, and the lion attacks those who refuse.",
@@ -20724,7 +20724,7 @@
 											]
 										},
 										"Zybilna used this flying carriage to travel to other locations in the Feywild. The carriage's doors are sealed shut, with no handles, hinges, or keyholes. Zybilna kept the carriage's magic key inside the vehicle and used {@spell misty step} spells to retrieve it as needed. The carriage's crystal structure is mostly opaque except for its windows. Anyone who looks through a carriage window spots an ornate glass key resting on the seat inside. To reach the key, a character must smash a window or use magic. Characters who smash their way into the carriage alert {@creature Zargash|WBtW} (see {@area area P30|3d0|x}), who investigates the noise.",
-										"The carriage is a Huge object with AC 13, 50 hit points, vulnerability to bludgeoning damage, and immunity to poison and psychic damage. Its windows and wheels are separate objects, each with AC 13, 10 hit points, and the same vulnerability and immunities as the rest of the carriage. Five Medium or smaller creatures can fit comfortably inside the cab, with an additional seat up front for the driver.",
+										"The carriage is a Huge object with AC 13, 50 hit points, vulnerability to Bludgeoning damage, and immunity to poison and Psychic damage. Its windows and wheels are separate objects, each with AC 13, 10 hit points, and the same vulnerability and immunities as the rest of the carriage. Five Medium or smaller creatures can fit comfortably inside the cab, with an additional seat up front for the driver.",
 										"If the key is held within 3 inches of the door on either side of the carriage, a keyhole magically appears on the door's surface. Turning the key clockwise in the keyhole unlocks both carriage doors and animates the {@creature Glass Pegasus|WBtW|glass pegasi}, causing them to stamp their hooves impatiently. They use the {@creature pegasus} stat block, with these changes:",
 										{
 											"type": "list",
@@ -20794,7 +20794,7 @@
 											"id": "395",
 											"entries": [
 												"The vortex that churns below the central spire is not part of the palace and wasn't frozen in time. Although the storm is magical, it can't be dispelled, and the area it occupies is {@quickref Vision and Light||2||heavily obscured}.",
-												"Any creature that falls into the vortex takes 18 ({@dice 4d8}) force damage. In addition, its speed becomes 0 feet, it can't benefit from any bonus to its speed, and it can't be seen by others. The creature takes the damage again at the start of each of its turns until it escapes the vortex. Any creature that ends its turn in the vortex with 0 hit points is ripped to shreds, and its remains are scattered across the planes of existence along with anything it was wearing or carrying.",
+												"Any creature that falls into the vortex takes 18 ({@dice 4d8}) Force damage. In addition, its speed becomes 0 feet, it can't benefit from any bonus to its speed, and it can't be seen by others. The creature takes the damage again at the start of each of its turns until it escapes the vortex. Any creature that ends its turn in the vortex with 0 hit points is ripped to shreds, and its remains are scattered across the planes of existence along with anything it was wearing or carrying.",
 												"Any creature that falls into the vortex has little chance of surviving. If someone throws one end of a rope into its space, the creature can grab hold of it and be pulled out."
 											]
 										}
@@ -21135,7 +21135,7 @@
 											"type": "list",
 											"items": [
 												"Kalimanzaros speaks Abyssal, Common, Dwarvish, Elvish, and Infernal, and he has {@sense darkvision} out to a range of 60 feet.",
-												"He has advantage on saving throws against poison and resistance to poison damage."
+												"He has advantage on saving throws against poison and resistance to Poison damage."
 											]
 										},
 										"Kalimanzaros has served Iggwilv for hundreds of years and still calls her by that name in private. He would never betray her or divulge information that could be used against her.",
@@ -21197,7 +21197,7 @@
 													"items": [
 														"Free the great owl from the aviary ({@area area P20|3aa|x}) and set it against the jabberwock. Characters toward whom the owl is indifferent can easily put the owl in a jabberwock-hunting mood if they have the means to speak with it. If the jabberwock and the owl ever make eye contact, the jabberwock flees the palace with the owl in pursuit.",
 														"Bait the jabberwock into leaving the palace. The jabberwock will follow prey or the sound of music. Once lured outside, assuming it's not set upon by the great owl immediately, the jabberwock goes hunting and does not return for {@dice 1d6 + 2} hours.",
-														"Obtain {@item Snicker-Snack|WBtW}, the vorpal sword in {@area area P50|40a|x}. The jabberwock is vulnerable to its slashing damage, and the sword's attacks can neutralize the jabberwock's Regeneration trait."
+														"Obtain {@item Snicker-Snack|WBtW}, the vorpal sword in {@area area P50|40a|x}. The jabberwock is vulnerable to its Slashing damage, and the sword's attacks can neutralize the jabberwock's Regeneration trait."
 													]
 												},
 												"The jabberwock is friendly toward Zybilna and hostile toward everything else, though it thinks twice about attacking anything bigger than itself. Throwing food at the jabberwock might distract it long enough to allow characters to flee its presence without risk of pursuit. Befriending the jabberwock isn't an option."
@@ -21537,7 +21537,7 @@
 											"page": 191,
 											"id": "3d4",
 											"entries": [
-												"A {@spell detect magic} spell reveals an aura of transmutation magic emanating from the sludge, which comes from the Abyss. Any Humanoid that starts its turn wholly or partly immersed in the sludge must make a {@dc 13} Wisdom saving throw. On a successful save, the creature takes 7 ({@dice 2d6}) psychic damage as its mind is ravaged by nightmarish visions too horrible to describe. On a failed save, the creature is magically transformed into a {@creature manes} under your control. This transformation can be reversed by any magic that ends a curse. If the transformation is not reversed within three days, it becomes permanent and can be reversed only by a {@spell wish} spell or divine intervention."
+												"A {@spell detect magic} spell reveals an aura of transmutation magic emanating from the sludge, which comes from the Abyss. Any Humanoid that starts its turn wholly or partly immersed in the sludge must make a {@dc 13} Wisdom saving throw. On a successful save, the creature takes 7 ({@dice 2d6}) Psychic damage as its mind is ravaged by nightmarish visions too horrible to describe. On a failed save, the creature is magically transformed into a {@creature manes} under your control. This transformation can be reversed by any magic that ends a curse. If the transformation is not reversed within three days, it becomes permanent and can be reversed only by a {@spell wish} spell or divine intervention."
 											]
 										},
 										{
@@ -23506,7 +23506,7 @@
 												"This thirty-foot-high balcony overlooks the banquet hall. A harpsichord decorated with painted panels is situated at one end of the balcony near a double door."
 											]
 										},
-										"The harpsichord is a Medium object with AC 15, 12 hit points, and immunity to poison and psychic damage. A {@spell detect magic} spell reveals an aura of transmutation magic around it. If it loses half or more of its hit points, the harpsichord is too damaged to play music. Reducing the harpsichord to 0 hit points destroys it and causes eight pieces of wreckage to magically spring to life and attack the harpsichord's assailants. Each piece of wreckage is treated as a Tiny object under the effect of an {@spell animate objects} spell that lasts for 1 minute."
+										"The harpsichord is a Medium object with AC 15, 12 hit points, and immunity to poison and Psychic damage. A {@spell detect magic} spell reveals an aura of transmutation magic around it. If it loses half or more of its hit points, the harpsichord is too damaged to play music. Reducing the harpsichord to 0 hit points destroys it and causes eight pieces of wreckage to magically spring to life and attack the harpsichord's assailants. Each piece of wreckage is treated as a Tiny object under the effect of an {@spell animate objects} spell that lasts for 1 minute."
 									]
 								},
 								{
@@ -23531,8 +23531,8 @@
 											]
 										},
 										"When the music from the harpsichord stops playing, the statues freeze in place until the music resumes.",
-										"Characters who have seen Zybilna recognize her likeness in the statue on the dais. The remaining thirty-nine statues represent mortals whom Zybilna aided in her role as fairy godmother. A glass scullery maid dances with a glass princess, a glass farmer carries a glass pot filled with glass coins, and so on. Each statue (including the one on the dais) has AC 13, 4 hit points, vulnerability to bludgeoning and thunder damage, and immunity to poison and psychic damage.",
-										"While the statues are dancing, any creature that enters the room or starts its turn there must succeed on a {@dc 13} Dexterity saving throw to avoid colliding with a statue. Reduce the DC by 1 for every three dancing statues that have been destroyed. A collision with a creature causes a statue to shatter and deals 14 ({@dice 4d6}) psychic damage to the creature that struck it. The dancing statues avoid the dais and can't collide with creatures on it, nor can they collide with creatures they can't reach (creatures flying above them, for example).",
+										"Characters who have seen Zybilna recognize her likeness in the statue on the dais. The remaining thirty-nine statues represent mortals whom Zybilna aided in her role as fairy godmother. A glass scullery maid dances with a glass princess, a glass farmer carries a glass pot filled with glass coins, and so on. Each statue (including the one on the dais) has AC 13, 4 hit points, vulnerability to bludgeoning and Thunder damage, and immunity to poison and Psychic damage.",
+										"While the statues are dancing, any creature that enters the room or starts its turn there must succeed on a {@dc 13} Dexterity saving throw to avoid colliding with a statue. Reduce the DC by 1 for every three dancing statues that have been destroyed. A collision with a creature causes a statue to shatter and deals 14 ({@dice 4d6}) Psychic damage to the creature that struck it. The dancing statues avoid the dais and can't collide with creatures on it, nor can they collide with creatures they can't reach (creatures flying above them, for example).",
 										"This statue on the dais doesn't move, and the tiny sphere floating next to its head is frozen in time and magical (see \"Treasure\" below). It remains suspended in the air above the dais even if the statue on the dais is destroyed.",
 										{
 											"type": "entries",
@@ -23559,7 +23559,7 @@
 											"page": 194,
 											"id": "3e1",
 											"entries": [
-												"The blue sphere is an {@item Ioun Stone, Insight|| Ioun stone (insight)} that belongs to Iggwilv. Any other creature that attunes to the {@item Ioun Stone, Insight||Ioun stone} is cursed. While cursed in this way, the creature is magically transformed into an animated, doll-like effigy of itself made of wood. The creature's statistics are the same, except that it is a Construct with vulnerability to fire damage, and it doesn't require air, food, or water. Items worn or carried by the creature are unaffected. A {@spell wish} spell can end the curse. The creature can end the curse on itself by giving a bouquet of eight black roses to Iggwilv, but only Iggwilv and Iggrik (the quasit in {@area area P51|40e|x}) know that the curse can be ended in this way. The black roses can be harvested from the rose garden ({@area area P7|37e|x})."
+												"The blue sphere is an {@item Ioun Stone, Insight|| Ioun stone (insight)} that belongs to Iggwilv. Any other creature that attunes to the {@item Ioun Stone, Insight||Ioun stone} is cursed. While cursed in this way, the creature is magically transformed into an animated, doll-like effigy of itself made of wood. The creature's statistics are the same, except that it is a Construct with vulnerability to Fire damage, and it doesn't require air, food, or water. Items worn or carried by the creature are unaffected. A {@spell wish} spell can end the curse. The creature can end the curse on itself by giving a bouquet of eight black roses to Iggwilv, but only Iggwilv and Iggrik (the quasit in {@area area P51|40e|x}) know that the curse can be ended in this way. The black roses can be harvested from the rose garden ({@area area P7|37e|x})."
 											]
 										}
 									]
@@ -23825,7 +23825,7 @@
 												"This marble hall is empty except for a tall mirror mounted in an alcove on the north wall. Cold, spectral mist hangs motionless in front of the mirror's reflective surface and covers the floor beneath it."
 											]
 										},
-										"Zybilna brought mortals before this mirror, where they could see the objects of their heart's desire reflected in it. Any creature that stares into the mirror for 1 minute sees its own reflection fade away, to be replaced by an image of the thing it wants most. The mirror is a Large object with AC 13, 5 hit points, and immunity to poison and psychic damage.",
+										"Zybilna brought mortals before this mirror, where they could see the objects of their heart's desire reflected in it. Any creature that stares into the mirror for 1 minute sees its own reflection fade away, to be replaced by an image of the thing it wants most. The mirror is a Large object with AC 13, 5 hit points, and immunity to poison and Psychic damage.",
 										"If a character looks into the mirror long enough to trigger its property, work with that character's player to determine what the character sees: it might be something or someone the character lost, a goal the character has yet to attain, or a momentous event that has not yet come to pass. If you are using the \"Lost Things\" adventure hook and the character hasn't yet found what they're looking for, the mirror might show the character its location and a route the character can take to get there."
 									]
 								},
@@ -23852,7 +23852,7 @@
 												"The highest jar shows a white-haired crone or hag."
 											]
 										},
-										"The jars are stuck to the table with {@item sovereign glue}. Each jar is a Small object with AC 13, 3 hit points, and immunity to poison and psychic damage. For each jar that breaks, an {@creature invisible stalker} is released, appearing in the air above the table. A stalker attacks whoever is responsible for breaking its jar, ignoring all other targets. The stalker returns to the Elemental Plane of Air when it or its target dies.",
+										"The jars are stuck to the table with {@item sovereign glue}. Each jar is a Small object with AC 13, 3 hit points, and immunity to poison and Psychic damage. For each jar that breaks, an {@creature invisible stalker} is released, appearing in the air above the table. A stalker attacks whoever is responsible for breaking its jar, ignoring all other targets. The stalker returns to the Elemental Plane of Air when it or its target dies.",
 										{
 											"type": "image",
 											"href": {

@@ -64,7 +64,7 @@
 								"{@hit +6} to hit, range 120/480 ft., one target."
 							],
 							"hitEntries": [
-								"16 ({@damage 3d10}) piercing damage."
+								"16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -120,14 +120,14 @@
 					"type": "entries",
 					"name": "Flames",
 					"entries": [
-						"The boilerdrak expels flames in a 60-foot cone. Each creature in that area must make a {@dc 15} Dexterity saving throw, taking 27 ({@damage 5d10}) fire damage on a failed save, or half as much damage on a successful one."
+						"The boilerdrak expels flames in a 60-foot cone. Each creature in that area must make a {@dc 15} Dexterity saving throw, taking 27 ({@damage 5d10}) Fire damage on a failed save, or half as much damage on a successful one."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Explosion",
 					"entries": [
-						"The boilerdrak explodes in a 30-foot-radius sphere and is destroyed. Each creature in that area must make a {@dc 15} Dexterity saving throw, taking 27 ({@damage 5d10}) fire damage on a failed save, or half as much damage on a successful one."
+						"The boilerdrak explodes in a 30-foot-radius sphere and is destroyed. Each creature in that area must make a {@dc 15} Dexterity saving throw, taking 27 ({@damage 5d10}) Fire damage on a failed save, or half as much damage on a successful one."
 					]
 				}
 			],
@@ -167,7 +167,7 @@
 								"{@hit +6} to hit, range 600/2,400 ft., one target."
 							],
 							"hitEntries": [
-								"44 ({@damage 8d10}) bludgeoning damage."
+								"44 ({@damage 8d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -237,7 +237,7 @@
 								"{@hit +5} to hit, range 30 ft., one target."
 							],
 							"hitEntries": [
-								"3 ({@damage 1d6}) bludgeoning damage."
+								"3 ({@damage 1d6}) Bludgeoning damage."
 							]
 						}
 					]
@@ -417,7 +417,7 @@
 					"type": "entries",
 					"name": "Flamethrower",
 					"entries": [
-						"The cannon exhales fire in an adjacent 15-foot cone that you designate. Each creature in that area must make a Dexterity saving throw against your spell save DC, taking {@damage 2d8} fire damage on a failed save or half as much damage on a successful one. The fire ignites any flammable objects in the area that aren't being worn or carried."
+						"The cannon exhales fire in an adjacent 15-foot cone that you designate. Each creature in that area must make a Dexterity saving throw against your spell save DC, taking {@damage 2d8} Fire damage on a failed save or half as much damage on a successful one. The fire ignites any flammable objects in the area that aren't being worn or carried."
 					]
 				}
 			],
@@ -475,7 +475,7 @@
 					"type": "entries",
 					"name": "Force Ballista",
 					"entries": [
-						"Make a ranged spell attack, originating from the cannon, at one creature or object within 120 feet of it. On a hit, the target takes {@damage 2d8} force damage, and if the target is a creature, it is pushed up to 5 feet away from the cannon."
+						"Make a ranged spell attack, originating from the cannon, at one creature or object within 120 feet of it. On a hit, the target takes {@damage 2d8} Force damage, and if the target is a creature, it is pushed up to 5 feet away from the cannon."
 					]
 				}
 			],
@@ -765,7 +765,7 @@
 							"type": "entries",
 							"name": "Objects and Damage Types",
 							"entries": [
-								"Objects are immune to poison and psychic damage. You might decide that some damage types are more effective against a particular object or substance than others. For example, bludgeoning damage works well for smashing things but not for cutting through rope or leather. Paper or cloth objects might be vulnerable to fire and lightning damage. A pick can chip away stone but can't effectively cut down a tree. As always, use your best judgment."
+								"Objects are immune to poison and Psychic damage. You might decide that some damage types are more effective against a particular object or substance than others. For example, Bludgeoning damage works well for smashing things but not for cutting through rope or leather. Paper or cloth objects might be vulnerable to fire and Lightning damage. A pick can chip away stone but can't effectively cut down a tree. As always, use your best judgment."
 							]
 						},
 						{
@@ -804,7 +804,7 @@
 					"name": "Fling Personnel",
 					"entries": [
 						"The gnomeflinger catapults a Medium or smaller creature at least 60 feet away horizontally, with a maximum horizontal distance of 60 feet, 150 feet, or 300 feet, depending on the option chosen when the catapult was aimed. During this trajectory, the creature always reaches a height of 60 feet vertically.",
-						"A creature that collides with another creature or an object during this trajectory takes 3 ({@damage 1d6}) bludgeoning damage for every 10 feet away from the gnomeflinger it is."
+						"A creature that collides with another creature or an object during this trajectory takes 3 ({@damage 1d6}) Bludgeoning damage for every 10 feet away from the gnomeflinger it is."
 					]
 				}
 			],
@@ -839,7 +839,7 @@
 					"entries": [
 						"Two magical fruits (evocation school) ripen on the tree each year. Each fruit resembles an apple, but it slowly extrudes from the tree like a cyst.",
 						"Up to a week before the summer solstice, a ruby red fruit grows. Someone other than a construct who eats a quarter or more of it regains 70 hit points. In addition, any {@condition blinded||blindness}, {@condition deafened||deafness}, and diseases affecting the eater end.",
-						"Up to a week before the winter solstice, a sickly white fruit grows. Someone who eats a quarter or more of it takes 70 necrotic damage. Each fruit has {@dice 1d4} seeds that, if planted, grow leafless woody shrubs that animate as twig blights after one year."
+						"Up to a week before the winter solstice, a sickly white fruit grows. Someone who eats a quarter or more of it takes 70 Necrotic damage. Each fruit has {@dice 1d4} seeds that, if planted, grow leafless woody shrubs that animate as twig blights after one year."
 					]
 				},
 				{
@@ -899,7 +899,7 @@
 						{
 							"type": "list",
 							"items": [
-								"A creature that eats the heart gains the ability to regenerate for the next 24 hours, regaining 5 hit points at the start of each of its turns. If the creature takes acid or fire damage, this trait doesn't function at the start of its next turn. The creature dies only if it starts its turn with 0 hit points and doesn't regenerate.",
+								"A creature that eats the heart gains the ability to regenerate for the next 24 hours, regaining 5 hit points at the start of each of its turns. If the creature takes acid or Fire damage, this trait doesn't function at the start of its next turn. The creature dies only if it starts its turn with 0 hit points and doesn't regenerate.",
 								"If buried in the ground under a foot or more of earth, the heart melts away and summons a blizzard like that created by the {@spell control weather} spell. It takes 10 minutes for the heart to melt and the blizzard to form. The blizzard lasts for 8 hours.",
 								"A hag or similar creature can perform a ritual that turns the heart into a magical talisman that acts like a patch of brown mold (see \"{@hazard Brown Mold}\" in the {@book Dungeon Master's Guide|DMG}). This effect lasts until the heart is destroyed.",
 								"A creature proficient with alchemist's supplies can squeeze enough residual fluid out of the heart to mix with other alchemical ingredients, creating one {@item Potion of Cold Resistance||potion of resistance (cold)}. It takes 1 hour to create this potion. "
@@ -996,7 +996,7 @@
 								"{@hit +5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target."
 							],
 							"hitEntries": [
-								"27 ({@damage 5d10}) bludgeoning damage."
+								"27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -1063,7 +1063,7 @@
 								"{@hit +8} to hit, reach 5 ft., one object."
 							],
 							"hitEntries": [
-								"16 ({@damage 3d10}) bludgeoning damage."
+								"16 ({@damage 3d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -1220,7 +1220,7 @@
 					"type": "entries",
 					"name": "Boiling Oil",
 					"entries": [
-						"The cauldron pours boiling oil onto a 10-foot-square area directly below it. Any creature in the area must make a {@dc 15} Dexterity saving throw, taking 10 ({@damage 3d6}) fire damage on a failed save, or half as much damage on a successful one."
+						"The cauldron pours boiling oil onto a 10-foot-square area directly below it. Any creature in the area must make a {@dc 15} Dexterity saving throw, taking 10 ({@damage 3d6}) Fire damage on a failed save, or half as much damage on a successful one."
 					]
 				}
 			],
@@ -1310,7 +1310,7 @@
 								"{@hit +5} to hit, range 300/1,200 ft. (can't hit targets within 60 feet of it), one target."
 							],
 							"hitEntries": [
-								"44 ({@damage 8d10}) bludgeoning damage."
+								"44 ({@damage 8d10}) Bludgeoning damage."
 							]
 						}
 					]

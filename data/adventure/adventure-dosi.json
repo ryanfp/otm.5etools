@@ -233,7 +233,7 @@
 														{
 															"type": "item",
 															"name": "Abilities, Strengths, and Weaknesses",
-															"entry": "As they fight a creature, characters should learn more about the creature's abilities. Share information with the players as it becomes apparent. For example, if the wizard casts {@spell flaming sphere} (a spell that deals fire damage) against a {@creature fire snake} (a creature that's immune to fire damage), let the wizard's player know the spell doesn't seem to bother the creature at all. Players might correctly guess that a fire snake probably isn't harmed by fire; feel free to subtly confirm their guesses (perhaps smiling and saying, \"That sounds reasonable\")."
+															"entry": "As they fight a creature, characters should learn more about the creature's abilities. Share information with the players as it becomes apparent. For example, if the wizard casts {@spell flaming sphere} (a spell that deals Fire damage) against a {@creature fire snake} (a creature that's immune to Fire damage), let the wizard's player know the spell doesn't seem to bother the creature at all. Players might correctly guess that a fire snake probably isn't harmed by fire; feel free to subtly confirm their guesses (perhaps smiling and saying, \"That sounds reasonable\")."
 														}
 													]
 												}
@@ -489,7 +489,7 @@
 											"page": 7,
 											"id": "017",
 											"entries": [
-												"The zombies' Undead Fortitude trait reflects how hard it is to kill these walking corpses. When this trait prevents a zombie from dying, give the players a hint about what happened. You might say, \"That should have finished the creature off, but it refuses to stop moving!\" On the flip side, any time a zombie takes radiant damage (such as from the cleric's {@spell sacred flame} cantrip), you might describe the creature howling in agony. This can help the players realize that radiant damage is a way to get around Undead Fortitude. If the players ask whether their characters know anything about fighting zombies, have them make {@dc 10} Intelligence checks. Those who succeed might recall that a particularly powerful blow (a {@book critical hit|PHB|9|Critical Hits}) or radiant damage can help finish off a zombie."
+												"The zombies' Undead Fortitude trait reflects how hard it is to kill these walking corpses. When this trait prevents a zombie from dying, give the players a hint about what happened. You might say, \"That should have finished the creature off, but it refuses to stop moving!\" On the flip side, any time a zombie takes Radiant damage (such as from the cleric's {@spell sacred flame} cantrip), you might describe the creature howling in agony. This can help the players realize that Radiant damage is a way to get around Undead Fortitude. If the players ask whether their characters know anything about fighting zombies, have them make {@dc 10} Intelligence checks. Those who succeed might recall that a particularly powerful blow (a {@book critical hit|PHB|9|Critical Hits}) or Radiant damage can help finish off a zombie."
 											]
 										},
 										{
@@ -5743,7 +5743,7 @@
 											"page": 24,
 											"id": "08b",
 											"entries": [
-												"A character who searches the cabin and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check notices a floorboard in the middle of the room that is raised slightly above its neighbors. A character who lifts the floorboard triggers a trap: a tiny dart shoots up, making an attack against the character. Its attack bonus is +5. If it hits, it deals 2 ({@dice 1d4}) piercing damage, and the character must succeed on a {@dc 11} Constitution saving throw or take 3 ({@dice 1d6}) poison damage. Once the trap is triggered, it does not trigger again unless a character resets it. (If the characters figure out a way to lift the floorboard from a safe distance, the dart misses.)"
+												"A character who searches the cabin and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check notices a floorboard in the middle of the room that is raised slightly above its neighbors. A character who lifts the floorboard triggers a trap: a tiny dart shoots up, making an attack against the character. Its attack bonus is +5. If it hits, it deals 2 ({@dice 1d4}) Piercing damage, and the character must succeed on a {@dc 11} Constitution saving throw or take 3 ({@dice 1d6}) Poison damage. Once the trap is triggered, it does not trigger again unless a character resets it. (If the characters figure out a way to lift the floorboard from a safe distance, the dart misses.)"
 											]
 										},
 										{
@@ -6869,7 +6869,7 @@
 											"id": "0b6",
 											"entries": [
 												"Though most of the books have fallen apart, one tome\u2014a small black journal with an ornate lock\u2014remains intact. A character who examines the book and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check notices a small arcane rune engraved above the keyhole on the journal's lock. A character who casts the {@spell detect magic} spell also sees a faint aura around the keyhole.",
-												"This rune is a magical trap that triggers if the journal is opened without the use of its original key, which is long lost. A character who makes a successful {@dc 11} Intelligence ({@skill Arcana}) check can determine how to disarm the trap: by carefully scratching over the rune with a dagger, a sharp piece of wire, or a similar implement. Once this is done, the journal can safely be opened either by picking the lock with thieves' tools and making a successful {@dc 10} Dexterity check, or by breaking the lock with a successful {@dc 12} Strength check. If the lock is opened without first disarming the trap, the magic trap spews out noxious green gas, and the character who opened the lock takes 3 ({@dice 1d6}) poison damage.",
+												"This rune is a magical trap that triggers if the journal is opened without the use of its original key, which is long lost. A character who makes a successful {@dc 11} Intelligence ({@skill Arcana}) check can determine how to disarm the trap: by carefully scratching over the rune with a dagger, a sharp piece of wire, or a similar implement. Once this is done, the journal can safely be opened either by picking the lock with thieves' tools and making a successful {@dc 10} Dexterity check, or by breaking the lock with a successful {@dc 12} Strength check. If the lock is opened without first disarming the trap, the magic trap spews out noxious green gas, and the character who opened the lock takes 3 ({@dice 1d6}) Poison damage.",
 												"Inside, the journal contains star maps and notes on experiments with magic. One passage is underlined near the start of the journal. It reads, in an archaic dialect of Common, \"To ye four scholars: point your eyes toward the Dragon's light, for it guides your descent into knowledge.\" This passage is a clue to unlocking the hidden entrance in the observatory tower (area {@dice D5}).",
 												{
 													"type": "inset",
@@ -7059,7 +7059,7 @@
 														],
 														[
 															"3\u20134",
-															"Clyssavar's Flames. Sparkrender must succeed on a {@dc 12} Dexterity saving throw or take 7 ({@dice 2d6}) fire damage as the golden light crashes into him."
+															"Clyssavar's Flames. Sparkrender must succeed on a {@dc 12} Dexterity saving throw or take 7 ({@dice 2d6}) Fire damage as the golden light crashes into him."
 														],
 														[
 															"5\u20136",
@@ -7067,7 +7067,7 @@
 														],
 														[
 															"7\u20138",
-															"Sharruth's Fury. Each of the characters must succeed on a {@dc 12} Dexterity saving throw or take 3 ({@dice 1d6}) fire damage as the red light erupts with fire."
+															"Sharruth's Fury. Each of the characters must succeed on a {@dc 12} Dexterity saving throw or take 3 ({@dice 1d6}) Fire damage as the red light erupts with fire."
 														],
 														[
 															"9\u201310",
@@ -7111,7 +7111,7 @@
 														{
 															"type": "item",
 															"name": "Manipulate the Sculpture",
-															"entry": "Characters might try to manipulate the golden sculpture as a way of disrupting the ritual. The sculpture is large and sturdy, though, so a single action has no noticeable effect on the sculpture or the magic. (The sculpture has AC 20, 27 hit points, and immunity to poison and psychic damage.) However, disturbing the sculpture does distract Sparkrender. The first time a character uses an action to attack or otherwise try to disturb the sculpture, the distracted blue dragon has {@book disadvantage|PHB|7|Advantage and Disadvantage} on attack rolls and saving throws until the end of his next turn. Once he sees the character's meddling isn't very effective, he can't be distracted in this way again."
+															"entry": "Characters might try to manipulate the golden sculpture as a way of disrupting the ritual. The sculpture is large and sturdy, though, so a single action has no noticeable effect on the sculpture or the magic. (The sculpture has AC 20, 27 hit points, and immunity to poison and Psychic damage.) However, disturbing the sculpture does distract Sparkrender. The first time a character uses an action to attack or otherwise try to disturb the sculpture, the distracted blue dragon has {@book disadvantage|PHB|7|Advantage and Disadvantage} on attack rolls and saving throws until the end of his next turn. Once he sees the character's meddling isn't very effective, he can't be distracted in this way again."
 														}
 													]
 												}
@@ -7389,7 +7389,7 @@
 									"id": "0e5",
 									"entries": [
 										"The most common actions that a creature takes in combat are melee and ranged attacks. See {@book Making an Attack|PHB|9|Making an Attack} in the {@book Basic Rules|PHB} for how attacks work.",
-										"Any damage or other effects that occur as a result of an attack hitting a target are described here. As the DM, you can use the average damage or roll the damage; for this reason, both the average damage and the die expression are presented. For example, if a monster deals 4 ({@dice 1d8}) slashing damage with its longsword, that notation means you can have the monster deal 4 damage, or you can roll {@dice 1d8} to determine the damage."
+										"Any damage or other effects that occur as a result of an attack hitting a target are described here. As the DM, you can use the average damage or roll the damage; for this reason, both the average damage and the die expression are presented. For example, if a monster deals 4 ({@dice 1d8}) Slashing damage with its longsword, that notation means you can have the monster deal 4 damage, or you can roll {@dice 1d8} to determine the damage."
 									]
 								}
 							]

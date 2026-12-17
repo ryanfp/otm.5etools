@@ -3434,7 +3434,7 @@
 			"level": 2,
 			"header": 1,
 			"entries": [
-				"Starting at 2nd level, you are surrounded by invisible, necrotic spores that are harmless until you unleash them on a creature nearby. When a creature you can see moves into a space within 10 feet of you or starts its turn there, you can use your reaction to deal {@damage 1d4} necrotic damage to that creature unless it succeeds on a Constitution saving throw against your spell save DC. The necrotic damage increases to {@damage 1d6} at 6th level, {@damage 1d8} at 10th level, and {@damage 1d10} at 14th level."
+				"Starting at 2nd level, you are surrounded by invisible, necrotic spores that are harmless until you unleash them on a creature nearby. When a creature you can see moves into a space within 10 feet of you or starts its turn there, you can use your reaction to deal {@damage 1d4} Necrotic damage to that creature unless it succeeds on a Constitution saving throw against your spell save DC. The Necrotic damage increases to {@damage 1d6} at 6th level, {@damage 1d8} at 10th level, and {@damage 1d10} at 14th level."
 			]
 		},
 		{
@@ -3462,7 +3462,7 @@
 					"type": "list",
 					"items": [
 						"When you deal your Halo of Spores damage, roll the damage die a second time and add it to the total.",
-						"Your melee weapon attacks deal an extra {@damage 1d6} necrotic damage to any target they hit."
+						"Your melee weapon attacks deal an extra {@damage 1d6} Necrotic damage to any target they hit."
 					]
 				},
 				"These benefits last for 10 minutes, until you lose all these temporary hit points, or until you use your Wild Shape again."
@@ -3660,7 +3660,7 @@
 			"level": 2,
 			"header": 2,
 			"entries": [
-				"A constellation of an archer appears on you. When you activate this form, and as a bonus action on your subsequent turns while it lasts, you can make a ranged spell attack, hurling a luminous arrow that targets one creature within 60 feet of you. On a hit, the attack deals radiant damage equal to {@damage 1d8} + your Wisdom modifier."
+				"A constellation of an archer appears on you. When you activate this form, and as a bonus action on your subsequent turns while it lasts, you can make a ranged spell attack, hurling a luminous arrow that targets one creature within 60 feet of you. On a hit, the attack deals Radiant damage equal to {@damage 1d8} + your Wisdom modifier."
 			]
 		},
 		{
@@ -3751,7 +3751,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 14th-level Circle of the Stars feature}",
-				"While in your Starry Form, you become partially incorporeal, giving you resistance to bludgeoning, piercing, and slashing damage."
+				"While in your Starry Form, you become partially incorporeal, giving you resistance to bludgeoning, piercing, and Slashing damage."
 			]
 		},
 		{
@@ -3841,7 +3841,7 @@
 			"entries": [
 				"{@i 2nd-level Circle of Wildfire feature}",
 				"You can summon the primal spirit bound to your soul. As an action, you can expend one use of your Wild Shape feature to summon your wildfire spirit, rather than assuming a beast form.",
-				"The spirit appears in an unoccupied space of your choice that you can see within 30 feet of you. Each creature within 10 feet of the spirit (other than you) when it appears must succeed on a Dexterity saving throw against your spell save DC or take {@damage 2d6} fire damage.",
+				"The spirit appears in an unoccupied space of your choice that you can see within 30 feet of you. Each creature within 10 feet of the spirit (other than you) when it appears must succeed on a Dexterity saving throw against your spell save DC or take {@damage 2d6} Fire damage.",
 				"The spirit is friendly to you and your companions and obeys your commands. See this creature's game statistics in the {@creature Wildfire Spirit|TCE} stat block, which uses your proficiency bonus (PB) in several places. You determine the spirit's appearance. Some spirits take the form of a humanoid figure made of gnarled branches covered in flame, while others look like beasts wreathed in fire.",
 				"In combat, the spirit shares your initiative count, but it takes its turn immediately after yours. The only action it takes on its turn is the {@action Dodge} action, unless you take a bonus action on your turn to command it to take another action. That action can be one in its stat block or some other action. If you are {@condition incapacitated}, the spirit can take any action of its choice, not just {@action Dodge}.",
 				"The spirit manifests for 1 hour, until it is reduced to 0 hit points, until you use this feature to summon the spirit again, or until you die."
@@ -3859,7 +3859,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 6th-level Circle of Wildfire feature}",
-				"The bond with your wildfire spirit enhances your destructive and restorative spells. Whenever you cast a spell that deals fire damage or restores hit points while your wildfire spirit is summoned, roll a {@dice d8}, and you gain a bonus equal to the number rolled to one damage or healing roll of the spell.",
+				"The bond with your wildfire spirit enhances your destructive and restorative spells. Whenever you cast a spell that deals Fire damage or restores hit points while your wildfire spirit is summoned, roll a {@dice d8}, and you gain a bonus equal to the number rolled to one damage or healing roll of the spell.",
 				"In addition, when you cast a spell with a range other than self, the spell can originate from you or your wildfire spirit."
 			]
 		},
@@ -3875,7 +3875,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 10th-level Circle of Wildfire feature}",
-				"You gain the ability to turn death into magical flames that can heal or incinerate. When a Small or larger creature dies within 30 feet of you or your wildfire spirit, a harmless spectral flame springs forth in the dead creature's space and flickers there for 1 minute. When a creature you can see enters that space, you can use your reaction to extinguish the spectral flame there and either heal the creature or deal fire damage to it. The healing or damage equals {@dice 2d10} + your Wisdom modifier.",
+				"You gain the ability to turn death into magical flames that can heal or incinerate. When a Small or larger creature dies within 30 feet of you or your wildfire spirit, a harmless spectral flame springs forth in the dead creature's space and flickers there for 1 minute. When a creature you can see enters that space, you can use your reaction to extinguish the spectral flame there and either heal the creature or deal Fire damage to it. The healing or damage equals {@dice 2d10} + your Wisdom modifier.",
 				"You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
 			]
 		},

@@ -4284,7 +4284,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to acid damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Acid damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4306,7 +4306,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to cold damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Cold damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4328,7 +4328,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to fire damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Fire damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4350,7 +4350,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to force damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Force damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4372,7 +4372,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to lightning damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Lightning damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4394,7 +4394,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to necrotic damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Necrotic damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4416,7 +4416,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to poison damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Poison damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4438,7 +4438,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to psychic damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Psychic damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4460,7 +4460,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to radiant damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Radiant damage.</p>"
 						},
 						{
 							"key": "system.attunement",
@@ -4482,7 +4482,7 @@
 						{
 							"key": "system.description.value",
 							"mode": "ADD",
-							"value": "<p>While wearing this armor, a creature has resistance to thunder damage.</p>"
+							"value": "<p>While wearing this armor, a creature has resistance to Thunder damage.</p>"
 						},
 						{
 							"key": "system.attunement",

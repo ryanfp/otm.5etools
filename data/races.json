@@ -47,7 +47,7 @@
 				{
 					"name": "Talons",
 					"entries": [
-						"You are proficient with your unarmed strikes, which deal {@damage 1d4} slashing damage on a hit."
+						"You are proficient with your unarmed strikes, which deal {@damage 1d4} Slashing damage on a hit."
 					],
 					"type": "entries"
 				},
@@ -107,7 +107,7 @@
 					"type": "entries",
 					"name": "Talons",
 					"entries": [
-						"You have talons that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier slashing damage, instead of the bludgeoning damage normal for an unarmed strike."
+						"You have talons that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier Slashing damage, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -172,7 +172,7 @@
 					"type": "entries",
 					"name": "Celestial Resistance",
 					"entries": [
-						"You have resistance to necrotic damage and radiant damage."
+						"You have resistance to Necrotic damage and Radiant damage."
 					]
 				},
 				{
@@ -207,17 +207,17 @@
 								{
 									"type": "item",
 									"name": "Necrotic Shroud",
-									"entry": "Your eyes briefly become pools of darkness, and ghostly, flightless wings sprout from your back temporarily. Creatures other than your allies within 10 feet of you that can see you must succeed on a Charisma saving throw ({@dc 8} + your proficiency bonus + your Charisma modifier) or become {@condition frightened} of you until the end of your next turn. Until the transformation ends, once on each of your turns, you can deal extra necrotic damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
+									"entry": "Your eyes briefly become pools of darkness, and ghostly, flightless wings sprout from your back temporarily. Creatures other than your allies within 10 feet of you that can see you must succeed on a Charisma saving throw ({@dc 8} + your proficiency bonus + your Charisma modifier) or become {@condition frightened} of you until the end of your next turn. Until the transformation ends, once on each of your turns, you can deal extra Necrotic damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
 								},
 								{
 									"type": "item",
 									"name": "Radiant Consumption",
-									"entry": "Searing light temporarily radiates from your eyes and mouth. For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet, and at the end of each of your turns, each creature within 10 feet of you takes radiant damage equal to your proficiency bonus. Until the transformation ends, once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
+									"entry": "Searing light temporarily radiates from your eyes and mouth. For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet, and at the end of each of your turns, each creature within 10 feet of you takes Radiant damage equal to your proficiency bonus. Until the transformation ends, once on each of your turns, you can deal extra Radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
 								},
 								{
 									"type": "item",
 									"name": "Radiant Soul",
-									"entry": "Two luminous, spectral wings sprout from your back temporarily. Until the transformation ends, you have a flying speed equal to your walking speed, and once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
+									"entry": "Two luminous, spectral wings sprout from your back temporarily. Until the transformation ends, you have a flying speed equal to your walking speed, and once on each of your turns, you can deal extra Radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
 								}
 							],
 							"style": "list-hang-notitle"
@@ -240,7 +240,7 @@
 								"type": "entries",
 								"entries": [
 									"When you reach 3rd level, you can use a bonus action to transform yourself. Your transformation lasts for 1 minute or until you end it as a bonus action. Once you transform using your revelation, you can't use it again until you finish a long rest.",
-									"Your eyes briefly become pools of darkness, and ghostly, flightless wings sprout from your back temporarily. Creatures other than your allies within 10 feet of you that can see you must succeed on a Charisma saving throw ({@dc 8} + your proficiency bonus + your Charisma modifier) or become {@condition frightened} of you until the end of your next turn. Until the transformation ends, once on each of your turns, you can deal extra necrotic damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
+									"Your eyes briefly become pools of darkness, and ghostly, flightless wings sprout from your back temporarily. Creatures other than your allies within 10 feet of you that can see you must succeed on a Charisma saving throw ({@dc 8} + your proficiency bonus + your Charisma modifier) or become {@condition frightened} of you until the end of your next turn. Until the transformation ends, once on each of your turns, you can deal extra Necrotic damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
 								]
 							}
 						}
@@ -258,7 +258,7 @@
 								"type": "entries",
 								"entries": [
 									"When you reach 3rd level, you can use a bonus action to transform yourself. Your transformation lasts for 1 minute or until you end it as a bonus action. Once you transform using your revelation, you can't use it again until you finish a long rest.",
-									"Searing light temporarily radiates from your eyes and mouth. For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet, and at the end of each of your turns, each creature within 10 feet of you takes radiant damage equal to your proficiency bonus. Until the transformation ends, once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
+									"Searing light temporarily radiates from your eyes and mouth. For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet, and at the end of each of your turns, each creature within 10 feet of you takes Radiant damage equal to your proficiency bonus. Until the transformation ends, once on each of your turns, you can deal extra Radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
 								]
 							}
 						}
@@ -276,7 +276,7 @@
 								"type": "entries",
 								"entries": [
 									"When you reach 3rd level, you can use a bonus action to transform yourself. Your transformation lasts for 1 minute or until you end it as a bonus action. Once you transform using your revelation, you can't use it again until you finish a long rest.",
-									"Two luminous, spectral wings sprout from your back temporarily. Until the transformation ends, you have a flying speed equal to your walking speed, and once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
+									"Two luminous, spectral wings sprout from your back temporarily. Until the transformation ends, you have a flying speed equal to your walking speed, and once on each of your turns, you can deal extra Radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus."
 								]
 							}
 						}
@@ -582,7 +582,7 @@
 					"type": "entries",
 					"name": "Mechanical Nature",
 					"entries": [
-						"You have resistance to poison damage and immunity to disease, and you have advantage on saving throws against being {@condition paralyzed} or {@condition poisoned}. You don't need to eat, drink, or breathe."
+						"You have resistance to Poison damage and immunity to disease, and you have advantage on saving throws against being {@condition paralyzed} or {@condition poisoned}. You don't need to eat, drink, or breathe."
 					]
 				},
 				{
@@ -963,7 +963,7 @@
 					"type": "entries",
 					"name": "Hooves",
 					"entries": [
-						"Your hooves are natural melee weapons, which you can use to make unarmed strikes. If you hit with them, you deal bludgeoning damage equal to {@damage 1d4} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+						"Your hooves are natural melee weapons, which you can use to make unarmed strikes. If you hit with them, you deal Bludgeoning damage equal to {@damage 1d4} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -1106,7 +1106,7 @@
 					"type": "entries",
 					"name": "Hooves",
 					"entries": [
-						"You have hooves that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier bludgeoning damage, instead of the bludgeoning damage normal for an unarmed strike."
+						"You have hooves that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier Bludgeoning damage, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -1691,13 +1691,13 @@
 					"type": "entries",
 					"name": "Vampiric Bite",
 					"entries": [
-						"Your fanged bite is a natural weapon, which counts as a simple melee weapon with which you are proficient. You add your Constitution modifier, instead of your Strength modifier, to the attack and damage rolls when you attack with this bite. It deals {@damage 1d4} piercing damage on a hit. While you are missing half or more of your hit points, you have advantage on attack rolls you make with this bite.",
+						"Your fanged bite is a natural weapon, which counts as a simple melee weapon with which you are proficient. You add your Constitution modifier, instead of your Strength modifier, to the attack and damage rolls when you attack with this bite. It deals {@damage 1d4} Piercing damage on a hit. While you are missing half or more of your hit points, you have advantage on attack rolls you make with this bite.",
 						"When you attack with this bite and hit a creature that isn't a Construct or an Undead, you can empower yourself in one of the following ways of your choice:",
 						{
 							"type": "list",
 							"items": [
-								"You regain hit points equal to the piercing damage dealt by the bite.",
-								"You gain a bonus to the next ability check or attack roll you make; the bonus equals the piercing damage dealt by the bite"
+								"You regain hit points equal to the Piercing damage dealt by the bite.",
+								"You gain a bonus to the next ability check or attack roll you make; the bonus equals the Piercing damage dealt by the bite"
 							]
 						},
 						"You can empower yourself with this bite a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
@@ -2794,7 +2794,7 @@
 					"type": "entries",
 					"name": "Dwarven Resilience",
 					"entries": [
-						"You have advantage on saving throws you make to avoid or end the {@condition poisoned} condition on yourself. You also have resistance to poison damage."
+						"You have advantage on saving throws you make to avoid or end the {@condition poisoned} condition on yourself. You also have resistance to Poison damage."
 					]
 				},
 				{
@@ -2895,7 +2895,7 @@
 				{
 					"name": "Dwarven Resilience",
 					"entries": [
-						"You have advantage on saving throws against poison, and you have resistance against poison damage."
+						"You have advantage on saving throws against poison, and you have resistance against Poison damage."
 					],
 					"type": "entries"
 				},
@@ -3073,7 +3073,7 @@
 								{
 									"type": "item",
 									"name": "Summer",
-									"entry": "Immediately after you use your Fey Step, each creature of your choice that you can see within 5 feet of you takes fire damage equal to your proficiency bonus."
+									"entry": "Immediately after you use your Fey Step, each creature of your choice that you can see within 5 feet of you takes Fire damage equal to your proficiency bonus."
 								}
 							],
 							"style": "list-hang-notitle"
@@ -4106,7 +4106,7 @@
 					"type": "entries",
 					"name": "Astral Spark",
 					"entries": [
-						"Your psychic connection to the Astral Plane enables you to mystically access a spark of divine power, which you can channel through your weapons. When you hit a target with a {@filter simple or martial weapon|items|source=phb|category=basic|type=martial weapon;simple weapon}, you can cause the target to take extra force damage equal to your proficiency bonus.",
+						"Your psychic connection to the Astral Plane enables you to mystically access a spark of divine power, which you can channel through your weapons. When you hit a target with a {@filter simple or martial weapon|items|source=phb|category=basic|type=martial weapon;simple weapon}, you can cause the target to take extra Force damage equal to your proficiency bonus.",
 						"You can use this trait a number of times equal to your proficiency bonus, but you can use it no more than once per turn. You regain all expended uses when you finish a long rest."
 					]
 				},
@@ -4206,7 +4206,7 @@
 					"type": "entries",
 					"name": "Psychic Resilience",
 					"entries": [
-						"You have resistance to psychic damage."
+						"You have resistance to Psychic damage."
 					]
 				}
 			],
@@ -4278,7 +4278,7 @@
 					"type": "entries",
 					"name": "Psychic Resilience",
 					"entries": [
-						"You have resistance to psychic damage."
+						"You have resistance to Psychic damage."
 					]
 				}
 			],
@@ -4312,7 +4312,7 @@
 				{
 					"name": "Bite",
 					"entries": [
-						"Your fanged maw is a natural weapon, which you can use to make unarmed strikes. If you hit with it, you deal piercing damage equal to {@damage 1d4} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+						"Your fanged maw is a natural weapon, which you can use to make unarmed strikes. If you hit with it, you deal Piercing damage equal to {@damage 1d4} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike."
 					],
 					"type": "entries"
 				},
@@ -4824,7 +4824,7 @@
 					"type": "entries",
 					"name": "Mountain Born",
 					"entries": [
-						"You have resistance to cold damage. You also naturally acclimate to high altitudes, even if you've never been to one. This includes elevations above 20,000 feet."
+						"You have resistance to Cold damage. You also naturally acclimate to high altitudes, even if you've never been to one. This includes elevations above 20,000 feet."
 					]
 				},
 				{
@@ -5265,7 +5265,7 @@
 					"type": "entries",
 					"name": "Poison Immunity",
 					"entries": [
-						"You're immune to poison damage and the {@condition poisoned} condition."
+						"You're immune to Poison damage and the {@condition poisoned} condition."
 					]
 				},
 				{
@@ -5273,7 +5273,7 @@
 					"name": "Poisonous Skin",
 					"entries": [
 						"Any creature that grapples you or otherwise comes into direct contact with your skin must succeed on a {@dc 12} Constitution saving throw or become {@condition poisoned} for 1 minute. A {@condition poisoned} creature no longer in direct contact with you can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
-						"You can also apply this poison to any piercing weapon as part of an attack with that weapon, though when you hit the poison reacts differently. The target must succeed on a {@dc 12} Constitution saving throw or take {@damage 2d4} poison damage."
+						"You can also apply this poison to any piercing weapon as part of an attack with that weapon, though when you hit the poison reacts differently. The target must succeed on a {@dc 12} Constitution saving throw or take {@damage 2d4} Poison damage."
 					]
 				},
 				{
@@ -6246,7 +6246,7 @@
 					"type": "entries",
 					"name": "Mental Discipline",
 					"entries": [
-						"You have resistance to psychic damage."
+						"You have resistance to Psychic damage."
 					]
 				},
 				{
@@ -6787,7 +6787,7 @@
 				{
 					"name": "Claws",
 					"entries": [
-						"Your claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you can deal slashing damage equal to {@damage 1d4} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+						"Your claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you can deal Slashing damage equal to {@damage 1d4} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike."
 					],
 					"type": "entries"
 				},
@@ -6917,7 +6917,7 @@
 					"type": "entries",
 					"name": "Bite",
 					"entries": [
-						"You have a fanged maw that you can use to make unarmed strikes. When you hit with it, the strike deals {@damage 1d6} + your Strength modifier slashing damage, instead of the bludgeoning damage normal for an unarmed strike."
+						"You have a fanged maw that you can use to make unarmed strikes. When you hit with it, the strike deals {@damage 1d6} + your Strength modifier Slashing damage, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -7185,7 +7185,7 @@
 				{
 					"name": "Horns",
 					"entries": [
-						"Your horns are natural melee weapons, which you can use to make unarmed strikes. If you hit with them, you deal piercing damage equal to {@damage 1d6} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+						"Your horns are natural melee weapons, which you can use to make unarmed strikes. If you hit with them, you deal Piercing damage equal to {@damage 1d6} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike."
 					],
 					"type": "entries"
 				},
@@ -7286,7 +7286,7 @@
 					"type": "entries",
 					"name": "Horns",
 					"entries": [
-						"You have horns that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier piercing damage, instead of the bludgeoning damage normal for an unarmed strike."
+						"You have horns that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier Piercing damage, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -7703,7 +7703,7 @@
 					"type": "entries",
 					"name": "Natural Resilience",
 					"entries": [
-						"You have resistance to acid and poison damage, and you have advantage on saving throws against being {@condition poisoned}."
+						"You have resistance to acid and Poison damage, and you have advantage on saving throws against being {@condition poisoned}."
 					]
 				},
 				{
@@ -7758,7 +7758,7 @@
 						{
 							"type": "list",
 							"items": [
-								"You have advantage on saving throws against disease and being {@condition poisoned}, and you have resistance to poison damage.",
+								"You have advantage on saving throws against disease and being {@condition poisoned}, and you have resistance to Poison damage.",
 								"You have advantage on death saving throws.",
 								"You don't need to eat, drink, or breathe.",
 								"You don't need to sleep, and magic can't put you to sleep. You can finish a long rest in 4 hours if you spend those hours in an inactive, motionless state, during which you retain consciousness."
@@ -7945,7 +7945,7 @@
 				{
 					"name": "Ram",
 					"entries": [
-						"You can use your head and horns to make unarmed strikes. If you hit with them, you deal bludgeoning damage equal to {@damage 1d4} + your Strength modifier."
+						"You can use your head and horns to make unarmed strikes. If you hit with them, you deal Bludgeoning damage equal to {@damage 1d4} + your Strength modifier."
 					],
 					"type": "entries"
 				},
@@ -8024,7 +8024,7 @@
 					"type": "entries",
 					"name": "Ram",
 					"entries": [
-						"You can use your head and horns to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier bludgeoning damage, instead of the bludgeoning damage normal for an unarmed strike."
+						"You can use your head and horns to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier Bludgeoning damage, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -8107,7 +8107,7 @@
 					"type": "entries",
 					"name": "Child of the Sea",
 					"entries": [
-						"You can breathe air and water, and you have resistance to cold damage."
+						"You can breathe air and water, and you have resistance to Cold damage."
 					]
 				},
 				{
@@ -8223,7 +8223,7 @@
 					"type": "entries",
 					"name": "Necrotic Resistance",
 					"entries": [
-						"You have resistance to necrotic damage."
+						"You have resistance to Necrotic damage."
 					]
 				},
 				{
@@ -8554,7 +8554,7 @@
 								{
 									"type": "item",
 									"name": "Longtooth",
-									"entry": "When you shift and as a bonus action on your other turns while shifted, you can use your elongated fangs to make an unarmed strike. If you hit with your fangs, you can deal piercing damage equal to {@damage 1d6} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+									"entry": "When you shift and as a bonus action on your other turns while shifted, you can use your elongated fangs to make an unarmed strike. If you hit with your fangs, you can deal Piercing damage equal to {@damage 1d6} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike."
 								},
 								{
 									"type": "item",
@@ -8605,7 +8605,7 @@
 								"type": "entries",
 								"entries": [
 									"As a bonus action, you can assume a more bestial appearance. This transformation lasts for 1 minute, until you die, or until you revert to your normal appearance as a bonus action. When you shift, you gain temporary hit points equal to 2 × your proficiency bonus, and you regain all expended uses when you finish a long rest.",
-									"When you shift and as a bonus action on your other turns while shifted, you can use your elongated fangs to make an unarmed strike. If you hit with your fangs, you can deal piercing damage equal to {@dice 1d6} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+									"When you shift and as a bonus action on your other turns while shifted, you can use your elongated fangs to make an unarmed strike. If you hit with your fangs, you can deal Piercing damage equal to {@dice 1d6} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike."
 								]
 							}
 						}
@@ -8763,7 +8763,7 @@
 								{
 									"type": "item",
 									"name": "Grappling Appendage",
-									"entry": "You have two special appendages growing alongside your arms. Choose whether they're both claws or tentacles. As an action, you can use one of them to try to grapple a creature. Each one is also a natural weapon, which you can use to make an unarmed strike. If you hit with it, the target takes bludgeoning damage equal to {@damage 1d6} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike. Immediately after hitting, you can try to grapple the target as a bonus action. These appendages can't precisely manipulate anything and can't wield weapons, magic items, or other specialized equipment."
+									"entry": "You have two special appendages growing alongside your arms. Choose whether they're both claws or tentacles. As an action, you can use one of them to try to grapple a creature. Each one is also a natural weapon, which you can use to make an unarmed strike. If you hit with it, the target takes Bludgeoning damage equal to {@damage 1d6} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike. Immediately after hitting, you can try to grapple the target as a bonus action. These appendages can't precisely manipulate anything and can't wield weapons, magic items, or other specialized equipment."
 								},
 								{
 									"type": "item",
@@ -8773,7 +8773,7 @@
 								{
 									"type": "item",
 									"name": "Acid Spit",
-									"entry": "As an action, you can spray acid from glands in your mouth, targeting one creature or object you can see within 30 feet of you. The target takes {@damage 2d10} acid damage unless it succeeds on a Dexterity saving throw against a DC equal to 8 + your Constitution modifier + your proficiency bonus. This damage increases by {@damage 1d10} when you reach 11th level ({@damage 3d10}) and 17th level ({@damage 4d10}). You can use this trait a number of times equal to your Constitution modifier (minimum of once), and you regain all expended uses of it when you finish a long rest."
+									"entry": "As an action, you can spray acid from glands in your mouth, targeting one creature or object you can see within 30 feet of you. The target takes {@damage 2d10} Acid damage unless it succeeds on a Dexterity saving throw against a DC equal to 8 + your Constitution modifier + your proficiency bonus. This damage increases by {@damage 1d10} when you reach 11th level ({@damage 3d10}) and 17th level ({@damage 4d10}). You can use this trait a number of times equal to your Constitution modifier (minimum of once), and you regain all expended uses of it when you finish a long rest."
 								}
 							]
 						}
@@ -8832,14 +8832,14 @@
 					"type": "entries",
 					"name": "Brittle Bones",
 					"entries": [
-						"You are vulnerable to bludgeoning damage."
+						"You are vulnerable to Bludgeoning damage."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Undead Nature",
 					"entries": [
-						"You are immune to poison damage and {@condition exhaustion}, and you can't be {@condition poisoned}. You don't require air, food, drink, or sleep."
+						"You are immune to Poison damage and {@condition exhaustion}, and you can't be {@condition poisoned}. You don't require air, food, drink, or sleep."
 					]
 				},
 				{
@@ -8904,7 +8904,7 @@
 					"type": "entries",
 					"name": "Cat's Claws",
 					"entries": [
-						"You can use your claws to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier slashing damage, instead of the bludgeoning damage normal for an unarmed strike."
+						"You can use your claws to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier Slashing damage, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -9105,7 +9105,7 @@
 				{
 					"name": "Hellish Resistance",
 					"entries": [
-						"You have resistance to fire damage."
+						"You have resistance to Fire damage."
 					],
 					"type": "entries"
 				},
@@ -9538,7 +9538,7 @@
 					"type": "entries",
 					"name": "Claws",
 					"entries": [
-						"You have claws that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier slashing damage, instead of the bludgeoning damage normal for an unarmed strike."
+						"You have claws that you can use to make unarmed strikes. When you hit with them, the strike deals {@damage 1d6} + your Strength modifier Slashing damage, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				},
 				{
@@ -9671,7 +9671,7 @@
 					"type": "entries",
 					"name": "Guardian of the Depths",
 					"entries": [
-						"Adapted to the frigid ocean depths, you have resistance to cold damage."
+						"Adapted to the frigid ocean depths, you have resistance to Cold damage."
 					]
 				}
 			],
@@ -9955,7 +9955,7 @@
 						{
 							"type": "list",
 							"items": [
-								"You have advantage on saving throws against being {@condition poisoned}, and you have resistance to poison damage.",
+								"You have advantage on saving throws against being {@condition poisoned}, and you have resistance to Poison damage.",
 								"You don't need to eat, drink, or breathe.",
 								"You are immune to disease.",
 								"You don't need to sleep, and magic can't put you to sleep."
@@ -10074,7 +10074,7 @@
 					"type": "entries",
 					"name": "Poison Resilience",
 					"entries": [
-						"You have advantage on saving throws you make to avoid or end the {@condition poisoned} condition on yourself. You also have resistance to poison damage."
+						"You have advantage on saving throws you make to avoid or end the {@condition poisoned} condition on yourself. You also have resistance to Poison damage."
 					]
 				},
 				{
@@ -10143,7 +10143,7 @@
 					"type": "entries",
 					"name": "Undead Nature",
 					"entries": [
-						"You are immune to poison damage, and you can't be {@condition poisoned}. You don't require air, food, drink, or sleep."
+						"You are immune to Poison damage, and you can't be {@condition poisoned}. You don't require air, food, drink, or sleep."
 					]
 				},
 				{
@@ -11484,7 +11484,7 @@
 					"type": "entries",
 					"name": "Lightning Resistance",
 					"entries": [
-						"You have resistance to lightning damage."
+						"You have resistance to Lightning damage."
 					]
 				},
 				{
@@ -11593,7 +11593,7 @@
 					"type": "entries",
 					"name": "Fire Resistance",
 					"entries": [
-						"You have resistance to fire damage."
+						"You have resistance to Fire damage."
 					]
 				},
 				{
@@ -11668,7 +11668,7 @@
 					"type": "entries",
 					"name": "Acid Resistance",
 					"entries": [
-						"You have resistance to acid damage."
+						"You have resistance to Acid damage."
 					]
 				},
 				{
@@ -12327,7 +12327,7 @@
 					"type": "entries",
 					"name": "Storm's Boon",
 					"entries": [
-						"You have resistance to lightning damage."
+						"You have resistance to Lightning damage."
 					]
 				},
 				{
@@ -13171,7 +13171,7 @@
 				{
 					"name": "Stout Resilience",
 					"entries": [
-						"You have advantage on saving throws against poison, and you have resistance against poison damage."
+						"You have advantage on saving throws against poison, and you have resistance against Poison damage."
 					],
 					"type": "entries"
 				}
@@ -13990,7 +13990,7 @@
 					"type": "entries",
 					"name": "Shifting Feature",
 					"entries": [
-						"While shifted, you can use your elongated fangs to make an unarmed strike as a bonus action. If you hit with your fangs, you can deal piercing damage equal to {@damage 1d6} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+						"While shifted, you can use your elongated fangs to make an unarmed strike as a bonus action. If you hit with your fangs, you can deal Piercing damage equal to {@damage 1d6} + your Strength modifier, instead of the Bludgeoning damage normal for an unarmed strike."
 					]
 				}
 			],

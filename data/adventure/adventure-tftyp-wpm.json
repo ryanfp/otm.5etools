@@ -3594,37 +3594,37 @@
 									"rows": [
 										[
 											"Adjacent to geyser",
-											"27 ({@dice 5d10}) fire damage",
+											"27 ({@dice 5d10}) Fire damage",
 											"14"
 										],
 										[
 											"One disk away",
-											"22 ({@dice 4d10}) fire damage",
+											"22 ({@dice 4d10}) Fire damage",
 											"13"
 										],
 										[
 											"Two disks away",
-											"16 ({@dice 3d10}) fire damage",
+											"16 ({@dice 3d10}) Fire damage",
 											"12"
 										],
 										[
 											"Three disks away",
-											"11 ({@dice 2d10}) fire damage",
+											"11 ({@dice 2d10}) Fire damage",
 											"11"
 										],
 										[
 											"Four disks away",
-											"5 ({@dice 1d10}) fire damage",
+											"5 ({@dice 1d10}) Fire damage",
 											"10"
 										],
 										[
 											"Anywhere else in the area",
-											"3 ({@dice 1d6}) fire damage",
+											"3 ({@dice 1d6}) Fire damage",
 											"\u2014"
 										]
 									]
 								},
-								"Any creature that falls into the boiling mud takes 44 ({@dice 8d10}) fire damage at the start of each of its turns for as long as it remains in the mud.",
+								"Any creature that falls into the boiling mud takes 44 ({@dice 8d10}) Fire damage at the start of each of its turns for as long as it remains in the mud.",
 								{
 									"type": "image",
 									"href": {
@@ -3780,7 +3780,7 @@
 							"page": 101,
 							"entries": [
 								"Watching through the arrow slit at the end of the passage is an alert guard named Burket (LE male human {@creature veteran}). If he sees intruders approaching, he will wait until they are halfway through the spinning cylinder and then ignite the slippery oil with a flaming arrow.",
-								"The oil burns for {@dice 2d4} rounds if the fire is not extinguished. On the first round, the burning oil deals 9 ({@dice 2d8}) fire damage to any creature that enters the spinning cylinder or starts its turn inside the cylinder. On later rounds, it deals 2 ({@dice 1d4}) fire damage to such creatures.",
+								"The oil burns for {@dice 2d4} rounds if the fire is not extinguished. On the first round, the burning oil deals 9 ({@dice 2d8}) Fire damage to any creature that enters the spinning cylinder or starts its turn inside the cylinder. On later rounds, it deals 2 ({@dice 1d4}) Fire damage to such creatures.",
 								{
 									"type": "entries",
 									"entries": [
@@ -3820,7 +3820,7 @@
 											"name": "Treasure",
 											"page": 102,
 											"entries": [
-												"The room has a couple of benches and a table, upon which are a large candlestick (worth 10 gp) and {@creature Snarla|TftYP}'s spellbook. The book contains the spells that she has prepared and no others. It is protected by an explosive runes {@spell glyph of warding} that deals {@dice 5d6} fire damage."
+												"The room has a couple of benches and a table, upon which are a large candlestick (worth 10 gp) and {@creature Snarla|TftYP}'s spellbook. The book contains the spells that she has prepared and no others. It is protected by an explosive runes {@spell glyph of warding} that deals {@dice 5d6} Fire damage."
 											],
 											"id": "044"
 										}
@@ -3878,7 +3878,7 @@
 							"page": 102,
 							"entries": [
 								"This boiling lake is several hundred feet deep, extending down to the red-hot rock below, and reaching nearly to the ceiling of the cavern it occupies, 50 feet above the level of the sunken ledge described in {@adventure area 17|TftYP-WPM|1|17. The Boiling Bubble}. It is fed by an underground stream that enters from the northwest at a depth 100 feet below that of the ledge. Its run-off flows through a channel to the east, above the ledge, near the ceiling of the cavern.",
-								"Any creature that enters the boiling lake takes 44 ({@dice 8d10}) fire damage immediately and again at the start of each of its turns for as long as it remains in the lake.",
+								"Any creature that enters the boiling lake takes 44 ({@dice 8d10}) Fire damage immediately and again at the start of each of its turns for as long as it remains in the lake.",
 								{
 									"type": "image",
 									"href": {
@@ -3943,7 +3943,7 @@
 							"page": 103,
 							"entries": [
 								"A sunken stone ledge projects out into the boiling lake. The corridor from the dungeon continues out into the lake under a magical force field that keeps out the water by forming a sort of elastic skin. The shape of the corridor is not square in cross-section, but rather semicircular, as if a series of hoops were supporting the ceiling.",
-								"The protective skin is soft, resilient, and uncomfortably warm to the touch. Under any pressure it immediately becomes taut, and any character unwise enough to puncture it with a piercing weapon will cause a stream of scalding water to rush into the corridor, hopefully burning the idiot who made the hole for 2 ({@dice 1d4}) fire damage). Thereafter, any creature that enters the space with this stream of scalding water or that starts its turn there takes that damage. The skin will not \"heal\" once it is compromised. Major damage to the skin, as from a slash with a sword or an axe, will collapse the field like a deflating balloon in {@dice 1d6} rounds.",
+								"The protective skin is soft, resilient, and uncomfortably warm to the touch. Under any pressure it immediately becomes taut, and any character unwise enough to puncture it with a piercing weapon will cause a stream of scalding water to rush into the corridor, hopefully burning the idiot who made the hole for 2 ({@dice 1d4}) Fire damage). Thereafter, any creature that enters the space with this stream of scalding water or that starts its turn there takes that damage. The skin will not \"heal\" once it is compromised. Major damage to the skin, as from a slash with a sword or an axe, will collapse the field like a deflating balloon in {@dice 1d6} rounds.",
 								"After 30 feet the corridor gives way to an oval-shaped, domed area enclosed by the protective skin. Here lives the {@creature Huge Giant Crab|TftYP|guardian of the treasure}, a Huge {@creature giant crab} that has the following changes, which increase its challenge rating to 8 (3,900 XP):",
 								{
 									"type": "list",
@@ -3962,7 +3962,7 @@
 											"name": "Claw",
 											"page": 103,
 											"entries": [
-												"{@atk mw} {@hit 9} to hit, reach 10 ft., one target. Hit: 27 ({@dice 4d10 + 5}) bludgeoning damage, and the target is {@condition grappled} (escape {@dc 14}). The crab has two claws, each of which can grapple only one target."
+												"{@atk mw} {@hit 9} to hit, reach 10 ft., one target. Hit: 27 ({@dice 4d10 + 5}) Bludgeoning damage, and the target is {@condition grappled} (escape {@dc 14}). The crab has two claws, each of which can grapple only one target."
 											],
 											"id": "04e"
 										}
@@ -3998,7 +3998,7 @@
 											"entries": [
 												"A character who grabs {@item Wave} while the protective skin is collapsing can save the lives of those nearby by using the trident as a {@item cube of force}. {@item Wave} will instantly make its bearer aware of this property and allow the bearer to instantly become attuned to it if that person worships a god of the sea or is willing to convert on the spot.",
 												"Characters protected by the cube will probably end up being blown out the geyser at the top of the mountain. The air-filled cube will float, drain down the cascade, and be ejected from the Plume\u2014a rocky ride.",
-												"Characters could also survive the boiling lake with a combination of immunity to fire damage and the ability to breathe water."
+												"Characters could also survive the boiling lake with a combination of immunity to Fire damage and the ability to breathe water."
 											],
 											"id": "051"
 										}
@@ -4029,10 +4029,10 @@
 									],
 									"id": "054"
 								},
-								"The plates are 6 feet high and 6 feet wide, and cannot be damaged or removed. They produce an invisible electrical field that extends from floor to ceiling throughout the 70-foot-long corridor. The field isn't directly harmful, but metal objects that pass between the plates become heated. Metal will become uncomfortably warm after moving 20 feet into the field, painfully hot after 30 feet, and hot enough to deal fire damage at 40 feet and beyond. The field affects armor, weapons, equipment, and even treasure made of metal.",
-								"A character in metal armor who tries to move through this corridor would take damage as follows: 4 ({@dice 1d8}) fire damage at 40 feet, another 9 ({@dice 2d8}) fire damage at 50 feet, an additional 16 ({@dice 3d10}) fire damage at 60 feet, and another 22 ({@dice 4d10}) fire damage at 70 feet.",
+								"The plates are 6 feet high and 6 feet wide, and cannot be damaged or removed. They produce an invisible electrical field that extends from floor to ceiling throughout the 70-foot-long corridor. The field isn't directly harmful, but metal objects that pass between the plates become heated. Metal will become uncomfortably warm after moving 20 feet into the field, painfully hot after 30 feet, and hot enough to deal Fire damage at 40 feet and beyond. The field affects armor, weapons, equipment, and even treasure made of metal.",
+								"A character in metal armor who tries to move through this corridor would take damage as follows: 4 ({@dice 1d8}) Fire damage at 40 feet, another 9 ({@dice 2d8}) Fire damage at 50 feet, an additional 16 ({@dice 3d10}) Fire damage at 60 feet, and another 22 ({@dice 4d10}) Fire damage at 70 feet.",
 								"Characters not wearing metal armor but carrying metal weapons or equipment will feel only slight discomfort when passing between the plates. Metal carried in wrappings of cloth will burn through by the 50-foot mark, and it will similarly burn through leather by the 60-foot mark. Armored characters might have no recourse other than to remove their armor, then drag, push, or use magic to get their metal armor and weapons through the corridor, and then suit up again. Armor pulled through the corridor by ropes will heat up enough to burn through the ropes at 60 feet, leaving a pile of hot metal lying in the water.",
-								"The only sovereign remedies for this dilemma are area effects that deal cold damage, such as {@spell ice storm} or {@spell cone of cold}, which will nullify the effect long enough for the party to dash through."
+								"The only sovereign remedies for this dilemma are area effects that deal Cold damage, such as {@spell ice storm} or {@spell cone of cold}, which will nullify the effect long enough for the party to dash through."
 							],
 							"id": "053"
 						},
@@ -4116,7 +4116,7 @@
 							"page": 105,
 							"entries": [
 								"A fallen knight named Sir Bluto Sans Pite (a NE {@creature champion|MPMM}; see {@adventure appendix B|TftYP-WPM|3}) and his eight minions (NE human {@creature Knight||knights}) wait here to ambush any who come through the tunnel. They will be alerted by disturbances in the flow of water as the party tampers with it upstream. The stream that flows through this room is suspended in the same manner as in area 23. It continues from north to south out of area 24 and back to area 23, completing the circuit.",
-								"Sir Bluto's knights work in two teams of four, with two team members on each side of the stream. When a kayak comes out, a team will throw a large net over it and attempt to drag it and its occupants out of the stream and down onto the floor. When it falls, they move in to finish off the occupants with swords. To escape from a net, a creature can use its action to make a {@dc 10} Strength check, freeing itself or another creature within its reach on a successful check. Dealing 5 slashing damage to the net (AC 10) also frees a creature without harming it; any other creature in the same net can then use its action to free itself through that opening.",
+								"Sir Bluto's knights work in two teams of four, with two team members on each side of the stream. When a kayak comes out, a team will throw a large net over it and attempt to drag it and its occupants out of the stream and down onto the floor. When it falls, they move in to finish off the occupants with swords. To escape from a net, a creature can use its action to make a {@dc 10} Strength check, freeing itself or another creature within its reach on a successful check. Dealing 5 Slashing damage to the net (AC 10) also frees a creature without harming it; any other creature in the same net can then use its action to free itself through that opening.",
 								"Sir Bluto was a respected Knight of the Realm before his indictment in the River of Blood mass-murder case. His mysterious disappearance from prison left even the Royal Magician-Detectives baffled, and a reward of 10,000 gp was posted for his capture. Someone in the party is sure to recognize his one-of-a-kind face.",
 								{
 									"type": "entries",

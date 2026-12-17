@@ -2071,7 +2071,7 @@
 				"amount": 4
 			},
 			"entries": [
-				"Beginning at 18th level, you can use your action to spend 4 ki points to become {@condition invisible} for 1 minute. During that time, you also have resistance to all damage but force damage.",
+				"Beginning at 18th level, you can use your action to spend 4 ki points to become {@condition invisible} for 1 minute. During that time, you also have resistance to all damage but Force damage.",
 				"Additionally, you can spend 8 ki points to cast the {@spell astral projection} spell, without needing material components. When you do so, you can't take any other creatures with you."
 			]
 		},
@@ -2840,7 +2840,7 @@
 						{
 							"type": "item",
 							"name": "Explosive Fury",
-							"entry": "When you activate your Aspect of the Wyrm, draconic fury explodes from you. Choose any number of creatures you can see in your aura. Each of those creatures must succeed on a Dexterity saving throw against your ki save DC or take {@damage 3d10} acid, cold, fire, lightning, or poison damage (your choice)."
+							"entry": "When you activate your Aspect of the Wyrm, draconic fury explodes from you. Choose any number of creatures you can see in your aura. Each of those creatures must succeed on a Dexterity saving throw against your ki save DC or take {@damage 3d10} acid, cold, fire, lightning, or Poison damage (your choice)."
 						}
 					]
 				}
@@ -3155,7 +3155,7 @@
 				"amount": 3
 			},
 			"entries": [
-				"You gain the ability to set up lethal vibrations in someone's body. When you hit a creature with an unarmed strike, you can spend 3 ki points to start these imperceptible vibrations, which last for a number of days equal to your monk level. The vibrations are harmless unless you use your action to end them. To do so, you and the target must be on the same plane of existence. When you use this action, the creature must make a Constitution saving throw. If it fails, it is reduced to 0 hit points. If it succeeds, it takes {@damage 10d10} necrotic damage.",
+				"You gain the ability to set up lethal vibrations in someone's body. When you hit a creature with an unarmed strike, you can spend 3 ki points to start these imperceptible vibrations, which last for a number of days equal to your monk level. The vibrations are harmless unless you use your action to end them. To do so, you and the target must be on the same plane of existence. When you use this action, the creature must make a Constitution saving throw. If it fails, it is reduced to 0 hit points. If it succeeds, it takes {@damage 10d10} Necrotic damage.",
 				"You can have only one creature under the effect of this feature at a time. You can choose to end the vibrations harmlessly without using an action."
 			]
 		},
@@ -3312,7 +3312,7 @@
 				"name": "Ki"
 			},
 			"entries": [
-				"Starting at 17th level, your touch can channel the energy of death into a creature. As an action, you touch one creature within 5 feet of you, and you expend 1 to 10 ki points. The target must make a Constitution saving throw, and it takes {@damage 2d10} necrotic damage per ki point spent on a failed save, or half as much damage on a successful one."
+				"Starting at 17th level, your touch can channel the energy of death into a creature. As an action, you touch one creature within 5 feet of you, and you expend 1 to 10 ki points. The target must make a Constitution saving throw, and it takes {@damage 2d10} Necrotic damage per ki point spent on a failed save, or half as much damage on a successful one."
 			]
 		},
 		{
@@ -3351,7 +3351,7 @@
 			},
 			"entries": [
 				"{@i 3rd-level Way of the Astral Self feature}",
-				"Your mastery of your ki allows you to summon a portion of your astral self. As a bonus action, you can spend 1 ki point to summon the arms of your astral self. When you do so, each creature of your choice that you can see within 10 feet of you must succeed on a Dexterity saving throw or take force damage equal to two rolls of your Martial Arts die.",
+				"Your mastery of your ki allows you to summon a portion of your astral self. As a bonus action, you can spend 1 ki point to summon the arms of your astral self. When you do so, each creature of your choice that you can see within 10 feet of you must succeed on a Dexterity saving throw or take Force damage equal to two rolls of your Martial Arts die.",
 				"For 10 minutes, these spectral arms hover near your shoulders or surround your arms (your choice). You determine the arms' appearance, and they vanish early if you are {@condition incapacitated} or die.",
 				"While the spectral arms are present, you gain the following benefits:",
 				{
@@ -3440,7 +3440,7 @@
 					"type": "entries",
 					"name": "Deflect Energy",
 					"entries": [
-						"When you take acid, cold, fire, force, lightning, or thunder damage, you can use your reaction to deflect it. When you do so, the damage you take is reduced by {@dice 1d10} + your Wisdom modifier (minimum reduction of 1)."
+						"When you take acid, cold, fire, force, lightning, or Thunder damage, you can use your reaction to deflect it. When you do so, the damage you take is reduced by {@dice 1d10} + your Wisdom modifier (minimum reduction of 1)."
 					]
 				},
 				{
@@ -3528,7 +3528,7 @@
 			},
 			"entries": [
 				"{@i 3rd-level Way of Mercy feature}",
-				"You use your ki to inflict wounds. When you hit a creature with an unarmed strike, you can spend 1 ki point to deal extra necrotic damage equal to one roll of your Martial Arts die + your Wisdom modifier. You can use this feature only once per turn."
+				"You use your ki to inflict wounds. When you hit a creature with an unarmed strike, you can spend 1 ki point to deal extra Necrotic damage equal to one roll of your Martial Arts die + your Wisdom modifier. You can use this feature only once per turn."
 			]
 		},
 		{
@@ -4004,7 +4004,7 @@
 			"header": 2,
 			"entries": [
 				"At 11th level, you gain the ability to create an orb of light that erupts into a devastating explosion. As an action, you magically create an orb and hurl it at a point you choose within 150 feet, where it erupts into a sphere of radiant light for a brief but deadly instant.",
-				"Each creature in that 20-foot-radius sphere must succeed on a Constitution saving throw or take {@damage 2d6} radiant damage. A creature doesn't need to make the save if the creature is behind {@quickref Cover||3||total cover} that is opaque.",
+				"Each creature in that 20-foot-radius sphere must succeed on a Constitution saving throw or take {@damage 2d6} Radiant damage. A creature doesn't need to make the save if the creature is behind {@quickref Cover||3||total cover} that is opaque.",
 				"You can increase the sphere's damage by spending ki points. Each point you spend, to a maximum of 3, increases the damage by {@damage 2d6}."
 			]
 		},
@@ -4020,7 +4020,7 @@
 			"header": 2,
 			"entries": [
 				"At 17th level, you become wreathed in a luminous, magical aura. You shed bright light in a 30-foot radius and dim light for an additional 30 feet. You can extinguish or restore the light as a bonus action.",
-				"If a creature hits you with a melee attack while this light shines, you can use your reaction to deal radiant damage to the creature. The radiant damage equals 5 + your Wisdom modifier."
+				"If a creature hits you with a melee attack while this light shines, you can use your reaction to deal Radiant damage to the creature. The Radiant damage equals 5 + your Wisdom modifier."
 			]
 		},
 		{

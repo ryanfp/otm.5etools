@@ -15,7 +15,7 @@
 		{
 			"name": "Angelic Weapons",
 			"example": "Deva",
-			"effect": "The creature's weapon attacks are magical. When the creature hits with any weapon, the weapon deals extra radiant damage. Input this extra damage per round.",
+			"effect": "The creature's weapon attacks are magical. When the creature hits with any weapon, the weapon deals extra Radiant damage. Input this extra damage per round.",
 			"dpr": "trait",
 			"hasNumberParam": true
 		},
@@ -118,7 +118,7 @@
 		{
 			"name": "Regeneration",
 			"example": "Troll",
-			"effect": "At the beginning of the creature's turn, it regains hit points and cannot be killed until this effect is mitigated in some way, usually through acid or fire damage. Input how many hit points it regains at the beginning of its turn.",
+			"effect": "At the beginning of the creature's turn, it regains hit points and cannot be killed until this effect is mitigated in some way, usually through acid or Fire damage. Input how many hit points it regains at the beginning of its turn.",
 			"hp": "trait*3",
 			"hasNumberParam": true
 		},

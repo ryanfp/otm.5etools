@@ -6199,7 +6199,7 @@
 									"page": 78,
 									"id": "165",
 									"entries": [
-										"Ivana appears to be a young human woman with statistics similar to a {@creature spy}. Since her arrival in the Land of the Mists, her blood has been tainted with poison, and angry red-and-black veins visibly show through her pale skin. While this discoloration is unignorable, the toxins grant her immunity to poison damage and being {@condition poisoned}. Her genius and ambition define her manipulations.",
+										"Ivana appears to be a young human woman with statistics similar to a {@creature spy}. Since her arrival in the Land of the Mists, her blood has been tainted with poison, and angry red-and-black veins visibly show through her pale skin. While this discoloration is unignorable, the toxins grant her immunity to Poison damage and being {@condition poisoned}. Her genius and ambition define her manipulations.",
 										{
 											"type": "entries",
 											"id": "166",
@@ -9212,7 +9212,7 @@
 													"page": 109,
 													"id": "22d",
 													"entries": [
-														"When Ankhtepot wishes to close the borders of Har'Akir, mighty sandstorms rise at the edges of the domain. Those who enter the storms are affected as detailed in \"{@book The Mists|VRGR|3|The Mists}\" at the start of this chapter, but in addition, they take {@dice 2d6} slashing damage per round from the scouring sands."
+														"When Ankhtepot wishes to close the borders of Har'Akir, mighty sandstorms rise at the edges of the domain. Those who enter the storms are affected as detailed in \"{@book The Mists|VRGR|3|The Mists}\" at the start of this chapter, but in addition, they take {@dice 2d6} Slashing damage per round from the scouring sands."
 													]
 												}
 											]
@@ -10447,7 +10447,7 @@
 													"page": 122,
 													"id": "27f",
 													"entries": [
-														"Creatures in the dream of I'Cath have the statistics they do in waking life. If a creature dies in the dream, it takes {@dice 3d6} psychic damage, returns to the waking world, and does not receive any benefit from the rest that just ended."
+														"Creatures in the dream of I'Cath have the statistics they do in waking life. If a creature dies in the dream, it takes {@dice 3d6} Psychic damage, returns to the waking world, and does not receive any benefit from the rest that just ended."
 													]
 												},
 												{
@@ -12258,7 +12258,7 @@
 															"type": "list",
 															"items": [
 																"{@creature Elise|VRGR} does not have the Berserk or Aversion of Fire traits.",
-																"She has immunity to cold damage."
+																"She has immunity to Cold damage."
 															]
 														},
 														"{@creature Elise|VRGR}'s heart has been replaced with the Unbreakable Heart. If this device is removed, {@creature Elise|VRGR} dies, even if it is replaced with another heart. {@creature Elise|VRGR} is horrified by what Dr. Mordenheim did to her and tries to avoid the doctor and all strangers, fearing they might kill her to learn the Unbreakable Heart's secrets. She roams without destination but keeps a hidden sanctuary at Hope's Heart on the Isles of Agony. Although she has tried to leave Lamordia, the Mists prevent her from doing so."
@@ -14712,7 +14712,7 @@
 												],
 												[
 													"12",
-													"A rope bridge provides the only method of crossing a river or ravine. Each character must succeed on a {@dc 10} Dexterity ({@skill Acrobatics}) check to cross the bridge or fall 60 feet into the jungle or water below. The bridge has AC 11, 16 hit points, and immunity to poison and psychic damage."
+													"A rope bridge provides the only method of crossing a river or ravine. Each character must succeed on a {@dc 10} Dexterity ({@skill Acrobatics}) check to cross the bridge or fall 60 feet into the jungle or water below. The bridge has AC 11, 16 hit points, and immunity to poison and Psychic damage."
 												],
 												[
 													"13",
@@ -17201,7 +17201,7 @@
 												"The victim can't communicate using language, whether through speaking, sign language, writing, telepathy, or any other means.",
 												"The victim gains 3 levels of {@condition exhaustion} that can't be removed while the curse endures.",
 												"When the victim finishes a long rest, they must succeed on a {@dc 15} Constitution saving throw, or their hit point maximum is reduced by {@dice 1d10}. If this reduces their hit point maximum to 0, the victim dies, and their body crumbles to dust.",
-												"When the victim takes damage, they take an extra {@dice 1d10} necrotic damage. This effect can't happen again until the start of the victim's next turn.",
+												"When the victim takes damage, they take an extra {@dice 1d10} Necrotic damage. This effect can't happen again until the start of the victim's next turn.",
 												"The victim gains a Dark Gift (see {@book chapter 1|VRGR|1}) appropriate to the circumstances surrounding the curse.",
 												"The victim gains vulnerability to one damage type.",
 												"The victim's Strength, Dexterity, or Constitution score is reduced to 3, and the victim can't be raised from the dead while the curse lasts.",

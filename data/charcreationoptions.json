@@ -47,7 +47,7 @@
 								{
 									"type": "list",
 									"items": [
-										"You have advantage on saving throws against being {@condition poisoned}, and you have resistance to poison damage.",
+										"You have advantage on saving throws against being {@condition poisoned}, and you have resistance to Poison damage.",
 										"You don't need to eat, drink, or breathe.",
 										"You are immune to disease.",
 										"You don't need to sleep, and magic can't put you to sleep."
@@ -645,7 +645,7 @@
 							"type": "entries",
 							"name": "Psychic Shield",
 							"entries": [
-								"You have resistance to psychic damage."
+								"You have resistance to Psychic damage."
 							]
 						},
 						{
@@ -863,7 +863,7 @@
 				"CS"
 			],
 			"entries": [
-				"Auril the Frostmaiden has blessed me, for I was born on the Midwinter holiday. I have resistance to cold damage."
+				"Auril the Frostmaiden has blessed me, for I was born on the Midwinter holiday. I have resistance to Cold damage."
 			]
 		},
 		{
@@ -971,7 +971,7 @@
 							"type": "entries",
 							"name": "Nyxborn Resistance",
 							"entries": [
-								"You have resistance to necrotic and radiant damage."
+								"You have resistance to necrotic and Radiant damage."
 							]
 						}
 					]
@@ -1678,21 +1678,21 @@
 							"type": "entries",
 							"name": "Death Touch",
 							"entries": [
-								"You can focus your deadly touch against your foes. As an action, make one unarmed strike. On a hit, the target takes an additional {@damage 1d10} necrotic damage. This damage increases by {@damage 1d10} when you reach 5th level ({@damage 2d10}), 11th level ({@damage 3d10}), and 17th level ({@damage 4d10})."
+								"You can focus your deadly touch against your foes. As an action, make one unarmed strike. On a hit, the target takes an additional {@damage 1d10} Necrotic damage. This damage increases by {@damage 1d10} when you reach 5th level ({@damage 2d10}), 11th level ({@damage 3d10}), and 17th level ({@damage 4d10})."
 							]
 						},
 						{
 							"type": "entries",
 							"name": "Inescapable Death",
 							"entries": [
-								"When you hit a target with an attack roll and deal necrotic damage, you ignore the target's resistance to that damage."
+								"When you hit a target with an attack roll and deal Necrotic damage, you ignore the target's resistance to that damage."
 							]
 						},
 						{
 							"type": "entries",
 							"name": "Withering Contact",
 							"entries": [
-								"When you start your turn grappling a creature or {@condition grappled} by it, the creature takes {@damage 1d10} necrotic damage."
+								"When you start your turn grappling a creature or {@condition grappled} by it, the creature takes {@damage 1d10} Necrotic damage."
 							]
 						}
 					]

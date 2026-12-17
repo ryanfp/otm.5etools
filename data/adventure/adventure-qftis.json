@@ -1981,7 +1981,7 @@
 											"page": 20,
 											"id": "042",
 											"entries": [
-												"When the door closes, the area begins to fill with an odorless, dizzying gas. Characters who have a passive Wisdom ({@skill Perception}) score of 13 or higher hear a steady hiss as the gas seeps through tiny holes in the wall. The gas immediately fills the room and dissipates after 1 minute. While the room is filled with gas, each creature that ends its turn in the room takes 1 poison damage. Creatures reduced to 0 hit points by the gas have the {@condition unconscious} condition but are stable rather than dying.",
+												"When the door closes, the area begins to fill with an odorless, dizzying gas. Characters who have a passive Wisdom ({@skill Perception}) score of 13 or higher hear a steady hiss as the gas seeps through tiny holes in the wall. The gas immediately fills the room and dissipates after 1 minute. While the room is filled with gas, each creature that ends its turn in the room takes 1 Poison damage. Creatures reduced to 0 hit points by the gas have the {@condition unconscious} condition but are stable rather than dying.",
 												"If all characters succumb to the gas, {@dice 1d4} {@creature Guardian of Gorm|QftIS|guardians of Gorm} eventually discover them and deliver them to the faction's leader in {@area area B12|063|x}."
 											]
 										},
@@ -1993,7 +1993,7 @@
 											"entries": [
 												"The three cylinders in this area are the hollow bases of the statues atop the ziggurat: Gorm to the west, Madarua to the east, and Usamigaras in the center.",
 												"Three crossbow traps are hidden in the south wall, one aimed at each cylinder. A character who searches the area for traps and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check spots the crossbows. A character has advantage on this check if they spotted the crossbow that killed the hobgoblin. Removing the bolts disarms the traps; the central crossbow is already empty.",
-												"When a creature opens the door on the east or west cylinder, a crossbow trap shoots a bolt at that creature. The target must succeed on a {@dc 16} Dexterity saving throw or take 3 ({@dice 1d6}) piercing damage. The center cylinder's trap has already been triggered, and a character who examines the floor notices dried blood flecking the dust there.",
+												"When a creature opens the door on the east or west cylinder, a crossbow trap shoots a bolt at that creature. The target must succeed on a {@dc 16} Dexterity saving throw or take 3 ({@dice 1d6}) Piercing damage. The center cylinder's trap has already been triggered, and a character who examines the floor notices dried blood flecking the dust there.",
 												"The base of each statue contains a ladder down to the storeroom (area B2) and up into the statue above, which is also hollow. Each statue contains a speaking tube, as well as a series of rusty levers that can be used to reposition the statue's head and limbs."
 											]
 										}
@@ -2677,7 +2677,7 @@
 											"id": "084",
 											"entries": [
 												"The chest is locked, and Auriga carries its key. As an action, a character can pick the lock with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools.",
-												"The chest is also trapped. A character who examines the chest and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check discovers the trap, which can be disabled as an action with a successful {@dc 14} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. A creature that opens the chest without using the proper key or disabling the trap causes a poison needle to spring from the lock. The creature that triggered the poison needle takes 1 piercing damage plus 11 ({@dice 2d10}) poison damage and must succeed on a {@dc 15} Constitution saving throw or have the {@condition poisoned} condition for 1 hour."
+												"The chest is also trapped. A character who examines the chest and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check discovers the trap, which can be disabled as an action with a successful {@dc 14} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. A creature that opens the chest without using the proper key or disabling the trap causes a poison needle to spring from the lock. The creature that triggered the poison needle takes 1 Piercing damage plus 11 ({@dice 2d10}) Poison damage and must succeed on a {@dc 15} Constitution saving throw or have the {@condition poisoned} condition for 1 hour."
 											]
 										},
 										{
@@ -2707,7 +2707,7 @@
 										"The silver-plated statue at the end of the hall depicts the god Usamigaras and hides a shifting wall. Tapping on the statue reveals its hollow construction.",
 										"A character who inspects the statue and succeeds on a {@dc 13} Intelligence ({@skill Investigation}) check learns that the statue's wand controls a mechanism in the wall. A character who succeeds on this check by 5 or more also knows the correct direction to pull the wand to cause the wall to shift. Members of the Mages of Usamigaras, including newly initiated characters, know how to control the shifting wall.",
 										"If the wand is pulled to the left, the wall and statue rotate ninety degrees, allowing passage into the corridor beyond for 1 minute, then shift back into place.",
-										"If the wand is pulled to the right, the statue exhales poison gas in a 15-foot-cone. Each creature in that area must succeed on a {@dc 13} Constitution saving throw or take 5 ({@dice 1d10}) poison damage."
+										"If the wand is pulled to the right, the statue exhales poison gas in a 15-foot-cone. Each creature in that area must succeed on a {@dc 13} Constitution saving throw or take 5 ({@dice 1d10}) Poison damage."
 									]
 								},
 								{
@@ -2803,7 +2803,7 @@
 											"page": 28,
 											"id": "091",
 											"entries": [
-												"A character who inspects the vault and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check determines the stone ceiling above the vault is rigged to crumble if the vault is forced open. When the trap triggers, a 10-foot-wide section of unstable stone along the ceiling collapses in front of the vault door. Creatures in the area marked on the map must make a {@dc 15} Dexterity saving throw, taking 11 ({@dice 2d10}) bludgeoning damage on a failed save or half as much damage on a successful one.",
+												"A character who inspects the vault and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check determines the stone ceiling above the vault is rigged to crumble if the vault is forced open. When the trap triggers, a 10-foot-wide section of unstable stone along the ceiling collapses in front of the vault door. Creatures in the area marked on the map must make a {@dc 15} Dexterity saving throw, taking 11 ({@dice 2d10}) Bludgeoning damage on a failed save or half as much damage on a successful one.",
 												"Once the trap is triggered, the floor of that area is filled with rubble and becomes {@book difficult terrain|PHB|8|Difficult Terrain}. Triggering the trap attracts the attention of the warriors in area B25, who investigate the disturbance."
 											]
 										},
@@ -2939,7 +2939,7 @@
 									"page": 30,
 									"id": "09c",
 									"entries": [
-										"The door to this ceremonial chamber is engraved with three lightning bolts limned in blue light. The door is locked and magically trapped. As an action, a character can pick the lock with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. A {@spell Detect Magic} spell reveals an aura of evocation magic around the door. If a creature outside the chamber picks the lock or touches the trapped door without first speaking the words \"by the great god Gorm,\" the creature takes 4 ({@dice 1d8}) lightning damage.",
+										"The door to this ceremonial chamber is engraved with three lightning bolts limned in blue light. The door is locked and magically trapped. As an action, a character can pick the lock with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. A {@spell Detect Magic} spell reveals an aura of evocation magic around the door. If a creature outside the chamber picks the lock or touches the trapped door without first speaking the words \"by the great god Gorm,\" the creature takes 4 ({@dice 1d8}) Lightning damage.",
 										"When the characters enter, read or paraphrase:",
 										{
 											"type": "insetReadaloud",
@@ -3798,7 +3798,7 @@
 											"id": "0c8",
 											"entries": [
 												"Three swinging blades are hidden in the ceiling above the squares marked on the map. A successful {@dc 14} Wisdom ({@skill Perception}) check reveals scrape marks and old bloodstains on the floor beneath each blade. As an action, a character can disarm a blade with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools, but failing this check triggers the trap. Creatures can also avoid the blades by not walking under them.",
-												"The blades sweep down on each creature that passes under them. The target must make a {@dc 15} Dexterity saving throw, taking 9 ({@dice 2d8}) slashing damage on a failed save or half as much damage on a successful one. After a blade swings, the trap resets."
+												"The blades sweep down on each creature that passes under them. The target must make a {@dc 15} Dexterity saving throw, taking 9 ({@dice 2d8}) Slashing damage on a failed save or half as much damage on a successful one. After a blade swings, the trap resets."
 											]
 										},
 										{
@@ -3860,7 +3860,7 @@
 												"Her sarcophagus, artfully sculpted from white marble, rests on a stone pedestal in the center of the room. It bears the following engraving: \"May death claim all who dare desecrate my resting place.\""
 											]
 										},
-										"This tomb once contained a treasure trove, which the surviving Cynidiceans plundered long ago. As an action, a character can try to pry open the lid of the sarcophagus, doing so with a successful {@dc 13} Strength ({@skill Athletics}) check. If the sarcophagus is opened, Queen Zanobis\u2014now a {@creature wight}\u2014springs from it and attacks. She wields a scepter instead of a blade, so her melee attacks deal bludgeoning damage instead of slashing damage.",
+										"This tomb once contained a treasure trove, which the surviving Cynidiceans plundered long ago. As an action, a character can try to pry open the lid of the sarcophagus, doing so with a successful {@dc 13} Strength ({@skill Athletics}) check. If the sarcophagus is opened, Queen Zanobis\u2014now a {@creature wight}\u2014springs from it and attacks. She wields a scepter instead of a blade, so her melee attacks deal Bludgeoning damage instead of Slashing damage.",
 										"The queen's mind is clouded by rage. As she lashes out at the characters, Queen Zanobis decries them as \"ungrateful looters,\" seeing them as the Cynidiceans who plundered her tomb in years past. If the queen is slain, she crumbles to ash with a grateful sigh, and her spirit is finally put to rest. If the characters later encounter King Alendria's spirit (see area B44), the spirit of Queen Zanobis appears alongside him to thank the characters.",
 										{
 											"type": "entries",
@@ -4545,7 +4545,7 @@
 									"id": "0e8",
 									"entries": [
 										"This intersection contains a 10-foot-wide, 10-foot-deep pit. The opening is covered by a wooden trapdoor painted to blend into the stone around it. Characters who have a passive Wisdom ({@skill Perception}) score of 15 or higher notice the trapdoor.",
-										"When a weight greater than 50 pounds is placed on the trapdoor, the door swings downward. Each creature and object on it falls into the pit, taking 3 ({@dice 1d6}) bludgeoning damage from the fall and landing with the {@condition prone} condition on a pile of brittle bones."
+										"When a weight greater than 50 pounds is placed on the trapdoor, the door swings downward. Each creature and object on it falls into the pit, taking 3 ({@dice 1d6}) Bludgeoning damage from the fall and landing with the {@condition prone} condition on a pile of brittle bones."
 									]
 								},
 								{
@@ -4726,7 +4726,7 @@
 									"page": 38,
 									"id": "0fa",
 									"entries": [
-										"The floor of this sunken room is filled with a 6-foot-deep pool of vaporific acid. A creature that enters the pool for the first time on a turn or starts its turn there takes 22 ({@dice 4d10}) acid damage.",
+										"The floor of this sunken room is filled with a 6-foot-deep pool of vaporific acid. A creature that enters the pool for the first time on a turn or starts its turn there takes 22 ({@dice 4d10}) Acid damage.",
 										"A corroded metal box bobs in the hissing pool; its padlocked lid protrudes above the liquid's surface.",
 										{
 											"type": "entries",
@@ -6401,7 +6401,7 @@
 											"page": 41,
 											"id": "11b",
 											"entries": [
-												"Four clammy cocoons, ready to burst, stick to the bottoms of four beds. If a creature disturbs a cocoon or moves within 10 feet of it, the cocoon bursts. Each creature within 10 feet of a bursting cocoon must succeed on a {@dc 13} Dexterity saving throw or take 9 ({@dice 2d8}) poison damage and have the {@condition poisoned} condition for 1 minute.",
+												"Four clammy cocoons, ready to burst, stick to the bottoms of four beds. If a creature disturbs a cocoon or moves within 10 feet of it, the cocoon bursts. Each creature within 10 feet of a bursting cocoon must succeed on a {@dc 13} Dexterity saving throw or take 9 ({@dice 2d8}) Poison damage and have the {@condition poisoned} condition for 1 minute.",
 												"Immediately after a cocoon bursts, a mass of squirming, barbed tentacles (use the {@creature swarm of poisonous snakes} stat block) emerges in the nearest unoccupied space. The oily limbs attack the nearest creature."
 											]
 										},
@@ -6437,7 +6437,7 @@
 											"page": 42,
 											"id": "11f",
 											"entries": [
-												"A hissing, 3-foot-deep pool of digestive acid fills the area around the stone path. A creature that enters the pool for the first time on a turn or starts its turn there takes 22 ({@dice 4d10}) acid damage."
+												"A hissing, 3-foot-deep pool of digestive acid fills the area around the stone path. A creature that enters the pool for the first time on a turn or starts its turn there takes 22 ({@dice 4d10}) Acid damage."
 											]
 										},
 										{
@@ -6446,7 +6446,7 @@
 											"page": 42,
 											"id": "120",
 											"entries": [
-												"Four bile spouts, agitated by the duergar excavators, stud the walls. At initiative count 10 on each round (losing initiative ties), the spouts erupt with gouts of acid in a 60-foot line that is 10 feet wide. Each creature in that area must make a {@dc 14} Dexterity saving throw, taking 22 ({@dice 4d10}) acid damage on a failed save or half as much damage on a successful one."
+												"Four bile spouts, agitated by the duergar excavators, stud the walls. At initiative count 10 on each round (losing initiative ties), the spouts erupt with gouts of acid in a 60-foot line that is 10 feet wide. Each creature in that area must make a {@dc 14} Dexterity saving throw, taking 22 ({@dice 4d10}) Acid damage on a failed save or half as much damage on a successful one."
 											]
 										}
 									]
@@ -6473,7 +6473,7 @@
 											"page": 43,
 											"id": "123",
 											"entries": [
-												"The three 10-foot-wide vats each hold the essence of a different variety of Ooze. A creature that enters a vat for the first time on a turn or starts its turn there takes 22 ({@dice 4d10}) acid damage. If a creature dies in a vat, a hostile ooze emerges from it 1 round later. The ooze has the same initiative count as the creature whose death spawned it. An ooze spawned this way is indifferent to the cultists but hostile to all other creatures.",
+												"The three 10-foot-wide vats each hold the essence of a different variety of Ooze. A creature that enters a vat for the first time on a turn or starts its turn there takes 22 ({@dice 4d10}) Acid damage. If a creature dies in a vat, a hostile ooze emerges from it 1 round later. The ooze has the same initiative count as the creature whose death spawned it. An ooze spawned this way is indifferent to the cultists but hostile to all other creatures.",
 												"The contents of the vats and the oozes they spawn are as follows:",
 												{
 													"type": "list",
@@ -8535,7 +8535,7 @@
 											]
 										},
 										"Three {@creature Giant Goat||giant goats} live here. If it's clear Derwyth is in danger, the goats come to her aid, but they're otherwise friendly toward strangers and usually don't mind being milked.",
-										"A character can attempt to milk a goat by making a {@dc 10} Wisdom ({@skill Animal Handling}) check. On a successful check, the goat produces one bucket's worth of milk. On a failed check, the goat delivers a swift, agitated kick, and the milker takes 2 ({@dice 1d4}) bludgeoning damage and has the {@condition prone} condition."
+										"A character can attempt to milk a goat by making a {@dc 10} Wisdom ({@skill Animal Handling}) check. On a successful check, the goat produces one bucket's worth of milk. On a failed check, the goat delivers a swift, agitated kick, and the milker takes 2 ({@dice 1d4}) Bludgeoning damage and has the {@condition prone} condition."
 									]
 								},
 								{
@@ -10103,7 +10103,7 @@
 											]
 										},
 										"The corpses of fifteen derro and twelve Humanoid hunters lie on the floor, all casualties of the cave-in. More bodies are buried beneath the rocks.",
-										"The boots\u2014and the pair of feet in them\u2014belong to the corpse of the outpost's overseer. Pulling the corpse from the rubble dislodges some rocks in the process. Each creature within 10 feet of the corpse must make a {@dc 10} Dexterity saving throw, taking 11 ({@dice 2d10}) bludgeoning damage on a failed save or half as much damage on a successful one.",
+										"The boots\u2014and the pair of feet in them\u2014belong to the corpse of the outpost's overseer. Pulling the corpse from the rubble dislodges some rocks in the process. Each creature within 10 feet of the corpse must make a {@dc 10} Dexterity saving throw, taking 11 ({@dice 2d10}) Bludgeoning damage on a failed save or half as much damage on a successful one.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -10137,7 +10137,7 @@
 											"page": 58,
 											"id": "19a",
 											"entries": [
-												"The crystal decanter contains one glass's worth of wine, into which the lamia secretly mixed a dose of potent poison. A creature that drinks the wine must make a {@dc 10} Constitution saving throw. On a failed save, the creature takes 6 ({@dice 1d12}) poison damage and has the {@condition poisoned} condition for 24 hours. On a successful save, the creature takes half as much damage only.",
+												"The crystal decanter contains one glass's worth of wine, into which the lamia secretly mixed a dose of potent poison. A creature that drinks the wine must make a {@dc 10} Constitution saving throw. On a failed save, the creature takes 6 ({@dice 1d12}) Poison damage and has the {@condition poisoned} condition for 24 hours. On a successful save, the creature takes half as much damage only.",
 												"A small silver key rests at the bottom of the decanter, obscured by the wine until the decanter is emptied. This key opens a jewelry box beneath the lamia's cushions (see the following section)."
 											]
 										},
@@ -10353,8 +10353,8 @@
 											"page": 59,
 											"id": "1a2",
 											"entries": [
-												"The dam is sturdy and made of wet wood. It has Armor Class 14, 100 hit points, immunity to poison and psychic damage, and resistance to fire damage. If reduced to 0 hit points, the dam is breached.",
-												"If the dam is breached, each creature in the lake is swept southward 300 feet by the ensuing deluge, though the beaver lodge ({@area area L3|1a8|x}) isn't washed away. Additionally, water blasts south from the dam in a 100-foot-wide, 300-foot-long line. Each creature in that area must make a {@dc 15} Strength saving throw. Creatures with a swimming speed have advantage on this saving throw. On a failed save, a creature takes 18 ({@dice 4d8}) bludgeoning damage from the crashing waves, has the {@condition prone} condition, and is swept southward 300 feet from the dam. On a successful save, the creature takes half as much damage only."
+												"The dam is sturdy and made of wet wood. It has Armor Class 14, 100 hit points, immunity to poison and Psychic damage, and resistance to Fire damage. If reduced to 0 hit points, the dam is breached.",
+												"If the dam is breached, each creature in the lake is swept southward 300 feet by the ensuing deluge, though the beaver lodge ({@area area L3|1a8|x}) isn't washed away. Additionally, water blasts south from the dam in a 100-foot-wide, 300-foot-long line. Each creature in that area must make a {@dc 15} Strength saving throw. Creatures with a swimming speed have advantage on this saving throw. On a failed save, a creature takes 18 ({@dice 4d8}) Bludgeoning damage from the crashing waves, has the {@condition prone} condition, and is swept southward 300 feet from the dam. On a successful save, the creature takes half as much damage only."
 											]
 										}
 									]
@@ -12053,7 +12053,7 @@
 									"id": "1d2",
 									"entries": [
 										"This unfurnished hallway provides ladder access to the watchtowers on the third floor (area T11).",
-										"A protective glyph wards the staircase door down to {@area area T17|1e2|x}. To open this door safely from either direction, one must first say the password (\"apogee\"), which is known only to the tower's stewards. If the door is opened without the password, flame erupts in a 10-foot-radius sphere centered on the glyph. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 13 ({@dice 3d8}) fire damage on a failed save or half as much damage on a successful one."
+										"A protective glyph wards the staircase door down to {@area area T17|1e2|x}. To open this door safely from either direction, one must first say the password (\"apogee\"), which is known only to the tower's stewards. If the door is opened without the password, flame erupts in a 10-foot-radius sphere centered on the glyph. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 13 ({@dice 3d8}) Fire damage on a failed save or half as much damage on a successful one."
 									]
 								},
 								{
@@ -12123,7 +12123,7 @@
 											]
 										},
 										"This is Lurg's private chamber. Its crimson walls match the color of his robes.",
-										"Lurg's desk drawer is locked and magically trapped. Lurg carries its key (see {@area area T4|1c3|x}), and only he knows the password to safely unlock the drawer: \"Struve.\" As an action, a character can unlock the door with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. If the drawer is unlocked without first speaking the password, a magical glyph inside the drawer triggers, erupting with flame in a 10-foot-radius sphere. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 13 ({@dice 3d8}) fire damage on a failed save or half as much damage on a successful one. The glyph vanishes after it triggers, and the flame doesn't damage the contents of the room.",
+										"Lurg's desk drawer is locked and magically trapped. Lurg carries its key (see {@area area T4|1c3|x}), and only he knows the password to safely unlock the drawer: \"Struve.\" As an action, a character can unlock the door with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. If the drawer is unlocked without first speaking the password, a magical glyph inside the drawer triggers, erupting with flame in a 10-foot-radius sphere. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 13 ({@dice 3d8}) Fire damage on a failed save or half as much damage on a successful one. The glyph vanishes after it triggers, and the flame doesn't damage the contents of the room.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -12149,7 +12149,7 @@
 											]
 										},
 										"This is Porro's private chamber. Its cerulean walls match the color of his robes.",
-										"Porro's desk drawer is locked and magically trapped. Porro carries its key (see {@area area T12|1d4|x}), and only he knows the password to safely unlock the drawer: \"Altair.\" As an action, a character can unlock the door with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. If the drawer is unlocked without first speaking the password, a magical glyph inside the drawer triggers, erupting with icy wind in a 10-foot-radius sphere. Each creature in that area must make a {@dc 13} Constitution saving throw, taking 13 ({@dice 3d8}) cold damage on a failed save or half as much damage on a successful one. The glyph vanishes after it triggers, and the wind doesn't damage the contents of the room.",
+										"Porro's desk drawer is locked and magically trapped. Porro carries its key (see {@area area T12|1d4|x}), and only he knows the password to safely unlock the drawer: \"Altair.\" As an action, a character can unlock the door with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. If the drawer is unlocked without first speaking the password, a magical glyph inside the drawer triggers, erupting with icy wind in a 10-foot-radius sphere. Each creature in that area must make a {@dc 13} Constitution saving throw, taking 13 ({@dice 3d8}) Cold damage on a failed save or half as much damage on a successful one. The glyph vanishes after it triggers, and the wind doesn't damage the contents of the room.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -12175,7 +12175,7 @@
 											]
 										},
 										"This is Cipolla's private chamber. Its yellow walls match the color of her robes.",
-										"Cipolla's desk drawer is locked and magically trapped. Cipolla carries its key (see {@area area T12|1d4|x}), and only she knows the password to safely unlock the drawer: \"Sol.\" As an action, a character can unlock the door with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. If the drawer is unlocked without first speaking the password, a magical glyph inside the drawer triggers, erupting with lightning in a 10-foot-radius sphere. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 13 ({@dice 3d8}) lightning damage on a failed save or half as much damage on a successful one. The glyph vanishes after it triggers, and the lightning doesn't damage the contents of the room.",
+										"Cipolla's desk drawer is locked and magically trapped. Cipolla carries its key (see {@area area T12|1d4|x}), and only she knows the password to safely unlock the drawer: \"Sol.\" As an action, a character can unlock the door with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. If the drawer is unlocked without first speaking the password, a magical glyph inside the drawer triggers, erupting with lightning in a 10-foot-radius sphere. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 13 ({@dice 3d8}) Lightning damage on a failed save or half as much damage on a successful one. The glyph vanishes after it triggers, and the lightning doesn't damage the contents of the room.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -12201,7 +12201,7 @@
 												"Next to the table stands a short human mage with a goatee and gray robes. His arms are covered with intricate gray tattoos, and a small raven perches on his shoulder. Standing on either side of the table are two humans dressed in similar gray robes and hand wraps."
 											]
 										},
-										"Piyarz is here with two {@creature Tower Hand|QftIS|tower hands}. His loyal {@creature imp} rests smugly on his shoulder in the form of a raven. Piyarz is a lawful evil {@creature tower sage|QftIS} who wears a {@item Ring of Fire Resistance}, granting him resistance to fire damage.",
+										"Piyarz is here with two {@creature Tower Hand|QftIS|tower hands}. His loyal {@creature imp} rests smugly on his shoulder in the form of a raven. Piyarz is a lawful evil {@creature tower sage|QftIS} who wears a {@item Ring of Fire Resistance}, granting him resistance to Fire damage.",
 										"If Cipolla or Porro successfully fled {@area area T1|1bc|x}2, they're here as well, and one of them has cast the {@spell Arcane Lock} spell on the south door to buy time.",
 										{
 											"type": "entries",
@@ -12280,7 +12280,7 @@
 											"page": 68,
 											"id": "1eb",
 											"entries": [
-												"Water rushes into the chasm from the river outside via concealed channels below the tower. A creature that falls into the chasm takes 10 ({@dice 3d6}) bludgeoning damage as the river sweeps it away. The creature then washes up on the island's rocky outcropping just north of {@area area T17|1e2|x}."
+												"Water rushes into the chasm from the river outside via concealed channels below the tower. A creature that falls into the chasm takes 10 ({@dice 3d6}) Bludgeoning damage as the river sweeps it away. The creature then washes up on the island's rocky outcropping just north of {@area area T17|1e2|x}."
 											]
 										},
 										{
@@ -12308,7 +12308,7 @@
 											"page": 68,
 											"id": "1ee",
 											"entries": [
-												"Characters who force their way into Shalfey's sanctum risk him destroying the Books of Prophecy. Each door to the greater library has Armor Class 15, 50 hit points, and immunity to poison and psychic damage.",
+												"Characters who force their way into Shalfey's sanctum risk him destroying the Books of Prophecy. Each door to the greater library has Armor Class 15, 50 hit points, and immunity to poison and Psychic damage.",
 												"When the characters enter, Shalfey assumes the characters are Piyarz and his conspirators. Read or paraphrase the following text:",
 												{
 													"type": "insetReadaloud",
@@ -12418,7 +12418,7 @@
 												"Beyond the door to this room lies a swirling mass of colors and shapes that stretches into the distance."
 											]
 										},
-										"A creature that enters the swirling mass finds itself alone in a labyrinthine demiplane of nauseating colors. A creature navigating this magical labyrinth must make a {@dc 15} Intelligence ({@skill Investigation}) or Wisdom ({@skill Survival}) check. On a failed check, the creature takes 10 ({@dice 3d6}) psychic damage, gains 1 level of {@condition exhaustion}, and finds the exit after 10 minutes of wandering. On a successful check, the creature takes half as much damage only and finds the exit after 1 minute. In either case, the creature emerges from the door opposite the one it entered.",
+										"A creature that enters the swirling mass finds itself alone in a labyrinthine demiplane of nauseating colors. A creature navigating this magical labyrinth must make a {@dc 15} Intelligence ({@skill Investigation}) or Wisdom ({@skill Survival}) check. On a failed check, the creature takes 10 ({@dice 3d6}) Psychic damage, gains 1 level of {@condition exhaustion}, and finds the exit after 10 minutes of wandering. On a successful check, the creature takes half as much damage only and finds the exit after 1 minute. In either case, the creature emerges from the door opposite the one it entered.",
 										"As the true elder sage, Shalfey is immune to the labyrinth's ill effects and can navigate the maze without consequence (no check required)."
 									]
 								},
@@ -12437,7 +12437,7 @@
 										},
 										"The sages make astronomical observations here. By observing the positions of the stars and planets relative to the lattice, the sages can precisely record the movements of the heavens.",
 										"The statues are two {@creature Gargoyle||gargoyles}. They're trained to attack any visitors unaccompanied by a tower sage or tower hand.",
-										"Characters can climb the tower's walls to this observatory, but doing so might draw the attention of the guards stationed in the watchtowers ({@area area T11|1d3|x}). The openings in the domed lattice are paned with glass and just wide enough for a Medium creature to squeeze through. Each pane has Armor Class 13, 3 hit points, and immunity to psychic and poison damage."
+										"Characters can climb the tower's walls to this observatory, but doing so might draw the attention of the guards stationed in the watchtowers ({@area area T11|1d3|x}). The openings in the domed lattice are paned with glass and just wide enough for a Medium creature to squeeze through. Each pane has Armor Class 13, 3 hit points, and immunity to psychic and Poison damage."
 									]
 								}
 							]
@@ -14145,7 +14145,7 @@
 											"page": 72,
 											"id": "206",
 											"entries": [
-												"A metal bridge spans this 5-foot-deep stream, which issues from the workshop in {@area area F8|216|x} and is scalding hot. A creature that enters the stream for the first time on a turn or starts its turn there must make a {@dc 13} Constitution saving throw, taking 7 ({@dice 2d6}) fire damage on a failed save or half as much damage on a successful one."
+												"A metal bridge spans this 5-foot-deep stream, which issues from the workshop in {@area area F8|216|x} and is scalding hot. A creature that enters the stream for the first time on a turn or starts its turn there must make a {@dc 13} Constitution saving throw, taking 7 ({@dice 2d6}) Fire damage on a failed save or half as much damage on a successful one."
 											]
 										}
 									]
@@ -14247,7 +14247,7 @@
 											"page": 73,
 											"id": "20e",
 											"entries": [
-												"The steaming stream, which flows from the workshop in {@area area F8|216|x}, is scalding hot and 3 feet deep. A creature that enters the stream for the first time on a turn or starts its turn there must make a {@dc 13} Constitution saving throw, taking 7 ({@dice 2d6}) fire damage on a failed save or half as much damage on a successful one."
+												"The steaming stream, which flows from the workshop in {@area area F8|216|x}, is scalding hot and 3 feet deep. A creature that enters the stream for the first time on a turn or starts its turn there must make a {@dc 13} Constitution saving throw, taking 7 ({@dice 2d6}) Fire damage on a failed save or half as much damage on a successful one."
 											]
 										},
 										{
@@ -14329,7 +14329,7 @@
 												"This hot, humid room reverberates with the drum-like beat of steam-powered contraptions, whirring metal machines, and hissing pipes. The room also contains a few ordinary anvils, forges, and workbenches."
 											]
 										},
-										"The machines are powered by steam from a large cylinder at the east end of the workshop, which is fed by a natural geyser. The kagu-svirfneblin built these machines according to their own designs, and only they know how to operate them. A character who tampers with the machines must make a {@dc 16} Intelligence ({@skill Investigation}) check. On a successful check, the contraptions whir and move but nothing disastrous happens. On a failed check, the character takes 10 ({@dice 3d6}) fire damage from a blast of scalding steam."
+										"The machines are powered by steam from a large cylinder at the east end of the workshop, which is fed by a natural geyser. The kagu-svirfneblin built these machines according to their own designs, and only they know how to operate them. A character who tampers with the machines must make a {@dc 16} Intelligence ({@skill Investigation}) check. On a successful check, the contraptions whir and move but nothing disastrous happens. On a failed check, the character takes 10 ({@dice 3d6}) Fire damage from a blast of scalding steam."
 									]
 								},
 								{
@@ -14354,7 +14354,7 @@
 												"The dome begins to brighten rapidly. Suddenly, the room flashes with prismatic radiance\u2014and the dome vanishes in a haze of sparkling dust. In its place rests a neat stack of twenty leather-bound books."
 											]
 										},
-										"When the dome vanishes, its magic bestows one last gift. Each creature who helped bring the star to the dome (including each of the characters) tingles with resilience, gaining 5 {@book temporary hit points|PHB|9|Temporary Hit Points} and resistance to fire damage until the next dawn.",
+										"When the dome vanishes, its magic bestows one last gift. Each creature who helped bring the star to the dome (including each of the characters) tingles with resilience, gaining 5 {@book temporary hit points|PHB|9|Temporary Hit Points} and resistance to Fire damage until the next dawn.",
 										{
 											"type": "entries",
 											"name": "Books of Prophecy",
@@ -14393,7 +14393,7 @@
 									"id": "21e",
 									"entries": [
 										"After warning the characters, the kagu-svirfneblin bid them goodbye and exit the inner hall through the southeast double door, accompanied by their maschin-i-bozorgs. They shut and lock the doors behind them. As the kagu-svirfneblin approach the tunnel to the Underdark ({@area area F10|21c|x}), they collect the treasure and hook horrors, dead or alive, in {@area areas F6|211|x} and {@area F7|214|x}. If any treasure is missing, the deep gnomes shrug and continue on their way.",
-										"After setting the machines in the workshop ({@area area F8|216|x}) to overload, the kagu-svirfneblin depart for the Underdark via the tunnel in area F10. The workshop machines soon begin to shake violently, causing the whole lair to tremble. One minute later, the steam cylinder in the workshop explodes, causing area F8 to cave in and dealing 70 ({@dice 20d6}) bludgeoning damage to any creatures still in that room."
+										"After setting the machines in the workshop ({@area area F8|216|x}) to overload, the kagu-svirfneblin depart for the Underdark via the tunnel in area F10. The workshop machines soon begin to shake violently, causing the whole lair to tremble. One minute later, the steam cylinder in the workshop explodes, causing area F8 to cave in and dealing 70 ({@dice 20d6}) Bludgeoning damage to any creatures still in that room."
 									]
 								},
 								{
@@ -15780,7 +15780,7 @@
 											"page": 80,
 											"id": "237",
 											"entries": [
-												"Sounds in this area echo loudly. Noises louder than a typical conversation\u2014such as shouting or playing an instrument\u2014reverberate painfully. If this occurs, each creature in the chamber must succeed on a {@dc 15} Constitution saving throw or take 13 ({@dice 3d8}) thunder damage and have the {@condition deafened} condition for 1 minute. The echo then dissipates and doesn't compound."
+												"Sounds in this area echo loudly. Noises louder than a typical conversation\u2014such as shouting or playing an instrument\u2014reverberate painfully. If this occurs, each creature in the chamber must succeed on a {@dc 15} Constitution saving throw or take 13 ({@dice 3d8}) Thunder damage and have the {@condition deafened} condition for 1 minute. The echo then dissipates and doesn't compound."
 											]
 										},
 										{
@@ -15817,7 +15817,7 @@
 											"page": 81,
 											"id": "23b",
 											"entries": [
-												"The rock formations throughout this cavern are dangerously sharp. A creature pushed into a stalagmite takes 11 ({@dice 2d10}) piercing damage."
+												"The rock formations throughout this cavern are dangerously sharp. A creature pushed into a stalagmite takes 11 ({@dice 2d10}) Piercing damage."
 											]
 										},
 										{
@@ -17360,7 +17360,7 @@
 											"page": 93,
 											"id": "296",
 											"entries": [
-												"The hedge wall is 5 feet thick and immune to all damage. A creature can force its way through the wall, spending 4 feet of movement for each foot traveled. Creatures that push through a hedge wall must make a {@dc 15} Dexterity saving throw, taking 31 ({@dice 7d8}) piercing damage from its thorns on a failed save or half as much damage on a successful one."
+												"The hedge wall is 5 feet thick and immune to all damage. A creature can force its way through the wall, spending 4 feet of movement for each foot traveled. Creatures that push through a hedge wall must make a {@dc 15} Dexterity saving throw, taking 31 ({@dice 7d8}) Piercing damage from its thorns on a failed save or half as much damage on a successful one."
 											]
 										},
 										{
@@ -17510,7 +17510,7 @@
 											"page": 94,
 											"id": "2a7",
 											"entries": [
-												"The hedge wall is 5 feet thick and immune to all damage. A creature can force its way through the wall, spending 4 feet of movement for each foot traveled. Creatures that push through a hedge wall must make a {@dc 15} Dexterity saving throw, taking 31 ({@dice 7d8}) piercing damage on a failed save or half as much damage on a successful one."
+												"The hedge wall is 5 feet thick and immune to all damage. A creature can force its way through the wall, spending 4 feet of movement for each foot traveled. Creatures that push through a hedge wall must make a {@dc 15} Dexterity saving throw, taking 31 ({@dice 7d8}) Piercing damage on a failed save or half as much damage on a successful one."
 											]
 										},
 										{
@@ -20857,7 +20857,7 @@
 												{
 													"type": "item",
 													"name": "Magnetic Trap",
-													"entry": "Lifting any of the levers along the walls triggers a magnetic trap within the chamber's ceiling. Each creature in the room wearing metal armor is pulled up to the 30-foot-high ceiling, as are any metal objects or weapons that aren't being worn or carried. A creature affected by the magnetic field collides with the ceiling; the creature takes 10 ({@dice 3d6}) bludgeoning damage and has the {@condition prone} and {@condition restrained} conditions until the field is deactivated."
+													"entry": "Lifting any of the levers along the walls triggers a magnetic trap within the chamber's ceiling. Each creature in the room wearing metal armor is pulled up to the 30-foot-high ceiling, as are any metal objects or weapons that aren't being worn or carried. A creature affected by the magnetic field collides with the ceiling; the creature takes 10 ({@dice 3d6}) Bludgeoning damage and has the {@condition prone} and {@condition restrained} conditions until the field is deactivated."
 												}
 											]
 										},
@@ -20954,7 +20954,7 @@
 											"id": "325",
 											"entries": [
 												"Lying on the floor is the skeleton of a person who died while pulling a cart loaded with three chests stacked atop each other. Characters who have a passive Wisdom ({@skill Perception}) score of 15 or higher detect the stench of rotten flesh from the north.",
-												"If the top chest is opened, it sprays poisoned darts in all directions. Each creature within 10 feet of the chest must make a {@dc 15} Dexterity saving throw. On a failed save, the creature takes 2 ({@dice 1d4}) piercing damage and 28 ({@dice 8d6}) poison damage and has the {@condition poisoned} condition for 1 hour. On a successful save, the creature takes half as much damage only.",
+												"If the top chest is opened, it sprays poisoned darts in all directions. Each creature within 10 feet of the chest must make a {@dc 15} Dexterity saving throw. On a failed save, the creature takes 2 ({@dice 1d4}) Piercing damage and 28 ({@dice 8d6}) Poison damage and has the {@condition poisoned} condition for 1 hour. On a successful save, the creature takes half as much damage only.",
 												"The bottom two chests each contain 250 gp."
 											]
 										},
@@ -21400,7 +21400,7 @@
 											"page": 114,
 											"id": "340",
 											"entries": [
-												"Ninety of the one hundred holes in the south wall contain a hidden spear held in place by magic. When a creature enters this room, and every minute afterward until no living creatures or spears remain, ten of the spears shoot from the wall. Creatures in the room when the spears are released must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes 28 ({@dice 8d6}) piercing damage, is pinned to the north wall, and has the {@condition grappled} condition (escape {@dc 15}). On a successful save, a creature takes half as much damage only."
+												"Ninety of the one hundred holes in the south wall contain a hidden spear held in place by magic. When a creature enters this room, and every minute afterward until no living creatures or spears remain, ten of the spears shoot from the wall. Creatures in the room when the spears are released must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes 28 ({@dice 8d6}) Piercing damage, is pinned to the north wall, and has the {@condition grappled} condition (escape {@dc 15}). On a successful save, a creature takes half as much damage only."
 											]
 										},
 										{
@@ -21437,7 +21437,7 @@
 											"id": "344",
 											"entries": [
 												"A character who searches the room for traps and succeeds on a {@dc 20} Wisdom ({@skill Perception}) check notices the outline of a 10-foot-square hatch in the ceiling. It is directly above the X, which marks a pressure plate in the floor.",
-												"Any weight in excess of 40 pounds placed on the {@i X} releases a 10-foot-square stone block from the hatch overhead. Creatures below the block when it drops must make a {@dc 15} Dexterity saving throw. On a successful save, a creature is pushed to the nearest unoccupied space. On a failed save, it takes 55 ({@dice 10d10}) bludgeoning damage and has the {@condition prone} and {@condition restrained} conditions as it is pinned under the block. A creature can use its action to make a {@dc 15} Strength ({@skill Athletics}) check to free itself or another creature from the block, ending both conditions on a success. The block weighs 2,000 pounds."
+												"Any weight in excess of 40 pounds placed on the {@i X} releases a 10-foot-square stone block from the hatch overhead. Creatures below the block when it drops must make a {@dc 15} Dexterity saving throw. On a successful save, a creature is pushed to the nearest unoccupied space. On a failed save, it takes 55 ({@dice 10d10}) Bludgeoning damage and has the {@condition prone} and {@condition restrained} conditions as it is pinned under the block. A creature can use its action to make a {@dc 15} Strength ({@skill Athletics}) check to free itself or another creature from the block, ending both conditions on a success. The block weighs 2,000 pounds."
 											]
 										}
 									]
@@ -21462,7 +21462,7 @@
 											"page": 115,
 											"id": "347",
 											"entries": [
-												"If the rope securing the pendulum is cut, the blade swings down toward the door and back again. A creature in the swinging blade's path must succeed on a {@dc 15} Dexterity saving throw or take 22 ({@dice 4d10}) slashing damage. The blade swings again on initiative count 20 of each round (losing initiative ties), and the damage on subsequent rounds is reduced by {@dice 1d10}. When the number of damage dice reaches 0, the blade stops."
+												"If the rope securing the pendulum is cut, the blade swings down toward the door and back again. A creature in the swinging blade's path must succeed on a {@dc 15} Dexterity saving throw or take 22 ({@dice 4d10}) Slashing damage. The blade swings again on initiative count 20 of each round (losing initiative ties), and the damage on subsequent rounds is reduced by {@dice 1d10}. When the number of damage dice reaches 0, the blade stops."
 											]
 										},
 										{
@@ -21555,7 +21555,7 @@
 												{
 													"type": "item",
 													"name": "Compacting Wall Trap",
-													"entry": "When a Small or larger creature ventures more than 10 feet into the room, the door slams shut and locks itself, and the walls to the east and west begin to close in. Roll initiative. On initiative count 20 (losing initiative ties), creatures between the walls take 22 ({@dice 4d10}) bludgeoning damage and have the {@condition restrained} condition as they're slowly crushed by the walls. The walls continue to compress for 3 rounds."
+													"entry": "When a Small or larger creature ventures more than 10 feet into the room, the door slams shut and locks itself, and the walls to the east and west begin to close in. Roll initiative. On initiative count 20 (losing initiative ties), creatures between the walls take 22 ({@dice 4d10}) Bludgeoning damage and have the {@condition restrained} condition as they're slowly crushed by the walls. The walls continue to compress for 3 rounds."
 												}
 											]
 										},
@@ -23036,7 +23036,7 @@
 											"id": "36a",
 											"entries": [
 												"The trees are grenade palms, bearing explosive fruits that look like pineapples. The palms evolved this way so they could scatter their seeds far and wide. A character who examines the trees and succeeds on a {@dc 17} Intelligence ({@skill Nature}) check recognizes this rare plant.",
-												"When a creature comes within 5 feet of a grenade palm, the vibrations of the creature's movements loosen one of the explosive fruits overhead. The fruit lands near the base of the tree and bursts in a blast of woody shrapnel. Each creature within 20 feet of the fruit must make a {@dc 15} Dexterity saving throw, taking 21 ({@dice 6d6}) piercing damage on a failed save or half as much damage on a successful one.",
+												"When a creature comes within 5 feet of a grenade palm, the vibrations of the creature's movements loosen one of the explosive fruits overhead. The fruit lands near the base of the tree and bursts in a blast of woody shrapnel. Each creature within 20 feet of the fruit must make a {@dc 15} Dexterity saving throw, taking 21 ({@dice 6d6}) Piercing damage on a failed save or half as much damage on a successful one.",
 												"As an action, character can safely pick a fruit from the tree by gently twisting it off the branches with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check. The character can hurl the fruit up to 60 feet as an action, causing it to burst on impact.",
 												"The fruit can be stowed for later use, but doing so is dangerous. If a creature carrying a fruit is hit by an attack or is otherwise jostled, the fruit explodes."
 											]
@@ -23047,7 +23047,7 @@
 											"page": 119,
 											"id": "36b",
 											"entries": [
-												"A character who stands on the ledge or domed ceiling and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check hears a faint tapping noise coming from the dome's east side. This sound is a gnome named Prit (see {@area area P54|39b|x}), rapping on the other side of the wall with a spoon. This section of the wall has Armor Class 17, 25 hit points, and immunity to poison and psychic damage. Destroying the wall creates an opening to area P54."
+												"A character who stands on the ledge or domed ceiling and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check hears a faint tapping noise coming from the dome's east side. This sound is a gnome named Prit (see {@area area P54|39b|x}), rapping on the other side of the wall with a spoon. This section of the wall has Armor Class 17, 25 hit points, and immunity to poison and Psychic damage. Destroying the wall creates an opening to area P54."
 											]
 										},
 										{
@@ -23618,7 +23618,7 @@
 											"page": 122,
 											"id": "390",
 											"entries": [
-												"If the gemstone is removed from the statue's forehead, the statue makes a horrendous noise like a foghorn until the gem is put back or the statue is destroyed. The statue has Armor Class 17, 50 hit points, and immunity to poison and psychic damage. The noise attracts nearby creatures. Roll on the {@adventure Random Upper Priesthood Encounters table|QftIS|5|Random Upper Priesthood Encounters} (detailed earlier in this section) to determine what creatures arrive to investigate the noise."
+												"If the gemstone is removed from the statue's forehead, the statue makes a horrendous noise like a foghorn until the gem is put back or the statue is destroyed. The statue has Armor Class 17, 50 hit points, and immunity to poison and Psychic damage. The noise attracts nearby creatures. Roll on the {@adventure Random Upper Priesthood Encounters table|QftIS|5|Random Upper Priesthood Encounters} (detailed earlier in this section) to determine what creatures arrive to investigate the noise."
 											]
 										},
 										{
@@ -24831,7 +24831,7 @@
 											"page": 123,
 											"id": "3a4",
 											"entries": [
-												"When combat begins, the bronze arm atop the stairs animates to defend Nafik. On initiative count 20 of each round (losing initiative ties), Nafik can command the arm to grab or push a creature of his choice that he can see within 10 feet of the arm. The target must make a {@dc 15} Strength saving throw. On a failed save, the target has the {@condition grappled} condition (escape {@dc 15}) or is pushed into the rapids below (Nafik's choice). The arm has Armor Class 19, 30 hit points, and immunity to poison and psychic damage."
+												"When combat begins, the bronze arm atop the stairs animates to defend Nafik. On initiative count 20 of each round (losing initiative ties), Nafik can command the arm to grab or push a creature of his choice that he can see within 10 feet of the arm. The target must make a {@dc 15} Strength saving throw. On a failed save, the target has the {@condition grappled} condition (escape {@dc 15}) or is pushed into the rapids below (Nafik's choice). The arm has Armor Class 19, 30 hit points, and immunity to poison and Psychic damage."
 											]
 										},
 										{
@@ -24863,7 +24863,7 @@
 														{
 															"type": "item",
 															"name": "Center Landing",
-															"entry": "A 30-foot-tall, 50-foot-wide wall of flame erupts from the floor in the middle of this landing, dividing the northern and southern halves of the room. The wall is opaque and lasts for 1 minute or until dispelled by a {@spell Dispel Magic} spell ({@dc 15}). A creature that passes through the wall must make a {@dc 15} Dexterity saving throw, taking 14 ({@dice 4d6}) fire damage on a failed save or half as much damage on a successful one."
+															"entry": "A 30-foot-tall, 50-foot-wide wall of flame erupts from the floor in the middle of this landing, dividing the northern and southern halves of the room. The wall is opaque and lasts for 1 minute or until dispelled by a {@spell Dispel Magic} spell ({@dc 15}). A creature that passes through the wall must make a {@dc 15} Dexterity saving throw, taking 14 ({@dice 4d6}) Fire damage on a failed save or half as much damage on a successful one."
 														},
 														{
 															"type": "item",
@@ -24882,7 +24882,7 @@
 											"id": "3a7",
 											"entries": [
 												"Two 10-foot-deep aqueducts surge with water 10 feet below the landings. This water is the water of Athis (see the \"{@area Pyramid Features|2f1|x}\" section).",
-												"A creature that falls into an aqueduct is swept to the northern end of the room and slams against the ledge face, taking 7 ({@dice 2d6}) bludgeoning damage. A creature can climb from the water level onto the north landing without needing to make any checks.",
+												"A creature that falls into an aqueduct is swept to the northern end of the room and slams against the ledge face, taking 7 ({@dice 2d6}) Bludgeoning damage. A creature can climb from the water level onto the north landing without needing to make any checks.",
 												"Water flows into the room from {@area area P57|3a8|x}, entering through a forked, 10-foot-wide channel beneath the frothy rapids. It flows out through sturdy grates in the northern ledge face, eventually emerging from the lion's head spout in {@area area P33|367|x}."
 											]
 										}
@@ -24934,7 +24934,7 @@
 														"\"On whose hallowed ground do you stand?\" (The answer is \"Amun Sa's.\")"
 													]
 												},
-												"If a creature answers any of the questions inaccurately or lies, lightning leaps from the column of water toward that creature. The target must make a {@dc 15} Dexterity saving throw, taking 45 ({@dice 10d8}) lightning damage on a failed save or half as much damage on a successful one. If a question is answered truthfully, the voice proceeds to the next question until all three are answered.",
+												"If a creature answers any of the questions inaccurately or lies, lightning leaps from the column of water toward that creature. The target must make a {@dc 15} Dexterity saving throw, taking 45 ({@dice 10d8}) Lightning damage on a failed save or half as much damage on a successful one. If a question is answered truthfully, the voice proceeds to the next question until all three are answered.",
 												"After all three questions have been answered truthfully, read or paraphrase the following text:",
 												{
 													"type": "insetReadaloud",
@@ -25310,7 +25310,7 @@
 											"page": 126,
 											"id": "3c4",
 											"entries": [
-												"A creature that falls from the boat or the portal plummets 10,000 feet to the ground; it takes 70 ({@dice 20d6}) bludgeoning damage and has the {@condition prone} condition at the base of the pyramid."
+												"A creature that falls from the boat or the portal plummets 10,000 feet to the ground; it takes 70 ({@dice 20d6}) Bludgeoning damage and has the {@condition prone} condition at the base of the pyramid."
 											]
 										},
 										{
@@ -25895,7 +25895,7 @@
 									"page": 134,
 									"id": "3e7",
 									"entries": [
-										"A faint splintering sound echoes overhead as rocks clatter down the mountainside toward the party. Creatures on that side of the mountain must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes 22 ({@dice 4d10}) bludgeoning damage and has the {@condition prone} condition, pummeled to the ground by the falling rocks. On a successful save, a creature takes half as much damage only."
+										"A faint splintering sound echoes overhead as rocks clatter down the mountainside toward the party. Creatures on that side of the mountain must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes 22 ({@dice 4d10}) Bludgeoning damage and has the {@condition prone} condition, pummeled to the ground by the falling rocks. On a successful save, a creature takes half as much damage only."
 									]
 								},
 								{
@@ -30528,7 +30528,7 @@
 											"id": "3f4",
 											"entries": [
 												"Each of the faces contains a different gem worth 200 gp: amber, amethyst, blue aquamarine, garnet, peridot, and pink tourmaline.",
-												"A creature that tries to retrieve a gem from one of the faces without first asking the face to open its mouth must make a {@dc 17} Dexterity ({@skill Sleight of Hand}) check. On a failed check, the creature takes 11 ({@dice 2d10}) bludgeoning damage as the mouth clamps shut. The mouth similarly damages tools or weapons inserted into it without its permission."
+												"A creature that tries to retrieve a gem from one of the faces without first asking the face to open its mouth must make a {@dc 17} Dexterity ({@skill Sleight of Hand}) check. On a failed check, the creature takes 11 ({@dice 2d10}) Bludgeoning damage as the mouth clamps shut. The mouth similarly damages tools or weapons inserted into it without its permission."
 											]
 										}
 									]
@@ -30621,7 +30621,7 @@
 											"id": "3ff",
 											"entries": [
 												"A 20-foot-wide section of the ceiling over the skeleton contains a crushing deadfall. A character who examines the ceiling and succeeds on a {@dc 17} Wisdom ({@skill Perception}) check notices bits of decayed flesh stuck to the ceiling, which is flat and made of stone.",
-												"Whenever a creature enters the area marked on the map, the trap magically triggers. That section of the ceiling rapidly drops, crushing anything in its path. Creatures in that area must make a {@dc 17} Dexterity saving throw. On a failed save, a creature takes 55 ({@dice 10d10}) bludgeoning damage and has the {@condition prone} condition. On a successful save, it takes half as much damage only and is pushed to the nearest unoccupied space outside the trap's area. Objects wedged under the trap are destroyed. The stone then retracts into the ceiling, and the trap resets.",
+												"Whenever a creature enters the area marked on the map, the trap magically triggers. That section of the ceiling rapidly drops, crushing anything in its path. Creatures in that area must make a {@dc 17} Dexterity saving throw. On a failed save, a creature takes 55 ({@dice 10d10}) Bludgeoning damage and has the {@condition prone} condition. On a successful save, it takes half as much damage only and is pushed to the nearest unoccupied space outside the trap's area. Objects wedged under the trap are destroyed. The stone then retracts into the ceiling, and the trap resets.",
 												"A successful {@spell Dispel Magic} spell ({@dc 17}) suppresses the trap and its illusions for 24 hours."
 											]
 										},
@@ -31047,7 +31047,7 @@
 											"page": 142,
 											"id": "42c",
 											"entries": [
-												"The food and drink on the table are real\u2014and poisoned. A creature that consumes any of the food or drink must make a {@dc 16} Constitution saving throw. On a failed save, a creature takes 21 ({@dice 6d6}) poison damage and has the {@condition poisoned} condition for 1 hour. On a successful save, the creature takes half as much damage only. The illusory nobles nonchalantly partake of the sumptuous feast and politely encourage the characters to sample the dishes."
+												"The food and drink on the table are real\u2014and poisoned. A creature that consumes any of the food or drink must make a {@dc 16} Constitution saving throw. On a failed save, a creature takes 21 ({@dice 6d6}) Poison damage and has the {@condition poisoned} condition for 1 hour. On a successful save, the creature takes half as much damage only. The illusory nobles nonchalantly partake of the sumptuous feast and politely encourage the characters to sample the dishes."
 											]
 										},
 										{
@@ -36866,7 +36866,7 @@
 											"page": 147,
 											"id": "459",
 											"entries": [
-												"Each of the pillars has Armor Class 17, 50 hit points, immunity to poison and psychic damage, and vulnerability to radiant damage. Destroying the pillars prevents them from emitting Abyssal energy. A {@spell Hallow} spell cleanses the pillars, accomplishing the same feat."
+												"Each of the pillars has Armor Class 17, 50 hit points, immunity to poison and Psychic damage, and vulnerability to Radiant damage. Destroying the pillars prevents them from emitting Abyssal energy. A {@spell Hallow} spell cleanses the pillars, accomplishing the same feat."
 											]
 										}
 									]
@@ -37225,7 +37225,7 @@
 														{
 															"type": "item",
 															"name": "Destroying the Book",
-															"entry": "The book has Armor Class 15, 50 hit points, resistance to cold and fire damage, and immunity to poison and psychic damage."
+															"entry": "The book has Armor Class 15, 50 hit points, resistance to cold and Fire damage, and immunity to poison and Psychic damage."
 														},
 														{
 															"type": "item",
@@ -37595,7 +37595,7 @@
 											"id": "495",
 											"entries": [
 												"The interior of the marble dais is hollow. Drelnza's coffin is hidden within. A character who searches the dais and succeeds on a {@dc 20} Intelligence ({@skill Investigation}) check notices hair-thin gaps under the alabaster slab that forms the dais's lid.",
-												"The slab weighs 3,000 pounds. It has Armor Class 17, 50 hit points, and immunity to poison and psychic damage. A character can use an action to try to pry the slab from the dais, doing so with a successful {@dc 20} Strength ({@skill Athletics}) check."
+												"The slab weighs 3,000 pounds. It has Armor Class 17, 50 hit points, and immunity to poison and Psychic damage. A character can use an action to try to pry the slab from the dais, doing so with a successful {@dc 20} Strength ({@skill Athletics}) check."
 											]
 										},
 										{
@@ -38004,7 +38004,7 @@
 									"rows": [
 										[
 											"4 or lower",
-											"One failure; 1 charge or use is wasted, if applicable; character takes 7 ({@dice 2d6}) lightning damage and has disadvantage on next check"
+											"One failure; 1 charge or use is wasted, if applicable; character takes 7 ({@dice 2d6}) Lightning damage and has disadvantage on next check"
 										],
 										[
 											"5\u20139",
@@ -38169,7 +38169,7 @@
 									"id": "4b6",
 									"entries": [
 										"Some parts of the spaceship leak radioactive chemicals used in the vessel's construction. Surfaces covered in radiation give off a neon green glow. Exposure to radiation is dangerous.",
-										"A creature that enters an irradiated area for the first time on a turn or starts its turn there takes 5 ({@dice 1d10}) radiant damage and must make a {@dc 10} Constitution saving throw. On a failed save, the creature gains 1 level of {@condition exhaustion}. While this {@condition exhaustion} persists, the creature emits a green-hued {@quickref Vision and Light||2||dim light} in a 5-foot radius. This light makes it impossible for the creature to benefit from having the {@condition invisible} condition."
+										"A creature that enters an irradiated area for the first time on a turn or starts its turn there takes 5 ({@dice 1d10}) Radiant damage and must make a {@dc 10} Constitution saving throw. On a failed save, the creature gains 1 level of {@condition exhaustion}. While this {@condition exhaustion} persists, the creature emits a green-hued {@quickref Vision and Light||2||dim light} in a 5-foot radius. This light makes it impossible for the creature to benefit from having the {@condition invisible} condition."
 									]
 								},
 								{
@@ -40500,7 +40500,7 @@
 											"page": 164,
 											"id": "4c6",
 											"entries": [
-												"Inside the robot's chest compartment are five gems worth 50 gp each. Safely retrieving the gems without getting electrocuted by exposed wiring requires a successful {@dc 16} Dexterity ({@skill Sleight of Hand}) check. On a failed check, a character takes 14 ({@dice 4d6}) lightning damage and doesn't retrieve the gems."
+												"Inside the robot's chest compartment are five gems worth 50 gp each. Safely retrieving the gems without getting electrocuted by exposed wiring requires a successful {@dc 16} Dexterity ({@skill Sleight of Hand}) check. On a failed check, a character takes 14 ({@dice 4d6}) Lightning damage and doesn't retrieve the gems."
 											]
 										}
 									]
@@ -41032,7 +41032,7 @@
 												"Two synthetic humanoids in rubber gloves and surgical gowns loom in front of one of the tables with scalpels in hand. One of them calls out in an eerie, matter-of-fact tone, \"Doctor, we have a new patient. Get them prepped for surgery, stat!\""
 											]
 										},
-										"Passengers and crew underwent emergency procedures in this surgical suite. Two malfunctioning {@creature Android|QftIS|androids} (medic design) attempt to operate on any prospective \"patients\" who enter. The androids wield scalpels and can deal piercing damage with their Force Strikes instead of force damage.",
+										"Passengers and crew underwent emergency procedures in this surgical suite. Two malfunctioning {@creature Android|QftIS|androids} (medic design) attempt to operate on any prospective \"patients\" who enter. The androids wield scalpels and can deal Piercing damage with their Force Strikes instead of Force damage.",
 										"The androids declare the character with the fewest hit points their new patient and immediately commence preoperative procedures. The androids attempt to place the character on the operating table and attack any who interfere. During the struggle, the androids caution interrupters that \"families are not permitted in the operating room\" and end their sentences with the word \"stat\" wherever possible."
 									]
 								},
@@ -43137,7 +43137,7 @@
 												"Two synthetic humanoids in athletic attire train in a weightlifting area. One effortlessly bench-presses a bar loaded with heavy plates, while the other acts as its spotter."
 											]
 										},
-										"Two malfunctioning {@creature Android|QftIS|androids} (aerialist design) lift weights in this exercise room. When the androids notice the characters, they cease their workout and hurl dumbbells at the characters. When an android throws a dumbbell, it makes a Force Strike attack but deals bludgeoning damage instead of force damage on a hit.",
+										"Two malfunctioning {@creature Android|QftIS|androids} (aerialist design) lift weights in this exercise room. When the androids notice the characters, they cease their workout and hurl dumbbells at the characters. When an android throws a dumbbell, it makes a Force Strike attack but deals Bludgeoning damage instead of Force damage on a hit.",
 										"As the androids attack, they shout the following programmed motivational phrases:",
 										{
 											"type": "list",
@@ -45569,7 +45569,7 @@
 											"page": 182,
 											"id": "568",
 											"entries": [
-												"The shelf holds six bottles of a defoliating chemical. As an action, a creature holding a bottle of defoliant can splash the bottle's contents onto a creature within 5 feet of itself or hurl it up to 20 feet, shattering the bottle on impact. In either case, the creature makes a ranged attack against the target, treating the defoliant as an improvised weapon. On a hit, the target takes 3 ({@dice 1d6}) acid damage, and if the target is a Plant, it also takes 9 ({@dice 2d8}) necrotic damage."
+												"The shelf holds six bottles of a defoliating chemical. As an action, a creature holding a bottle of defoliant can splash the bottle's contents onto a creature within 5 feet of itself or hurl it up to 20 feet, shattering the bottle on impact. In either case, the creature makes a ranged attack against the target, treating the defoliant as an improvised weapon. On a hit, the target takes 3 ({@dice 1d6}) Acid damage, and if the target is a Plant, it also takes 9 ({@dice 2d8}) Necrotic damage."
 											]
 										},
 										{
@@ -45800,7 +45800,7 @@
 											"page": 185,
 											"id": "57e",
 											"entries": [
-												"The grass surrounding this northern path has bristly, corkscrew-shaped leaves. A non-Plant creature that enters the grass for the first time on a turn or starts its turn there takes 5 ({@dice 1d10}) piercing damage and has its speed reduced by 10 feet until the start of its next turn.",
+												"The grass surrounding this northern path has bristly, corkscrew-shaped leaves. A non-Plant creature that enters the grass for the first time on a turn or starts its turn there takes 5 ({@dice 1d10}) Piercing damage and has its speed reduced by 10 feet until the start of its next turn.",
 												"Near the streamlet are two {@creature Horrid Plant|QftIS|horrid plants} (snapper saws) that use their tendrils to reel passersby into their bladelike leaves."
 											]
 										}
@@ -45913,7 +45913,7 @@
 											"entries": [
 												"Behind a door on the islet that requires a {@area green key card|4b4|x}, a stairway spirals down to a 30-foot-wide observation chamber with a 10-foot-high ceiling. The chamber's windows are lined with wide, concave portholes. Characters who look through them see fish, snails, turtles, and other marine life in the lake beyond. The observatory is located 50 feet below the surface of the lake.",
 												"If the {@creature Froghemoth Elder|QftIS|froghemoth} in {@area area S59|581|x} is still alive when the characters enter this chamber, it whips at the windows with its tentacles and long, prehensile tongue to get at the tender morsels within.",
-												"Each window has Armor Class 13, 10 hit points, and immunity to poison and psychic damage. If a window is destroyed, water floods into the chamber. For each window broken, the water rises at a rate of 1 foot per round, rising at the end of each round until it reaches the chamber's 10-foot-tall ceiling."
+												"Each window has Armor Class 13, 10 hit points, and immunity to poison and Psychic damage. If a window is destroyed, water floods into the chamber. For each window broken, the water rises at a rate of 1 foot per round, rising at the end of each round until it reaches the chamber's 10-foot-tall ceiling."
 											]
 										},
 										{
@@ -46251,7 +46251,7 @@
 											"id": "58d",
 											"entries": [
 												"These massive, 20-foot-square pillars contain critical information and the collected history of the society that created the spaceship. They also contain Aphelion's consciousness.",
-												"Each server has Armor Class 19; 50 hit points; and immunity to lightning, poison, and psychic damage. Electrical piping and exposed wiring cover each server. A creature that touches a server or hits it with a melee attack takes 10 ({@dice 3d6}) lightning damage and must succeed on a {@dc 10} Constitution saving throw or have the {@condition stunned} condition until the start of its next turn.",
+												"Each server has Armor Class 19; 50 hit points; and immunity to lightning, poison, and Psychic damage. Electrical piping and exposed wiring cover each server. A creature that touches a server or hits it with a melee attack takes 10 ({@dice 3d6}) Lightning damage and must succeed on a {@dc 10} Constitution saving throw or have the {@condition stunned} condition until the start of its next turn.",
 												"Aphelion audibly protests any attempts to sabotage the servers by mentioning their contents\u2014if the servers are destroyed, the collective knowledge of an entire civilization dies with them."
 											]
 										},

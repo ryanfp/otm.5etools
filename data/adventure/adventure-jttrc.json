@@ -2092,7 +2092,7 @@
 											"page": 26,
 											"id": "066",
 											"entries": [
-												"Massive bundles of green tree beans cover both preparation tables. Participants must chop or mash the beans with the various cooking knives at the table (treat them as {@item Dagger|PHB|daggers}), their own tools, or other methods. Each pile is a single Small object with AC 10; hp 15; and immunity to cold, poison, and psychic damage. A pile is rendered unusable if it takes any amount of acid, fire, lightning, necrotic, or radiant damage. Once a pile of beans is reduced to 0 hit points, the sous-chefs add the prepared beans to the woks."
+												"Massive bundles of green tree beans cover both preparation tables. Participants must chop or mash the beans with the various cooking knives at the table (treat them as {@item Dagger|PHB|daggers}), their own tools, or other methods. Each pile is a single Small object with AC 10; hp 15; and immunity to cold, poison, and Psychic damage. A pile is rendered unusable if it takes any amount of acid, fire, lightning, necrotic, or Radiant damage. Once a pile of beans is reduced to 0 hit points, the sous-chefs add the prepared beans to the woks."
 											]
 										},
 										{
@@ -3463,7 +3463,7 @@
 							"page": 40,
 							"id": "0be",
 							"entries": [
-								"After another 10 minutes of travel, another tremor shakes the ground. This time, the tremor causes a 10-foot-square, 10-foot-deep sinkhole to open beneath {@creature Lady Dre|JttRC}'s wagon (or a random character if {@creature Lady Dre|JttRC} isn't with the party). Each creature in the area must succeed on a {@dc 15} Dexterity saving throw or fall 10 feet, taking 3 ({@dice 1d6}) bludgeoning damage. Characters who said they would be mindful of sinkholes or unstable ground after the previous tremor have advantage on this saving throw.",
+								"After another 10 minutes of travel, another tremor shakes the ground. This time, the tremor causes a 10-foot-square, 10-foot-deep sinkhole to open beneath {@creature Lady Dre|JttRC}'s wagon (or a random character if {@creature Lady Dre|JttRC} isn't with the party). Each creature in the area must succeed on a {@dc 15} Dexterity saving throw or fall 10 feet, taking 3 ({@dice 1d6}) Bludgeoning damage. Characters who said they would be mindful of sinkholes or unstable ground after the previous tremor have advantage on this saving throw.",
 								"Any creature at the bottom of the hole finds they're not alone. Four {@creature Crawling Claw||crawling claws} scrabble free from the dirt at the bottom of the pit and attack any creatures within. After the Undead are dispatched, any character who examines the disembodied hands and succeeds on a {@dc 16} Wisdom ({@skill Perception}) check can tell that the creatures were digging through the loose earth\u2014though it's not clear to what end.",
 								"If {@creature Lady Dre|JttRC} is accompanying the characters, her wagon is now trapped within the sinkhole. {@creature Lady Dre|JttRC} decides to stay and figure out a way to get the wagon unstuck\u2014she has rope in the back that might prove helpful. She insists the characters go on ahead. Proclaimer Ward stays to help {@creature Lady Dre|JttRC} if they're both with the party."
 							]
@@ -7094,7 +7094,7 @@
 											"page": 54,
 											"id": "11f",
 											"entries": [
-												"The elevator is rusted in place, and the shaft it once traversed is depicted as shaded spaces on map 4.1. A character who examines it and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check recognizes that the elevator will collapse under any significant weight. If 100 pounds or more is placed on the elevator platform, it collapses. Any creature standing on the platform at the time drops 100 feet into {@area area H5|12d|x}, taking 35 ({@dice 10d6}) bludgeoning damage from the fall."
+												"The elevator is rusted in place, and the shaft it once traversed is depicted as shaded spaces on map 4.1. A character who examines it and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check recognizes that the elevator will collapse under any significant weight. If 100 pounds or more is placed on the elevator platform, it collapses. Any creature standing on the platform at the time drops 100 feet into {@area area H5|12d|x}, taking 35 ({@dice 10d6}) Bludgeoning damage from the fall."
 											]
 										},
 										{
@@ -7121,7 +7121,7 @@
 											"page": 56,
 											"id": "122",
 											"entries": [
-												"A 5th-level {@spell glyph of warding} holding a {@spell passwall} spell is inscribed on the floor in front of the door. Characters can spot the glyph with a successful {@dc 15} Intelligence ({@skill Investigation}) check. If someone opens the door while standing on the glyph, the glyph triggers and casts its spell on the floor around it, opening a pit into area H3. Each creature standing in the shaded spaces in front of the door on map 4.1 falls 30 feet into {@area area H3|126|x} and takes 10 ({@dice 3d6}) bludgeoning damage. The glyph's effects can be avoided by opening the door from a distance, which prevents the spell from being triggered.",
+												"A 5th-level {@spell glyph of warding} holding a {@spell passwall} spell is inscribed on the floor in front of the door. Characters can spot the glyph with a successful {@dc 15} Intelligence ({@skill Investigation}) check. If someone opens the door while standing on the glyph, the glyph triggers and casts its spell on the floor around it, opening a pit into area H3. Each creature standing in the shaded spaces in front of the door on map 4.1 falls 30 feet into {@area area H3|126|x} and takes 10 ({@dice 3d6}) Bludgeoning damage. The glyph's effects can be avoided by opening the door from a distance, which prevents the spell from being triggered.",
 												"Once the characters can see into this area, read the following:",
 												{
 													"type": "insetReadaloud",
@@ -7258,7 +7258,7 @@
 													"type": "list",
 													"items": [
 														"They are Undead.",
-														"They are vulnerable to bludgeoning damage, immune to poison damage, and immune to {@condition exhaustion} and the {@condition poisoned} condition.",
+														"They are vulnerable to Bludgeoning damage, immune to Poison damage, and immune to {@condition exhaustion} and the {@condition poisoned} condition.",
 														"They have {@sense darkvision} out to a range of 60 feet."
 													]
 												}
@@ -7523,7 +7523,7 @@
 											"rows": [
 												[
 													"1",
-													"A 20-foot-tall, papier-mâché skeleton puppet walks across the street. Make a {@dc 10} Dexterity saving throw to avoid being stepped on. On a failed check, you take 5 ({@dice 2d4}) bludgeoning damage and fall {@condition prone}."
+													"A 20-foot-tall, papier-mâché skeleton puppet walks across the street. Make a {@dc 10} Dexterity saving throw to avoid being stepped on. On a failed check, you take 5 ({@dice 2d4}) Bludgeoning damage and fall {@condition prone}."
 												],
 												[
 													"2",
@@ -7705,7 +7705,7 @@
 									"page": 61,
 									"id": "14a",
 									"entries": [
-										"The two huge suspended containers each contain more iron and silver scrap. A console on the catwalk controls both containers. A creature adjacent to the console can spend an action to throw a lever and tip either of the containers. If a container is tipped, the scrap metal within falls to the floor, dealing 14 ({@dice 4d6}) bludgeoning damage to any creature below it."
+										"The two huge suspended containers each contain more iron and silver scrap. A console on the catwalk controls both containers. A creature adjacent to the console can spend an action to throw a lever and tip either of the containers. If a container is tipped, the scrap metal within falls to the floor, dealing 14 ({@dice 4d6}) Bludgeoning damage to any creature below it."
 									]
 								},
 								{
@@ -8502,14 +8502,14 @@
 											]
 										},
 										"The characters see the herbalist who works the stall coughing as he attacks a man on the ground. Characters who have a passive Wisdom ({@skill Perception}) score of 14 or higher also notice a dissipating pink cloud around the figures.",
-										"Seeing this, the horrified crowd stampedes. Each character in the market must succeed on a {@dc 14} Dexterity saving throw or take 3 ({@dice 1d6}) bludgeoning damage from the crush.",
+										"Seeing this, the horrified crowd stampedes. Each character in the market must succeed on a {@dc 14} Dexterity saving throw or take 3 ({@dice 1d6}) Bludgeoning damage from the crush.",
 										{
 											"type": "entries",
 											"name": "Poisoned Merchant",
 											"page": 70,
 											"id": "17b",
 											"entries": [
-												"The merchant uses the {@creature veteran} stat block, except his only weapon is a makeshift club\u2014treat it as a longsword that deals bludgeoning damage. He initially focuses his attack on the fallen man but randomly attacks any creature within reach. The merchant has been affected by a poison made by Kala called {@item biza's breath|JttRC} ({@adventure see the sidebar|JttRC|5|Biza's Breath (Inhaled)}). A character who succeeds on a {@dc 14} Wisdom ({@skill Medicine}) check notices that the man's glassy eyes and puppet-like movement suggest he has been drugged in some way. A {@spell protection from poison} spell or similar magic ends the effect on the merchant."
+												"The merchant uses the {@creature veteran} stat block, except his only weapon is a makeshift club\u2014treat it as a longsword that deals Bludgeoning damage. He initially focuses his attack on the fallen man but randomly attacks any creature within reach. The merchant has been affected by a poison made by Kala called {@item biza's breath|JttRC} ({@adventure see the sidebar|JttRC|5|Biza's Breath (Inhaled)}). A character who succeeds on a {@dc 14} Wisdom ({@skill Medicine}) check notices that the man's glassy eyes and puppet-like movement suggest he has been drugged in some way. A {@spell protection from poison} spell or similar magic ends the effect on the merchant."
 											]
 										},
 										{
@@ -13675,7 +13675,7 @@
 												{
 													"type": "item",
 													"name": "Dangerous Joke",
-													"entry": "The back wall of one cavern has collapsed\u2014seemingly on top of a miner, though their boots are the only part of their body still visible. In truth, this rockfall happened months ago, and the boots were carefully stuck into the rubble as a joke by the crew working the wall. A character who succeeds on a {@dc 12} Intelligence ({@skill Investigation}) check discovers the nature of the prank; a character who have a background in mining or with the Stonecunning trait has advantage on the check. Anyone attempting to free the \"body\" must succeed on a {@dc 14} Dexterity saving throw to avoid taking 7 ({@dice 2d6}) bludgeoning damage from falling rubble."
+													"entry": "The back wall of one cavern has collapsed\u2014seemingly on top of a miner, though their boots are the only part of their body still visible. In truth, this rockfall happened months ago, and the boots were carefully stuck into the rubble as a joke by the crew working the wall. A character who succeeds on a {@dc 12} Intelligence ({@skill Investigation}) check discovers the nature of the prank; a character who have a background in mining or with the Stonecunning trait has advantage on the check. Anyone attempting to free the \"body\" must succeed on a {@dc 14} Dexterity saving throw to avoid taking 7 ({@dice 2d6}) Bludgeoning damage from falling rubble."
 												}
 											]
 										},
@@ -14346,7 +14346,7 @@
 							]
 						},
 						"Two {@creature Fire Snake||fire snakes} and two {@creature Salamander||salamanders} have ambushed three travelers from Etizalan. The three travelers use the {@creature priest} stat block and fight to defend a wagon full of food, flowers, and colorful crafts. If the characters defend the travelers, the Elemental creatures focus their attacks on the newcomers.",
-						"The area within 25 feet of the overturned wagon is obscured by smoke, which can be dispersed by a strong wind in 1 round. Flames burn in the forested area on either side of the 15-foot-wide road. Any creature who enters the burning forest must succeed on a {@dc 14} Constitution saving throw or take 10 ({@dice 3d6}) points of fire damage. The fire produces a great deal of smoke but will burn out in the wet forest in about 10 minutes. A character who succeeds on a {@dc 12} Intelligence ({@skill Nature}) check realizes the flames won't spread far.",
+						"The area within 25 feet of the overturned wagon is obscured by smoke, which can be dispersed by a strong wind in 1 round. Flames burn in the forested area on either side of the 15-foot-wide road. Any creature who enters the burning forest must succeed on a {@dc 14} Constitution saving throw or take 10 ({@dice 3d6}) points of Fire damage. The fire produces a great deal of smoke but will burn out in the wet forest in about 10 minutes. A character who succeeds on a {@dc 12} Intelligence ({@skill Nature}) check realizes the flames won't spread far.",
 						{
 							"type": "entries",
 							"name": "After the Battle",
@@ -14479,7 +14479,7 @@
 									"rows": [
 										[
 											"1",
-											"A fumarole opens alongside the road, venting noxious gases 25 feet in all directions. Each creature in the area must succeed on a {@dc 14} Constitution saving throw or take 10 ({@dice 3d6}) poison damage."
+											"A fumarole opens alongside the road, venting noxious gases 25 feet in all directions. Each creature in the area must succeed on a {@dc 14} Constitution saving throw or take 10 ({@dice 3d6}) Poison damage."
 										],
 										[
 											"2",
@@ -14646,7 +14646,7 @@
 									"height": 1136,
 									"credit": "Alfven Ato"
 								},
-								"When a character climbs to at least half the height of the observatory\u2014whether using the steps or via another method\u2014the structure begins shaking, and a crack like a thunderclap sounds from below. Anyone outside the observatory sees the structure sway, while those inside feel the floor pitch beneath them. Creatures on the stairs inside the tower must succeed on a {@dc 16} Dexterity saving throw or fall. Unless characters have been tracking their ascent, assume they've climbed 60 feet when the earthquake hits, causing them to take 21 ({@dice 6d6}) bludgeoning damage and knocking them {@condition prone} if they fall.",
+								"When a character climbs to at least half the height of the observatory\u2014whether using the steps or via another method\u2014the structure begins shaking, and a crack like a thunderclap sounds from below. Anyone outside the observatory sees the structure sway, while those inside feel the floor pitch beneath them. Creatures on the stairs inside the tower must succeed on a {@dc 16} Dexterity saving throw or fall. Unless characters have been tracking their ascent, assume they've climbed 60 feet when the earthquake hits, causing them to take 21 ({@dice 6d6}) Bludgeoning damage and knocking them {@condition prone} if they fall.",
 								{
 									"type": "entries",
 									"id": "266",
@@ -14675,7 +14675,7 @@
 											"page": 111,
 											"id": "269",
 											"entries": [
-												"When the tower collapses, each creature in or atop Twin Gods Observatory must make a {@dc 16} Dexterity saving throw. On a success, a creature falls from its current height and takes {@dice 1d6} bludgeoning damage for every 10 feet it fell, but lands free of the collapsing structure. On a failed saving throw, the creature takes the falling damage and an additional 17 ({@dice 5d6}) bludgeoning damage, and the creature is buried under rubble. A creature buried in this way is {@condition blinded}, {@condition restrained}, and has {@quickref cover||3||total cover}. It can try to dig itself free as an action, ending the {@condition blinded} and {@condition restrained} conditions on itself and crawling to the surface with a successful {@dc 16} Strength ({@skill Athletics}) check. A creature that fails this check three times can't attempt to dig itself out again.",
+												"When the tower collapses, each creature in or atop Twin Gods Observatory must make a {@dc 16} Dexterity saving throw. On a success, a creature falls from its current height and takes {@dice 1d6} Bludgeoning damage for every 10 feet it fell, but lands free of the collapsing structure. On a failed saving throw, the creature takes the falling damage and an additional 17 ({@dice 5d6}) Bludgeoning damage, and the creature is buried under rubble. A creature buried in this way is {@condition blinded}, {@condition restrained}, and has {@quickref cover||3||total cover}. It can try to dig itself free as an action, ending the {@condition blinded} and {@condition restrained} conditions on itself and crawling to the surface with a successful {@dc 16} Strength ({@skill Athletics}) check. A creature that fails this check three times can't attempt to dig itself out again.",
 												"A creature that is neither {@condition restrained} nor {@condition incapacitated} can spend 1 minute freeing another creature buried in the rubble. Once free, that creature is no longer {@condition blinded} or {@condition restrained} by the collapsed structure."
 											]
 										}
@@ -14736,7 +14736,7 @@
 									"id": "26e",
 									"entries": [
 										"As the characters prepare to move on, a roar comes from a forested rise over the road. The towering figure of a fire giant pushes through the trees toward the characters. \"Go back!\" he yells in Common. \"Abandon your offerings! You know not what you do!\"",
-										"This is the {@creature fire giant} {@creature Xocopol|JttRC}, whom characters might have learned about in Etizalan. {@creature Xocopol|JttRC} is neutral. He wields a massive hammer, which deals bludgeoning damage but is otherwise identical to a fire giant's Greatsword attack. He can speak Common, Giant, and Tletlahtolli.",
+										"This is the {@creature fire giant} {@creature Xocopol|JttRC}, whom characters might have learned about in Etizalan. {@creature Xocopol|JttRC} is neutral. He wields a massive hammer, which deals Bludgeoning damage but is otherwise identical to a fire giant's Greatsword attack. He can speak Common, Giant, and Tletlahtolli.",
 										"{@creature Xocopol|JttRC} isn't interested in fighting unless he's attacked first, but he blocks the characters' way and tries to frighten them into returning the way they came. Calming the giant and convincing him to talk requires either a successful {@dc 14} Charisma ({@skill Persuasion}) check or appropriate roleplaying.",
 										"If the characters convince {@creature Xocopol|JttRC} to talk, he shares the distressing information he has recently learned."
 									]
@@ -15542,7 +15542,7 @@
 											"page": 116,
 											"id": "28a",
 											"entries": [
-												"A creature that enters the lava in this area for the first time on a turn or that starts its turn there takes 55 ({@dice 10d10}) fire damage."
+												"A creature that enters the lava in this area for the first time on a turn or that starts its turn there takes 55 ({@dice 10d10}) Fire damage."
 											]
 										},
 										{
@@ -15551,7 +15551,7 @@
 											"page": 116,
 											"id": "28b",
 											"entries": [
-												"The four missing warriors from Etizalan found their way to the Gates of Illumination and would have been killed by salamanders if Izel hadn't been curious about them. The tlexolotl can't understand them, so it has had them manacled to the western wall. If asked, they explain that the tlexolotl didn't harm them\u2014it seemed curious about them, not hostile. The warriors use the stat blocks of {@creature Scout||scouts}, but their weapons have been destroyed and they each have 1 hit point remaining. Their manacles have no locks, as the salamanders melted them closed. Each manacle has AC 19, 10 hit points, and immunity to poison and psychic damage, or can be broken as an action with a successful {@dc 18} Strength ({@skill Athletics}) check."
+												"The four missing warriors from Etizalan found their way to the Gates of Illumination and would have been killed by salamanders if Izel hadn't been curious about them. The tlexolotl can't understand them, so it has had them manacled to the western wall. If asked, they explain that the tlexolotl didn't harm them\u2014it seemed curious about them, not hostile. The warriors use the stat blocks of {@creature Scout||scouts}, but their weapons have been destroyed and they each have 1 hit point remaining. Their manacles have no locks, as the salamanders melted them closed. Each manacle has AC 19, 10 hit points, and immunity to poison and Psychic damage, or can be broken as an action with a successful {@dc 18} Strength ({@skill Athletics}) check."
 											]
 										},
 										{
@@ -16149,7 +16149,7 @@
 							]
 						},
 						"The characters have a moment to react to the sudden disaster. The plaza surrounding the riverine temple is thousands of feet long and packed with people. There's little the characters can do to stop the sudden wave, but quick thinking or magic\u2014such as teleporting atop surrounding buildings or a precisely timed {@spell control water} spell\u2014might spare the characters and those around them.",
-						"When the wave crashes on the plaza, each character must make a {@dc 15} Strength saving throw. Those who fail take 9 ({@dice 2d8}) bludgeoning damage and are knocked {@condition prone}. Those who succeed take half as much damage and aren't knocked {@condition prone}. This damage is less in other parts of the great plaza but causes chaos across the open space, smashing vendors' stalls, harming hundreds of people, and leaving behind a foot of standing water that turns the area into {@book difficult terrain|PHB|8|Difficult Terrain}.",
+						"When the wave crashes on the plaza, each character must make a {@dc 15} Strength saving throw. Those who fail take 9 ({@dice 2d8}) Bludgeoning damage and are knocked {@condition prone}. Those who succeed take half as much damage and aren't knocked {@condition prone}. This damage is less in other parts of the great plaza but causes chaos across the open space, smashing vendors' stalls, harming hundreds of people, and leaving behind a foot of standing water that turns the area into {@book difficult terrain|PHB|8|Difficult Terrain}.",
 						{
 							"type": "entries",
 							"name": "Mass Destruction",
@@ -17156,12 +17156,12 @@
 												{
 													"type": "item",
 													"name": "Phantasmal Mist",
-													"entry": "The riverine creates fog around a creature it can see within 120 feet of it. The target must succeed on a {@dc 17} Wisdom saving throw or take 5 ({@dice 1d10}) psychic damage and be {@condition frightened} of the riverine until the end of the target's next turn."
+													"entry": "The riverine creates fog around a creature it can see within 120 feet of it. The target must succeed on a {@dc 17} Wisdom saving throw or take 5 ({@dice 1d10}) Psychic damage and be {@condition frightened} of the riverine until the end of the target's next turn."
 												},
 												{
 													"type": "item",
 													"name": "River's Fury",
-													"entry": "The riverine conjures swampy ground that briefly covers the ground in a 20-foot square the riverine can see within 120 feet of itself. That area becomes {@book difficult terrain|PHB|8|Difficult Terrain} until initiative count 20 on the next round. Any creature, other than the riverine, that enters the affected area or starts its turn there takes 7 ({@dice 2d6}) cold damage."
+													"entry": "The riverine conjures swampy ground that briefly covers the ground in a 20-foot square the riverine can see within 120 feet of itself. That area becomes {@book difficult terrain|PHB|8|Difficult Terrain} until initiative count 20 on the next round. Any creature, other than the riverine, that enters the affected area or starts its turn there takes 7 ({@dice 2d6}) Cold damage."
 												}
 											]
 										}
@@ -17613,7 +17613,7 @@
 											"page": 138,
 											"id": "303",
 											"entries": [
-												"Ranged Weapon Attack: {@hit 3} to hit, ranged 150/600 ft., one target. Hit: 5 ({@dice 1d8 + 1}) piercing damage."
+												"Ranged Weapon Attack: {@hit 3} to hit, ranged 150/600 ft., one target. Hit: 5 ({@dice 1d8 + 1}) Piercing damage."
 											]
 										}
 									]
@@ -17968,7 +17968,7 @@
 									"page": 142,
 									"id": "317",
 									"entries": [
-										"The haze surrounding the characters coalesces into a dense, gray miasma. A minute before this occurs, characters who succeed on a {@dc 12} Wisdom ({@skill Perception}) or ({@skill Survival}) check notice the haze growing thicker and more pungent. If the characters notice, they can avoid the miasma by rushing out of the area. If they don't, a toxic, 20-foot-radius sphere surrounds a random character. Creatures in this sphere must succeed on a {@dc 15} Constitution saving throw, taking 21 ({@dice 6d6}) poison damage on a failure, or half as much on a success. The miasma is stationary and dissipates 1 minute later.",
+										"The haze surrounding the characters coalesces into a dense, gray miasma. A minute before this occurs, characters who succeed on a {@dc 12} Wisdom ({@skill Perception}) or ({@skill Survival}) check notice the haze growing thicker and more pungent. If the characters notice, they can avoid the miasma by rushing out of the area. If they don't, a toxic, 20-foot-radius sphere surrounds a random character. Creatures in this sphere must succeed on a {@dc 15} Constitution saving throw, taking 21 ({@dice 6d6}) Poison damage on a failure, or half as much on a success. The miasma is stationary and dissipates 1 minute later.",
 										"Roll on the Weeping Paths Encounters table again for another encounter that occurs soon after, rerolling another miasma encounter."
 									]
 								},
@@ -17978,7 +17978,7 @@
 									"page": 142,
 									"id": "318",
 									"entries": [
-										"Dozens of gray, spectral figures appear in the haze around the party and move along with them. The forms can't be harmed or warded away by any means. Soon after the shapes appear, the figures begin speaking as one, telling the grim fates of those who perished during the razing of Bathalang Puno. The figures relate terrible ends like burning alive in their homes or being crushed by massive, falling tree limbs. After the recitation of each grim fate, one of the forms bursts into flames and vanishes. After a minute, a voice from the haze asks each character, \"Tell us. How did you die?\" Characters who respond with a tragic tale, even a fictitious one, are unharmed. Characters who don't must succeed on a {@dc 15} Wisdom saving throw or burst into flames and take 35 ({@dice 10d6}) points of fire damage."
+										"Dozens of gray, spectral figures appear in the haze around the party and move along with them. The forms can't be harmed or warded away by any means. Soon after the shapes appear, the figures begin speaking as one, telling the grim fates of those who perished during the razing of Bathalang Puno. The figures relate terrible ends like burning alive in their homes or being crushed by massive, falling tree limbs. After the recitation of each grim fate, one of the forms bursts into flames and vanishes. After a minute, a voice from the haze asks each character, \"Tell us. How did you die?\" Characters who respond with a tragic tale, even a fictitious one, are unharmed. Characters who don't must succeed on a {@dc 15} Wisdom saving throw or burst into flames and take 35 ({@dice 10d6}) points of Fire damage."
 									]
 								}
 							]
@@ -18009,7 +18009,7 @@
 									"height": 850,
 									"credit": "Brynn Metheney"
 								},
-								"The blister is a Medium object with AC 17; 30 hit points; vulnerability to fire and radiant damage; and immunity to acid, necrotic, and psychic damage. If destroyed, the blister bursts with a chorus of distant sighs. A moment later, a spectral figure appears.",
+								"The blister is a Medium object with AC 17; 30 hit points; vulnerability to fire and Radiant damage; and immunity to acid, necrotic, and Psychic damage. If destroyed, the blister bursts with a chorus of distant sighs. A moment later, a spectral figure appears.",
 								{
 									"type": "entries",
 									"name": "Memory of Peace",
@@ -18153,7 +18153,7 @@
 											"id": "321",
 											"entries": [
 												"Gigantic roots surround the area where Pangil ng Buwan rests. The roots and the rubble of the fallen skybridge are {@book difficult terrain|PHB|8|Difficult Terrain}.",
-												"At the center of the clearing, a patch of blighted ground marks the area of intense corruption where the bakunawa suffered years of nightmares. A creature that enters that area or starts its turn there is overwhelmed by visions of the burning of Bathalang Puno and must succeed on a {@dc 15} Wisdom saving throw or take 18 ({@dice 4d8}) psychic damage."
+												"At the center of the clearing, a patch of blighted ground marks the area of intense corruption where the bakunawa suffered years of nightmares. A creature that enters that area or starts its turn there is overwhelmed by visions of the burning of Bathalang Puno and must succeed on a {@dc 15} Wisdom saving throw or take 18 ({@dice 4d8}) Psychic damage."
 											]
 										},
 										{
@@ -18163,7 +18163,7 @@
 											"id": "322",
 											"entries": [
 												"Four spirit blisters have corrupted the bakunawa's mind. A character who investigates a blister can make a {@dc 14} Intelligence ({@skill Arcana}) or Wisdom ({@skill Perception}) check. On a success, they notice the glow of the blisters matches the glow of the bakunawa's eyes.",
-												"The blisters are Medium objects with AC 17; 30 hit points; vulnerability to fire and radiant damage; and immunity to acid, necrotic, and psychic damage. Pangil ng Buwan defends the spirit blisters and prioritizes attacking any creature that damages the blisters."
+												"The blisters are Medium objects with AC 17; 30 hit points; vulnerability to fire and Radiant damage; and immunity to acid, necrotic, and Psychic damage. Pangil ng Buwan defends the spirit blisters and prioritizes attacking any creature that damages the blisters."
 											]
 										},
 										{
@@ -18775,7 +18775,7 @@
 										"Any creature that speaks into the small end of a boomhailer has its voice amplified to be three times louder than normal.",
 										"Poorly made devices, boomhailers function for 10 rounds before breaking.",
 										"A boomhailer emits an irritating buzzing noise whenever it's used and for a minute afterward. The noise is harmless, but creatures sensitive to vibrations find it infuriating.",
-										"A boomhailer is a Tiny object with AC 13, hp 5, and immunity to poison and psychic damage."
+										"A boomhailer is a Tiny object with AC 13, hp 5, and immunity to poison and Psychic damage."
 									]
 								},
 								"The Ashen Heirs decry the Brightguard as oppressive brutes masquerading as pious saints. While some onlookers may agree, no one is fool enough to draw attention to themself by openly supporting either side. While the speaker shouts, five members of the Brightguard (use the {@creature guard} stat block) move toward the Ashen Heirs\u2014one toward each anarchist\u2014trying to make sure they don't hurt themselves or anyone else with their dramatics.",
@@ -19180,11 +19180,11 @@
 											"rows": [
 												[
 													"1",
-													"A taught line of pennants stretches across your path. You must succeed on a {@dc 10} Dexterity saving throw, or you fall {@dice 2d4 × 5} feet, taking {@dice 1d6} bludgeoning damage per 10 feet fallen and landing {@condition prone}. If you are using a {@item carpet of flying}, any character on the same conveyance must also make this saving throw."
+													"A taught line of pennants stretches across your path. You must succeed on a {@dc 10} Dexterity saving throw, or you fall {@dice 2d4 × 5} feet, taking {@dice 1d6} Bludgeoning damage per 10 feet fallen and landing {@condition prone}. If you are using a {@item carpet of flying}, any character on the same conveyance must also make this saving throw."
 												],
 												[
 													"2",
-													"Choose to fly around or through a gap between bazaar stalls. If you fly around, the area counts as 10 feet of {@book difficult terrain|PHB|8|Difficult Terrain}. If you fly through the gap, you must succeed on a {@dc 16} Dexterity saving throw, or you break through the stall and take {@dice 4d6} bludgeoning damage. If you are using a {@item carpet of flying}, any other character on the same conveyance must also make this saving throw."
+													"Choose to fly around or through a gap between bazaar stalls. If you fly around, the area counts as 10 feet of {@book difficult terrain|PHB|8|Difficult Terrain}. If you fly through the gap, you must succeed on a {@dc 16} Dexterity saving throw, or you break through the stall and take {@dice 4d6} Bludgeoning damage. If you are using a {@item carpet of flying}, any other character on the same conveyance must also make this saving throw."
 												],
 												[
 													"3",
@@ -19192,7 +19192,7 @@
 												],
 												[
 													"4",
-													"You pass through an arc of knives thrown by performing food vendors ({@hit 3} to hit, {@dice 4d4 + 1} piercing damage on a hit)."
+													"You pass through an arc of knives thrown by performing food vendors ({@hit 3} to hit, {@dice 4d4 + 1} Piercing damage on a hit)."
 												],
 												[
 													"5",
@@ -19822,7 +19822,7 @@
 											"id": "37e",
 											"entries": [
 												"A sand-green windcatcher rises from the temple's roof and directs cool air through the building. The tower's vents are 50 feet from the ground and open into a 10-foot-wide shaft that descends into the center of area A2. This shaft is marked with a dotted circle on map 11.2. A character can climb the temple's walls and the tower's interior with a successful {@dc 14} Strength ({@skill Athletics}) check.",
-												"A {@spell glyph of warding} spell cast at 5th level is etched onto the south side of the windcatcher's interior. The first Small or larger creature that descends 10 feet down the shaft activates explosive runes. Any creature within 20 feet of the runes must make a {@dc 17} Dexterity saving throw. Creatures that fail take 31 ({@dice 7d8}) lightning damage, and then must succeed on a {@dc 15} Dexterity saving throw or plummet 40 feet to area A2, taking 14 ({@dice 4d6}) bludgeoning damage and landing {@condition prone}. Creatures that succeed on the saving throw against the explosive runes take half damage and don't fall. In either case, all creatures in area A2 are alerted to the intruders' presence."
+												"A {@spell glyph of warding} spell cast at 5th level is etched onto the south side of the windcatcher's interior. The first Small or larger creature that descends 10 feet down the shaft activates explosive runes. Any creature within 20 feet of the runes must make a {@dc 17} Dexterity saving throw. Creatures that fail take 31 ({@dice 7d8}) Lightning damage, and then must succeed on a {@dc 15} Dexterity saving throw or plummet 40 feet to area A2, taking 14 ({@dice 4d6}) Bludgeoning damage and landing {@condition prone}. Creatures that succeed on the saving throw against the explosive runes take half damage and don't fall. In either case, all creatures in area A2 are alerted to the intruders' presence."
 											]
 										}
 									]
@@ -19892,7 +19892,7 @@
 											"page": 159,
 											"id": "386",
 											"entries": [
-												"The sand here is {@book difficult terrain|PHB|8|Difficult Terrain}. Any creature that enters the area of the sand or starts its turn there takes 7 ({@dice 2d6}) fire damage. {@creature Navid|JttRC} is immune to this effect, but his attendant keeps off the sand. A few large pieces of volcanic rock are scattered about the room and are safe to stand on."
+												"The sand here is {@book difficult terrain|PHB|8|Difficult Terrain}. Any creature that enters the area of the sand or starts its turn there takes 7 ({@dice 2d6}) Fire damage. {@creature Navid|JttRC} is immune to this effect, but his attendant keeps off the sand. A few large pieces of volcanic rock are scattered about the room and are safe to stand on."
 											]
 										},
 										{
@@ -20178,7 +20178,7 @@
 									"id": "399",
 									"entries": [
 										"Thirteen Sangarian {@creature Commoner||commoners} are frozen within the gold-banded, green crystals around the platform. These prisoners are a mix of criminals, resistance members, and ordinary citizens awaiting judgment. One crystal at the eastern edge of the platform holds {@creature Afsoun Ghorbani|JttRC} (chaotic good, elf {@creature archmage}).",
-										"Each crystal is an immobile, Large object with AC 13, 25 hit points, and immunity to poison and psychic damage. Creatures inside the magic crystals are immune to all damage. A trapped creature is freed if its crystal is reduced to 0 hit points, or if the crystal is targeted with a {@spell dispel magic} spell cast at 5th level or higher. The crystals leave their prisoners magically drained. If Afsoun is freed, she has 1 level of {@condition exhaustion} and can only cast spells of 3rd level or lower until she finishes a long rest. She seeks to avoid combat unless the characters find themselves about to be defeated."
+										"Each crystal is an immobile, Large object with AC 13, 25 hit points, and immunity to poison and Psychic damage. Creatures inside the magic crystals are immune to all damage. A trapped creature is freed if its crystal is reduced to 0 hit points, or if the crystal is targeted with a {@spell dispel magic} spell cast at 5th level or higher. The crystals leave their prisoners magically drained. If Afsoun is freed, she has 1 level of {@condition exhaustion} and can only cast spells of 3rd level or lower until she finishes a long rest. She seeks to avoid combat unless the characters find themselves about to be defeated."
 									]
 								},
 								{
@@ -20196,7 +20196,7 @@
 									"page": 162,
 									"id": "39b",
 									"entries": [
-										"A creature that falls from the platform or within 10 feet of it must make a {@dc 14} Dexterity saving throw. On a successful save, they grab onto one of the crystals hovering near or just below the platform. On a failed save, they plummet 300 feet to the ground, taking 70 ({@dice 20d6}) bludgeoning damage and landing {@condition prone}.",
+										"A creature that falls from the platform or within 10 feet of it must make a {@dc 14} Dexterity saving throw. On a successful save, they grab onto one of the crystals hovering near or just below the platform. On a failed save, they plummet 300 feet to the ground, taking 70 ({@dice 20d6}) Bludgeoning damage and landing {@condition prone}.",
 										{
 											"type": "image",
 											"href": {
@@ -22492,7 +22492,7 @@
 												"The {@i Girscamen} evidently broke in two when it sank. Half the ship is embedded in the trench wall and the coral around it; the rest was lost to the tides. A sizable hole pierces the deck and the hull below."
 											]
 										},
-										"The first time a creature that isn't a Construct or Undead comes within 5 feet of the ship's wreckage, the creature must make a {@dc 16} Wisdom saving throw. On a failed save, the creature takes 21 ({@dice 6d6}) psychic damage and telepathically hears dozens of drowning cries.",
+										"The first time a creature that isn't a Construct or Undead comes within 5 feet of the ship's wreckage, the creature must make a {@dc 16} Wisdom saving throw. On a failed save, the creature takes 21 ({@dice 6d6}) Psychic damage and telepathically hears dozens of drowning cries.",
 										"Characters who inspect the hole in the ship determine it continues through the bottom of the vessel, and beyond that a hole punched through the bottom of the trench leads into area T3 20 feet below.",
 										"Any other search of the ship reveals nothing except for ancient, rusted chain mail and scraps of decaying armor not of Djaynaian design."
 									]
@@ -24627,7 +24627,7 @@
 											"page": 191,
 											"id": "451",
 											"entries": [
-												"A wooden box in the southeast corner of the room holds a collection of well-written but worthless Yun dynasty romance novels. The box has AC 10, 3 hit points, immunity to poison and psychic damage, and vulnerability to fire damage. If the box is destroyed, the books within it are thoroughly scorched and rendered unreadable.",
+												"A wooden box in the southeast corner of the room holds a collection of well-written but worthless Yun dynasty romance novels. The box has AC 10, 3 hit points, immunity to poison and Psychic damage, and vulnerability to Fire damage. If the box is destroyed, the books within it are thoroughly scorched and rendered unreadable.",
 												"If Zhong Yin sees the burned books, the scholar momentarily fears the books are the Mountain Cloud Empress's diaries but then realizes their true nature. Nevertheless, Zhong Yin encourages the party to prioritize preserving any other historical artifacts the characters come across."
 											]
 										},
@@ -25647,7 +25647,7 @@
 											"page": 194,
 											"id": "474",
 											"entries": [
-												"After the image of Secretary Wei fades, a sculpted soldier detaches from its alcove, then steps forward to attack. The soldier uses the {@creature stone golem} stat block, except that its Slam action deals slashing damage because it wields a giant glaive.",
+												"After the image of Secretary Wei fades, a sculpted soldier detaches from its alcove, then steps forward to attack. The soldier uses the {@creature stone golem} stat block, except that its Slam action deals Slashing damage because it wields a giant glaive.",
 												"At the start of the soldier's next turn, a second stone soldier animates and attacks. This soldier is identical, except that the designs on its armor are slightly different. Each time one of the stone soldiers is destroyed, another activates in its alcove and attacks at the start of the next turn. No more than two soldiers are ever active at once.",
 												"The soldiers continue to animate and attack until the bronze gate is opened (see below). Characters who have a passive Wisdom ({@skill Perception}) score of 14 or higher notice that different animal designs decorate each of the statues."
 											]
@@ -27337,7 +27337,7 @@
 												"The path ends at a clearing before an immense waterfall. It cascades down the tepui's cliffs into a pool coated with oily, gray slime. Dense mist hangs above the pool."
 											]
 										},
-										"The water of the pool, the waterfall, and the stream that feeds them in {@area area A4|4c8|x} has been magically tainted, causing creatures that touch it to rapidly decay. Any creature that enters the water for the first time on a turn or that starts its turn in the water takes 44 ({@dice 8d10}) necrotic damage. A character who investigates the water and succeeds on a {@dc 16} Intelligence ({@skill Nature}) check, or who tests the water by submerging any sort of organic material, recognizes the water's magical corruption. The {@spell detect magic} spell reveals that the water has an aura of necromantic magic."
+										"The water of the pool, the waterfall, and the stream that feeds them in {@area area A4|4c8|x} has been magically tainted, causing creatures that touch it to rapidly decay. Any creature that enters the water for the first time on a turn or that starts its turn in the water takes 44 ({@dice 8d10}) Necrotic damage. A character who investigates the water and succeeds on a {@dc 16} Intelligence ({@skill Nature}) check, or who tests the water by submerging any sort of organic material, recognizes the water's magical corruption. The {@spell detect magic} spell reveals that the water has an aura of necromantic magic."
 									]
 								},
 								{
@@ -30171,7 +30171,7 @@
 											"id": "4d4",
 											"entries": [
 												"The pool is the source of the tainted mist. Air from deeper in the cavern blows the mist rising from the pool outside. Any creature that enters the pool must succeed on a {@dc 18} Constitution saving throw or become infected with {@disease sight rot} (detailed in the {@book Dungeon Master's Guide|DMG}). If the pool is drained (perhaps using spells like {@spell stone shape}) or the skin within is destroyed or removed, the poison mist ceases rising from the water.",
-												"{@b Snake's Skin}. Partially submerged in the pool is a 100-foot-long, opalescent skin shed by the gigantic anaconda Chimagua. The skin has AC 15, hp 40, immunity to poison and psychic damage, and vulnerability to fire if it is removed from the water. Creatures that touch the skin without protective gear must succeed on a {@dc 18} Constitution saving throw or become infected with {@disease sight rot} (detailed in the {@book Dungeon Master's Guide|DMG}). A character who examines the skin and succeeds on a {@dc 14} Intelligence ({@skill Nature}) check can tell it comes from a Feywild creature, not a natural snake, and that the skin has become riddled with disease as it rotted."
+												"{@b Snake's Skin}. Partially submerged in the pool is a 100-foot-long, opalescent skin shed by the gigantic anaconda Chimagua. The skin has AC 15, hp 40, immunity to poison and Psychic damage, and vulnerability to fire if it is removed from the water. Creatures that touch the skin without protective gear must succeed on a {@dc 18} Constitution saving throw or become infected with {@disease sight rot} (detailed in the {@book Dungeon Master's Guide|DMG}). A character who examines the skin and succeeds on a {@dc 14} Intelligence ({@skill Nature}) check can tell it comes from a Feywild creature, not a natural snake, and that the skin has become riddled with disease as it rotted."
 											]
 										}
 									]
@@ -30239,7 +30239,7 @@
 											"page": 210,
 											"id": "4dc",
 											"entries": [
-												"The rope bridge to area C5 looks ancient and fragile. It has AC 10, hp 14, and immunity to poison and psychic damage."
+												"The rope bridge to area C5 looks ancient and fragile. It has AC 10, hp 14, and immunity to poison and Psychic damage."
 											]
 										},
 										{
@@ -30326,7 +30326,7 @@
 											"id": "4e6",
 											"entries": [
 												"The crystal is the Sleeping Stone, a magical device Chimagua once used to influence the dreams of Atagua's people. The power of the Drought Elder has corrupted the stone, forcing Chimagua into a deathly slumber and accelerating the planar instability in Atagua.",
-												"Any creature that touches the Sleeping Stone must make a {@dc 20} Wisdom saving throw, taking 42 ({@dice 12d6}) psychic damage on a failed save, or half as much damage on a successful one. Regardless of the saving throw result, the creature also receives the following grim vision:",
+												"Any creature that touches the Sleeping Stone must make a {@dc 20} Wisdom saving throw, taking 42 ({@dice 12d6}) Psychic damage on a failed save, or half as much damage on a successful one. Regardless of the saving throw result, the creature also receives the following grim vision:",
 												{
 													"type": "insetReadaloud",
 													"id": "4e7",
@@ -30613,7 +30613,7 @@
 														{
 															"type": "item",
 															"name": "Floor and Walls",
-															"entry": "The floor and walls are made of moist, russet chitin. Any 5-foot-square, 1-foot-thick segment of chitin has AC 12, 60 hit points, and immunity to poison and psychic damage. If damaged, a section of chitin unleashes a wave of psychic pain. Each creature within 15 feet of the damaged chitin must succeed on a {@dc 18} Intelligence saving throw or take 17 ({@dice 5d6}) psychic damage."
+															"entry": "The floor and walls are made of moist, russet chitin. Any 5-foot-square, 1-foot-thick segment of chitin has AC 12, 60 hit points, and immunity to poison and Psychic damage. If damaged, a section of chitin unleashes a wave of psychic pain. Each creature within 15 feet of the damaged chitin must succeed on a {@dc 18} Intelligence saving throw or take 17 ({@dice 5d6}) Psychic damage."
 														},
 														{
 															"type": "item",
@@ -31175,7 +31175,7 @@
 											"page": 216,
 											"id": "500",
 											"entries": [
-												"A heap of oblong insect eggs filled with swirling, psychedelic colors fills the center of the room. These eggs are a manifestation of the dream energy the Drought Elder is stealing from Atagua. The eggs are easily broken; each has AC 10, 5 hit points, and immunity to poison damage. If they're destroyed, the energy within dissipates, leaving the closest creature with a fleeting impression of a dream belonging to someone from Atagua."
+												"A heap of oblong insect eggs filled with swirling, psychedelic colors fills the center of the room. These eggs are a manifestation of the dream energy the Drought Elder is stealing from Atagua. The eggs are easily broken; each has AC 10, 5 hit points, and immunity to Poison damage. If they're destroyed, the energy within dissipates, leaving the closest creature with a fleeting impression of a dream belonging to someone from Atagua."
 											]
 										},
 										{

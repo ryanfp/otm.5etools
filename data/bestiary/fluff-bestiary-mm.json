@@ -202,7 +202,7 @@
 										{
 											"name": "Damage Resistance",
 											"entries": [
-												"The dracolich has resistance to necrotic damage."
+												"The dracolich has resistance to Necrotic damage."
 											],
 											"type": "entries"
 										},
@@ -650,7 +650,7 @@
 						{
 							"type": "entries",
 							"entries": [
-								"Thick armor plating covers the body of the plant-eating ankylosaurus, which defends itself against predators with a knobbed tail that delivers a devastating strike. Some varieties of ankylosaurus have spiked tails that deal piercing damage instead of bludgeoning damage.",
+								"Thick armor plating covers the body of the plant-eating ankylosaurus, which defends itself against predators with a knobbed tail that delivers a devastating strike. Some varieties of ankylosaurus have spiked tails that deal Piercing damage instead of Bludgeoning damage.",
 								{
 									"type": "entries",
 									"name": "Dinosaurs",
@@ -3479,7 +3479,7 @@
 										{
 											"name": "Trap Soul",
 											"entries": [
-												"The demilich targets one creature that it can see within 30 feet of it. The target must make a {@dc 19} Charisma saving throw. On a failed save, the target's soul is magically trapped inside one of the demilich's gems. While the soul is trapped, the target's body and all the equipment it is carrying cease to exist. On a successful save, the target takes 24 ({@damage 7d6}) necrotic damage, and if this damage reduces the target to 0 hit points, its soul is trapped as if it failed the saving throw. A soul trapped in a gem for 24 hours is devoured and ceases to exist.",
+												"The demilich targets one creature that it can see within 30 feet of it. The target must make a {@dc 19} Charisma saving throw. On a failed save, the target's soul is magically trapped inside one of the demilich's gems. While the soul is trapped, the target's body and all the equipment it is carrying cease to exist. On a successful save, the target takes 24 ({@damage 7d6}) Necrotic damage, and if this damage reduces the target to 0 hit points, its soul is trapped as if it failed the saving throw. A soul trapped in a gem for 24 hours is devoured and ceases to exist.",
 												"If the demilich drops to 0 hit points, it is destroyed and turns to powder, leaving behind its gems. Crushing a gem releases any soul trapped within, at which point the target's body re-forms in an unoccupied space nearest to the gem and in the same state as when it was trapped."
 											],
 											"type": "entries"
@@ -8204,7 +8204,7 @@
 													"type": "entries",
 													"name": "Hag Eye",
 													"entries": [
-														"A hag coven can craft a magic item called a hag eye, which is made from a real eye coated in varnish and often fitted to a pendant or other wearable item. The hag eye is usually entrusted to a minion for safekeeping and transport. A hag in the coven can take an action to see what the hag eye sees if the hag eye is on the same plane of existence. A hag eye has AC 10, 1 hit point, and {@sense darkvision} with a radius of 60 feet. If it is destroyed, each coven member takes {@damage 3d10} psychic damage and is {@condition blinded} for 24 hours.",
+														"A hag coven can craft a magic item called a hag eye, which is made from a real eye coated in varnish and often fitted to a pendant or other wearable item. The hag eye is usually entrusted to a minion for safekeeping and transport. A hag in the coven can take an action to see what the hag eye sees if the hag eye is on the same plane of existence. A hag eye has AC 10, 1 hit point, and {@sense darkvision} with a radius of 60 feet. If it is destroyed, each coven member takes {@damage 3d10} Psychic damage and is {@condition blinded} for 24 hours.",
 														"A hag coven can have only one hag eye at a time, and creating a new one requires all three members of the coven to perform a ritual. The ritual takes 1 hour, and the hags can't perform it while {@condition blinded}. During the ritual, if the hags take any action other than performing the ritual, they must start over."
 													]
 												}
@@ -9067,7 +9067,7 @@
 													"name": "Ice Spear",
 													"type": "entries",
 													"entries": [
-														"{@atk mw} {@hit +10} to hit, reach 10 ft., one target. {@h}14 ({@damage 2d8 + 5}) piercing damage + 10 ({@damage 3d6}) cold damage. If the target is a creature, it must succeed on a {@dc 15} Constitution saving throw, or for 1 minute, its speed is reduced by 10 feet; it can take either an action or a bonus action on each of its turns, not both; and it can't take reactions. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+														"{@atk mw} {@hit +10} to hit, reach 10 ft., one target. {@h}14 ({@damage 2d8 + 5}) Piercing damage + 10 ({@damage 3d6}) Cold damage. If the target is a creature, it must succeed on a {@dc 15} Constitution saving throw, or for 1 minute, its speed is reduced by 10 feet; it can take either an action or a bonus action on each of its turns, not both; and it can't take reactions. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
 													]
 												}
 											]
@@ -9635,14 +9635,14 @@
 										{
 											"name": "Bite",
 											"entries": [
-												"Melee Weapon Attack: {@hit 6} to hit, reach 5 ft., one target. Hit: 4 ({@damage 1d4 + 2}) piercing damage."
+												"Melee Weapon Attack: {@hit 6} to hit, reach 5 ft., one target. Hit: 4 ({@damage 1d4 + 2}) Piercing damage."
 											],
 											"type": "entries"
 										},
 										{
 											"name": "Unarmed Strike",
 											"entries": [
-												"Melee Weapon Attack: {@hit 6} to hit, reach 5 ft., one target. Hit: 5 ({@damage 1d6 + 2}) bludgeoning damage + 3 ({@damage 1d6}) lightning damage, and the target can't take reactions until the end of the kuo-toa's next turn."
+												"Melee Weapon Attack: {@hit 6} to hit, reach 5 ft., one target. Hit: 5 ({@damage 1d6 + 2}) Bludgeoning damage + 3 ({@damage 1d6}) Lightning damage, and the target can't take reactions until the end of the kuo-toa's next turn."
 											],
 											"type": "entries"
 										}
@@ -12867,7 +12867,7 @@
 									"type": "entries",
 									"name": "Lost Characteristics",
 									"entries": [
-										"The servant loses its original saving throw and skill bonuses, special senses, and special traits. It loses any action that isn't Multiattack or a melee weapon attack that deals bludgeoning, piercing, or slashing damage. If it has an action or a melee weapon attack that deals some other type of damage, it loses the ability to deal damage of that type, unless the damage comes from a piece of equipment, such as a magic item."
+										"The servant loses its original saving throw and skill bonuses, special senses, and special traits. It loses any action that isn't Multiattack or a melee weapon attack that deals bludgeoning, piercing, or Slashing damage. If it has an action or a melee weapon attack that deals some other type of damage, it loses the ability to deal damage of that type, unless the damage comes from a piece of equipment, such as a magic item."
 									]
 								},
 								{
@@ -12923,7 +12923,7 @@
 									"type": "entries",
 									"name": "Attacks",
 									"entries": [
-										"If the servant has no other means of dealing damage, it can use its fists or limbs to make unarmed strikes. On a hit, an unarmed strike deals bludgeoning damage equal to {@dice 1d4} + the servant's Strength modifier, or, if the servant is Large, {@dice 2d4} + its Strength modifier."
+										"If the servant has no other means of dealing damage, it can use its fists or limbs to make unarmed strikes. On a hit, an unarmed strike deals Bludgeoning damage equal to {@dice 1d4} + the servant's Strength modifier, or, if the servant is Large, {@dice 2d4} + its Strength modifier."
 									]
 								}
 							]
@@ -13979,7 +13979,7 @@
 									"type": "entries",
 									"name": "Damage Resistances",
 									"entries": [
-										"The dragon has resistance to necrotic damage."
+										"The dragon has resistance to Necrotic damage."
 									]
 								},
 								{
@@ -14014,14 +14014,14 @@
 									"type": "entries",
 									"name": "New Action: Bite",
 									"entries": [
-										"If the dragon deals acid, cold, fire, lightning, or poison damage with its bite, change that damage type to necrotic."
+										"If the dragon deals acid, cold, fire, lightning, or Poison damage with its bite, change that damage type to necrotic."
 									]
 								},
 								{
 									"type": "entries",
 									"name": "New Action: Shadow Breath",
 									"entries": [
-										"Any damage-dealing breath weapon possessed by the dragon deals necrotic damage instead of its original damage type. A humanoid reduced to 0 hit points by this damage dies, and an undead shadow rises from its corpse and acts immediately after the dragon in the initiative count. The shadow is under the dragon's control."
+										"Any damage-dealing breath weapon possessed by the dragon deals Necrotic damage instead of its original damage type. A humanoid reduced to 0 hit points by this damage dies, and an undead shadow rises from its corpse and acts immediately after the dragon in the initiative count. The shadow is under the dragon's control."
 									]
 								}
 							]
@@ -14130,7 +14130,7 @@
 									"name": "Master's Amulet",
 									"type": "entries",
 									"entries": [
-										"Every shield guardian has an amulet magically linked to it. A shield guardian can have only one corresponding amulet, and if that amulet is destroyed, the shield guardian is {@condition incapacitated} until a replacement amulet is created. A shield guardian's amulet is subject to direct attack if it isn't being worn or carried. It has AC 10, 10 hit points, and immunity to poison and psychic damage. Crafting an amulet requires 1 week and costs 1,000 gp in components.",
+										"Every shield guardian has an amulet magically linked to it. A shield guardian can have only one corresponding amulet, and if that amulet is destroyed, the shield guardian is {@condition incapacitated} until a replacement amulet is created. A shield guardian's amulet is subject to direct attack if it isn't being worn or carried. It has AC 10, 10 hit points, and immunity to poison and Psychic damage. Crafting an amulet requires 1 week and costs 1,000 gp in components.",
 										"A shield guardian's solitary focus is to protect the amulet's wearer. The amulet's wearer can command the guardian to attack its enemies or to guard the wielder against attack. If an attack threatens to injure the wearer, the construct can magically absorb the blow into its own body, even at a distance.",
 										"A spellcaster can store a single spell within a shield guardian, which can then cast the spell on command or under specific conditions. Many a wizard has been rendered helpless by enemies, only to surprise those foes when its shield guardian unleashes potent magical power."
 									]
@@ -14407,7 +14407,7 @@
 										"Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being {@condition charmed} while so controlled.",
 										"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against imprisonment, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
 										"A {@spell greater restoration} spell cast on the slaad destroys the gem without harming the slaad.",
-										"Someone who is proficient in Wisdom ({@skill Medicine}) can remove the gem from an {@condition incapacitated} slaad. Each try requires 1 minute of uninterrupted work and a successful {@dc 20} Wisdom ({@skill Medicine}) check. Each failed attempt deals 22 ({@damage 4d10}) psychic damage to the slaad."
+										"Someone who is proficient in Wisdom ({@skill Medicine}) can remove the gem from an {@condition incapacitated} slaad. Each try requires 1 minute of uninterrupted work and a successful {@dc 20} Wisdom ({@skill Medicine}) check. Each failed attempt deals 22 ({@damage 4d10}) Psychic damage to the slaad."
 									]
 								}
 							]

@@ -404,12 +404,12 @@
 										{
 											"type": "item",
 											"name": "Balance",
-											"entry": "As an action, you can brandish this card at one creature you can see within 30 feet of yourself and drain its life force. The target must succeed on a {@dc 17} Constitution saving throw or take {@dice 4d8} necrotic damage. You then regain a number of hit points equal to the necrotic damage the target takes. Once this property is used, it can't be used again until the next dawn."
+											"entry": "As an action, you can brandish this card at one creature you can see within 30 feet of yourself and drain its life force. The target must succeed on a {@dc 17} Constitution saving throw or take {@dice 4d8} Necrotic damage. You then regain a number of hit points equal to the Necrotic damage the target takes. Once this property is used, it can't be used again until the next dawn."
 										},
 										{
 											"type": "item",
 											"name": "Comet",
-											"entry": "As an action, you can hold this card aloft and call down a fiery meteor to a point you can see within 120 feet of yourself. Each creature within a 20-foot-radius sphere centered on that point must make a {@dc 17} Dexterity saving throw. On a failed save, a creature takes {@dice 6d6} bludgeoning damage and {@dice 6d6} fire damage, or half as much damage on a successful save. Once this property is used, it can't be used again until the next dawn."
+											"entry": "As an action, you can hold this card aloft and call down a fiery meteor to a point you can see within 120 feet of yourself. Each creature within a 20-foot-radius sphere centered on that point must make a {@dc 17} Dexterity saving throw. On a failed save, a creature takes {@dice 6d6} Bludgeoning damage and {@dice 6d6} Fire damage, or half as much damage on a successful save. Once this property is used, it can't be used again until the next dawn."
 										},
 										{
 											"type": "item",
@@ -459,7 +459,7 @@
 										{
 											"type": "item",
 											"name": "Moon",
-											"entry": "As an action, you can speak a command word while touching this card and transform into a wolflike biped for 1 minute. For that duration, you have resistance to bludgeoning, piercing, and slashing damage, and when you hit a target with a weapon or an unarmed strike, the target takes an extra {@dice 1d6} force damage. Once this property is used, it can't be used again until the next dawn."
+											"entry": "As an action, you can speak a command word while touching this card and transform into a wolflike biped for 1 minute. For that duration, you have resistance to bludgeoning, piercing, and Slashing damage, and when you hit a target with a weapon or an unarmed strike, the target takes an extra {@dice 1d6} Force damage. Once this property is used, it can't be used again until the next dawn."
 										},
 										{
 											"type": "item",
@@ -469,7 +469,7 @@
 										{
 											"type": "item",
 											"name": "Rogue",
-											"entry": "When you hit a target with a weapon attack while holding this card, you can deal an extra {@dice 6d6} force damage to that target. Once this property is used, it can't be used again until the next dawn."
+											"entry": "When you hit a target with a weapon attack while holding this card, you can deal an extra {@dice 6d6} Force damage to that target. Once this property is used, it can't be used again until the next dawn."
 										},
 										{
 											"type": "item",
@@ -734,7 +734,7 @@
 								],
 								[
 									"Flames (or Q ♣)",
-									"When you deal damage to a creature, that creature takes an extra {@dice 1d6} fire damage."
+									"When you deal damage to a creature, that creature takes an extra {@dice 1d6} Fire damage."
 								],
 								[
 									"Fool (or Joker with ™)",
@@ -778,7 +778,7 @@
 								],
 								[
 									"Skull (or J ♣)",
-									"As an action, surround yourself with a shroud of death. Until the start of your next turn, any creature that ends its turn within 5 feet of you takes {@dice 1d6} necrotic damage."
+									"As an action, surround yourself with a shroud of death. Until the start of your next turn, any creature that ends its turn within 5 feet of you takes {@dice 1d6} Necrotic damage."
 								],
 								[
 									"Star (or J {@color ♦|#ff0000})",
@@ -6693,7 +6693,7 @@
 												{
 													"type": "item",
 													"name": "Ghostly Passage",
-													"entry": "Until initiative count 20 on the next round, Wanewort can pass through solid walls, doors, ceilings, and floors as if they weren't there. She takes {@dice 1d10} force damage if she ends her turn inside an object."
+													"entry": "Until initiative count 20 on the next round, Wanewort can pass through solid walls, doors, ceilings, and floors as if they weren't there. She takes {@dice 1d10} Force damage if she ends her turn inside an object."
 												},
 												{
 													"type": "item",
@@ -8295,11 +8295,11 @@
 										],
 										[
 											"7",
-											"Knight. Spectral knights routinely fly across the sky. Whenever the characters are outdoors and become embroiled in combat in the region, one or more knights descend from the sky to help them, provided none of the characters is evil. Each round on initiative count 20 (losing initiative ties), the knights deal 9 ({@dice 2d8}) force damage to each of the characters' enemies. After the battle, the knights bow, then disappear."
+											"Knight. Spectral knights routinely fly across the sky. Whenever the characters are outdoors and become embroiled in combat in the region, one or more knights descend from the sky to help them, provided none of the characters is evil. Each round on initiative count 20 (losing initiative ties), the knights deal 9 ({@dice 2d8}) Force damage to each of the characters' enemies. After the battle, the knights bow, then disappear."
 										],
 										[
 											"8",
-											"Euryale. Natural vegetation in the region grows poisonous thorns. A creature that enters or ends its turn in {@book difficult terrain|PHB|8|Difficult Terrain} caused by this vegetation must succeed on a {@dc 12} Constitution saving throw or take 7 ({@dice 2d6}) poison damage. If this damage reduces a creature to 0 hit points, the creature instead has 1 hit point and has the {@condition petrified} condition until that condition is removed by the {@spell Greater Restoration} spell or similar magic."
+											"Euryale. Natural vegetation in the region grows poisonous thorns. A creature that enters or ends its turn in {@book difficult terrain|PHB|8|Difficult Terrain} caused by this vegetation must succeed on a {@dc 12} Constitution saving throw or take 7 ({@dice 2d6}) Poison damage. If this damage reduces a creature to 0 hit points, the creature instead has 1 hit point and has the {@condition petrified} condition until that condition is removed by the {@spell Greater Restoration} spell or similar magic."
 										],
 										[
 											"9",
@@ -8971,7 +8971,7 @@
 												],
 												[
 													"3",
-													"Excess cosmic energy overloads the telescope, causing it to explode. Each creature within 60 feet of the telescope takes {@dice 8d6} necrotic damage. Any Humanoid who survives this damage is transformed into a different kind of creature, as if it had been subject to the {@spell Reincarnate} spell."
+													"Excess cosmic energy overloads the telescope, causing it to explode. Each creature within 60 feet of the telescope takes {@dice 8d6} Necrotic damage. Any Humanoid who survives this damage is transformed into a different kind of creature, as if it had been subject to the {@spell Reincarnate} spell."
 												],
 												[
 													"4",
@@ -11675,8 +11675,8 @@
 											"page": 117,
 											"id": "205",
 											"entries": [
-												"Set into a metal tripod in the center of the room is a 3-foot-long metal rod decorated with runes and glowing with necromantic magic. The entire assembly weighs 8 pounds. This is one of three rods Gremorly set up to turn Harrowhall into a ghost trap. If the rod is removed from its tripod or destroyed, the necromantic energy fades and the rod becomes nonmagical. The rod and tripod assembly has AC 19, 5 hit points, and immunity to poison and psychic damage.",
-												"The rod is protected with a {@spell Glyph of Warding}; if anyone comes within 5 feet of the rod or anything touches it, explosive runes on the rod fill the room with acid. All creatures in the room must make a {@dc 15} Dexterity saving throw, taking {@dice 5d8} acid damage on a failed save, or half as much damage on a successful one. Once the glyph has gone off, or if it is dispelled, the ritual rod can be safely moved, destroyed, or disassembled. The glyph doesn't activate if the rod is moved without anyone touching it or approaching it, such as by using the {@spell Mage Hand} cantrip. Knocking the rod over by throwing an object at it triggers the explosive runes."
+												"Set into a metal tripod in the center of the room is a 3-foot-long metal rod decorated with runes and glowing with necromantic magic. The entire assembly weighs 8 pounds. This is one of three rods Gremorly set up to turn Harrowhall into a ghost trap. If the rod is removed from its tripod or destroyed, the necromantic energy fades and the rod becomes nonmagical. The rod and tripod assembly has AC 19, 5 hit points, and immunity to poison and Psychic damage.",
+												"The rod is protected with a {@spell Glyph of Warding}; if anyone comes within 5 feet of the rod or anything touches it, explosive runes on the rod fill the room with acid. All creatures in the room must make a {@dc 15} Dexterity saving throw, taking {@dice 5d8} Acid damage on a failed save, or half as much damage on a successful one. Once the glyph has gone off, or if it is dispelled, the ritual rod can be safely moved, destroyed, or disassembled. The glyph doesn't activate if the rod is moved without anyone touching it or approaching it, such as by using the {@spell Mage Hand} cantrip. Knocking the rod over by throwing an object at it triggers the explosive runes."
 											]
 										}
 									]
@@ -11751,7 +11751,7 @@
 											"page": 120,
 											"id": "20d",
 											"entries": [
-												"A second ritual rod, identical to the one in the armory ({@book area 3|BMT|14|3: Armory}), stands in the center of the kitchen. This rod is also protected by a {@spell Glyph of Warding}, but if triggered, the explosive runes deal cold damage instead of acid damage."
+												"A second ritual rod, identical to the one in the armory ({@book area 3|BMT|14|3: Armory}), stands in the center of the kitchen. This rod is also protected by a {@spell Glyph of Warding}, but if triggered, the explosive runes deal Cold damage instead of Acid damage."
 											]
 										},
 										{
@@ -11839,7 +11839,7 @@
 									"id": "215",
 									"entries": [
 										"This chapel is dedicated to Istus, the god of fate who created the first {@item Deck of Many Things}. Gremorly's ghost trap ritual has persisted so long without his supervision that necromantic energies have begun to gather in the chapel, corrupting it.",
-										"A statue of Istus, surrounded by a web of multicolored threads, stands behind an altar in the southern part of the room. The altar emits a pulsating dark haze; anyone who touches the altar takes 17 ({@dice 5d6}) necrotic damage and must succeed on a {@dc 15} Constitution saving throw or gain 1 level of {@condition exhaustion}. Shadows fill the corners of the room; a light source that usually provides {@quickref Vision and Light||2||bright light} provides only {@quickref Vision and Light||2||dim light} within the chapel, and a light source that normally provides {@quickref Vision and Light||2||dim light} is useless.",
+										"A statue of Istus, surrounded by a web of multicolored threads, stands behind an altar in the southern part of the room. The altar emits a pulsating dark haze; anyone who touches the altar takes 17 ({@dice 5d6}) Necrotic damage and must succeed on a {@dc 15} Constitution saving throw or gain 1 level of {@condition exhaustion}. Shadows fill the corners of the room; a light source that usually provides {@quickref Vision and Light||2||bright light} provides only {@quickref Vision and Light||2||dim light} within the chapel, and a light source that normally provides {@quickref Vision and Light||2||dim light} is useless.",
 										{
 											"type": "entries",
 											"name": "Reconsecrating the Altar",
@@ -11911,7 +11911,7 @@
 											"page": 121,
 											"id": "21d",
 											"entries": [
-												"A third ritual rod, identical to the one in the armory (see {@book area 3|BMT|14|3: Armory}), stands in the northwest corner of the room. This rod is also protected by a {@spell Glyph of Warding}, but if triggered, the explosive runes deal fire damage instead of acid damage.",
+												"A third ritual rod, identical to the one in the armory (see {@book area 3|BMT|14|3: Armory}), stands in the northwest corner of the room. This rod is also protected by a {@spell Glyph of Warding}, but if triggered, the explosive runes deal Fire damage instead of Acid damage.",
 												"{@creature Gremorly's ghost|BMT} (see the accompanying stat block) haunts the observatory. He appears as a translucent human figure wearing trousers, shoes, a long coat with wide sleeves, and a wizard's hat. He has a long beard and bushy eyebrows, and he carries a ghostly staff. Gremorly has forgotten the circumstances of his death and goes about his business as if he were still alive. He moves from one telescope to another, occasionally consulting the astronomical charts on the table or checking the ritual rod. He doesn't notice the characters unless they interact with him or the ritual rod. If the characters draw his attention, he snickers with glee. \"More fodder for my ghost army,\" he says, raising his staff. \"I hope you've made peace with your gods.\" Gremorly fights until he is destroyed."
 											]
 										},
@@ -12596,7 +12596,7 @@
 										],
 										[
 											"8",
-											"Mekkalath's presence prompts a fiery eruption. Creatures in a 5-foot-radius, 20-foot-high cylinder must succeed on a {@dc 15} Dexterity saving throw or take 17 ({@dice 5d6}) fire damage."
+											"Mekkalath's presence prompts a fiery eruption. Creatures in a 5-foot-radius, 20-foot-high cylinder must succeed on a {@dc 15} Dexterity saving throw or take 17 ({@dice 5d6}) Fire damage."
 										],
 										[
 											"9",
@@ -13214,7 +13214,7 @@
 							"page": 136,
 							"id": "242",
 							"entries": [
-								"Rectangular shafts, labeled {@book area 9|BMT|16|9: Maintenance Shaft} on map 17.2, allow detention drones to move throughout the sphere. Each shaft is protected by an iron grate, which has AC 19, 15 hit points, and immunity to poison and psychic damage. A detention drone within 10 feet of a grate can use an action to transmit a signal that shifts the grate aside. A drone that enters an open shaft can travel to any other shaft entrance in the Donjon core in {@dice 1d4} minutes.",
+								"Rectangular shafts, labeled {@book area 9|BMT|16|9: Maintenance Shaft} on map 17.2, allow detention drones to move throughout the sphere. Each shaft is protected by an iron grate, which has AC 19, 15 hit points, and immunity to poison and Psychic damage. A detention drone within 10 feet of a grate can use an action to transmit a signal that shifts the grate aside. A drone that enters an open shaft can travel to any other shaft entrance in the Donjon core in {@dice 1d4} minutes.",
 								"Any creature other than a detention drone that attempts to travel from one shaft entrance to another must make a {@dc 20} Wisdom ({@skill Survival}) check. On a failed check, the creature gets lost in the shafts for {@dice 2d4} hours before reemerging at a random shaft entrance in the Donjon core."
 							]
 						}
@@ -15601,7 +15601,7 @@
 							"entries": [
 								"The doors to this chamber are red.",
 								"Nine massive metal containers fill this sterile chamber. Each contains ten coffin-like, crystalline stasis pods, which slide in or out of their container. Each stasis pod contains an {@condition unconscious} Humanoid prisoner in a state of magical suspended animation. Most of these prisoners are {@creature Commoner||commoners}, but if you want to introduce a particular NPC to help the party or serve as an antagonist, that individual could be trapped in one of these pods. A character who drew the Donjon card from a {@item Deck of Many Things} could also be trapped here.",
-								"A stasis pod can be unlatched only from the outside. Each stasis pod is big enough to hold a Large creature and has AC 11, 15 hit points, and immunity to poison and psychic damage. If a living creature is placed in a powered, closed stasis pod for 1 minute, the creature has the {@condition unconscious} condition and is in stasis. While in stasis, the creature doesn't require air, food, or drink, and it doesn't age. If the creature is removed from the stasis pod or the stasis pod's power is shut off, the creature regains consciousness after 1 minute or once it takes damage.",
+								"A stasis pod can be unlatched only from the outside. Each stasis pod is big enough to hold a Large creature and has AC 11, 15 hit points, and immunity to poison and Psychic damage. If a living creature is placed in a powered, closed stasis pod for 1 minute, the creature has the {@condition unconscious} condition and is in stasis. While in stasis, the creature doesn't require air, food, or drink, and it doesn't age. If the creature is removed from the stasis pod or the stasis pod's power is shut off, the creature regains consciousness after 1 minute or once it takes damage.",
 								"The pods in the southwest corner were ruined when an umber hulk burst from its malfunctioning stasis pod. It smashed the pods around it in a rage, then burrowed through the wall, creating {@book area 10|BMT|16|10: Umber Hulk Tunnel}."
 							]
 						},
@@ -15621,7 +15621,7 @@
 							"page": 138,
 							"id": "24c",
 							"entries": [
-								"This chamber houses inactive detention drones. Repair bays called rewinding stations line the walls. Each rewinding station, which can hold one detention drone at a time, is a Large object with AC 11, 40 hit points, and immunity to poison and psychic damage.",
+								"This chamber houses inactive detention drones. Repair bays called rewinding stations line the walls. Each rewinding station, which can hold one detention drone at a time, is a Large object with AC 11, 40 hit points, and immunity to poison and Psychic damage.",
 								"Once per day, a drone patrol whose service time is almost expired comes here for rewinding. If engaged in combat, these drones have the {@condition unconscious} condition after {@dice 1d4 + 1} rounds."
 							]
 						},
@@ -15800,7 +15800,7 @@
 							"page": 139,
 							"id": "25c",
 							"entries": [
-								"These large halls provide access to stasis pods built into the walls, each one larger and stronger than the ones in area 5. Each can hold a Huge creature and has AC 12, 50 hit points, and immunity to poison and psychic damage. Closed pods can be opened with a blue or yellow key card.",
+								"These large halls provide access to stasis pods built into the walls, each one larger and stronger than the ones in area 5. Each can hold a Huge creature and has AC 12, 50 hit points, and immunity to poison and Psychic damage. Closed pods can be opened with a blue or yellow key card.",
 								{
 									"type": "entries",
 									"name": "18a: Western Pods",
@@ -16043,7 +16043,7 @@
 									"page": 143,
 									"id": "275",
 									"entries": [
-										"Beneath each window is a magical console that resembles a wide desk with a slanted top. Each console has AC 14, 25 hit points, and immunity to poison and psychic damage.",
+										"Beneath each window is a magical console that resembles a wide desk with a slanted top. Each console has AC 14, 25 hit points, and immunity to poison and Psychic damage.",
 										"A creature with a blue or yellow key card can use an action at the console to activate one of the following spells, targeting the simulation chamber to which the console is closest. The spell's area is restricted to the dimensions of the simulation chamber in which it is cast. Each spell can be cast once per simulation chamber per day:",
 										{
 											"type": "list",
@@ -16075,7 +16075,7 @@
 							"id": "277",
 							"entries": [
 								"Waste from {@book area 17|BMT|16|17: Trash Disposal} above arrives here to be pulverized by sloped grinding gears. Sufficiently ground-up materials fall through a screen to a conveyor belt that transfers them to the forge in {@book area 29|BMT|16|29: Forge}.",
-								"A creature that enters a space of crushing gears for the first time on a turn or starts its turn there takes 27 ({@dice 5d10}) bludgeoning damage.",
+								"A creature that enters a space of crushing gears for the first time on a turn or starts its turn there takes 27 ({@dice 5d10}) Bludgeoning damage.",
 								{
 									"type": "inset",
 									"id": "278",
@@ -16093,7 +16093,7 @@
 							"id": "279",
 							"entries": [
 								"Crushed waste and scrap metal are transferred to this forge to be melted down and poured into molds. Two {@creature Fire Elemental||fire elementals} tend the forge. They're friendly to anyone with a yellow key card, indifferent to those with a blue or red key card, and hostile to anyone without a key card.",
-								"The vat of molten metal here is 20 feet deep. A creature that enters the vat for the first time on a turn or starts its turn there takes 27 ({@dice 5d10}) fire damage."
+								"The vat of molten metal here is 20 feet deep. A creature that enters the vat for the first time on a turn or starts its turn there takes 27 ({@dice 5d10}) Fire damage."
 							]
 						},
 						{
@@ -16104,7 +16104,7 @@
 							"entries": [
 								"A drone patrol monitors this area at all times.",
 								"Conveyors transport glowing-hot metal plates from the forge to this large sorting area, where machinery rotates, flips, and folds them into smaller forms before they're sent on to area 31.",
-								"The machinery forms a shifting maze of hazards. Any creature other than a detention drone that ends its turn anywhere in this area must make a {@dc 14} Dexterity saving throw. On a failed save, the creature takes 11 ({@dice 2d10}) bludgeoning damage plus 5 ({@dice 1d10}) fire damage, is lifted above the conveyor by the machinery, and has the {@condition grappled} condition (escape {@dc 13})."
+								"The machinery forms a shifting maze of hazards. Any creature other than a detention drone that ends its turn anywhere in this area must make a {@dc 14} Dexterity saving throw. On a failed save, the creature takes 11 ({@dice 2d10}) Bludgeoning damage plus 5 ({@dice 1d10}) Fire damage, is lifted above the conveyor by the machinery, and has the {@condition grappled} condition (escape {@dc 13})."
 							]
 						},
 						{
@@ -16114,7 +16114,7 @@
 							"id": "27b",
 							"entries": [
 								"The Donjon Sphere constantly repairs itself. New metal plates, iron bars, and other construction materials are fabricated in this automated factory. Finished materials are removed from here into the maintenance shaft network, where they're handled by detention drones.",
-								"A creature that ends its turn in this area must make a {@dc 15} Dexterity saving throw. Small and smaller creatures have advantage on this save. On a failed save, the creature takes 22 ({@dice 4d10}) slashing damage as automation moves it through the maintenance shaft network; the creature ends its turn inside a random maintenance shaft somewhere on {@book map 17.2|BMT|16|Map 17.2: Donjon Core} (DM's discretion)."
+								"A creature that ends its turn in this area must make a {@dc 15} Dexterity saving throw. Small and smaller creatures have advantage on this save. On a failed save, the creature takes 22 ({@dice 4d10}) Slashing damage as automation moves it through the maintenance shaft network; the creature ends its turn inside a random maintenance shaft somewhere on {@book map 17.2|BMT|16|Map 17.2: Donjon Core} (DM's discretion)."
 							]
 						},
 						{
@@ -16124,7 +16124,7 @@
 							"id": "27c",
 							"entries": [
 								"At each corner of this rectangular set of corridors is a circular room that contains a slaad control gem mounted in a filigreed contraption atop a metal pedestal. The gems control the planar portal in {@book area 33|BMT|16|33: Portal Chamber}, which in turn generates the Donjon Sphere's fiery power core. Opening off one of the corridors is a circular chamber that holds a platform for the elevator in {@book area 19|BMT|16|19: Elevator Room}.",
-								"As an action, a character with thieves' tools can try to remove a control gem, doing so with a successful {@dc 17} Dexterity ({@skill Sleight of Hand}) check. Alternatively, a character can remove a gem by force, taking an action and making a {@dc 15} Strength ({@skill Athletics}) check. On a failed check, the pedestal unleashes an arc of lightning that deals 14 ({@dice 4d6}) lightning damage to the character who attempted to remove the gem.",
+								"As an action, a character with thieves' tools can try to remove a control gem, doing so with a successful {@dc 17} Dexterity ({@skill Sleight of Hand}) check. Alternatively, a character can remove a gem by force, taking an action and making a {@dc 15} Strength ({@skill Athletics}) check. On a failed check, the pedestal unleashes an arc of lightning that deals 14 ({@dice 4d6}) Lightning damage to the character who attempted to remove the gem.",
 								"For each control gem removed, the portal in area 33 becomes less stable, which in turn affects the sphere's power core. The lights throughout the facility start blinking, and the sphere fills with the sounds of hissing steam and groaning metal. These effects intensify with each control gem removed.",
 								"If two gems are removed, the power core at the heart of the Donjon Sphere implodes after {@dice 2d8} hours. This is reduced to {@dice 1d4} hours if three gems are removed, and to just {@dice 1d4} minutes if all four gems are removed. Replacing all four gems before the power core implodes resets the time limit.",
 								"If the power core implodes, the planar portal in area 33 expands to the size of the Donjon Sphere. The prison and all its contents are transported to the Elemental Plane of Fire, then the portal collapses on itself and disappears."
@@ -16144,7 +16144,7 @@
 									"page": 143,
 									"id": "27e",
 									"entries": [
-										"The portal in the center of this chamber is surrounded by a powerful energy field. A creature that comes within 15 feet of the portal for the first time on a turn must make a {@dc 20} Constitution saving throw, taking 55 ({@dice 10d10}) force damage on a failed saving throw, or half as much damage on a successful one.",
+										"The portal in the center of this chamber is surrounded by a powerful energy field. A creature that comes within 15 feet of the portal for the first time on a turn must make a {@dc 20} Constitution saving throw, taking 55 ({@dice 10d10}) Force damage on a failed saving throw, or half as much damage on a successful one.",
 										"Additionally, a creature that fails this saving throw or touches the portal is caught in its energy field. The creature is ejected from one of the sphere's poles (50 percent chance of either) at a speed of 1 mile per round; once free of the sphere, the creature can move normally using the rules for movement in the Astral Sea."
 									]
 								}
@@ -16324,7 +16324,7 @@
 										{
 											"type": "item",
 											"name": "Doors",
-											"entry": "Visible doors are single large cards; they are as strong as reinforced iron, with AC 19, 50 hit points, and immunity to poison and psychic damage. The card face displayed on each door corresponds to the room the door opens to."
+											"entry": "Visible doors are single large cards; they are as strong as reinforced iron, with AC 19, 50 hit points, and immunity to poison and Psychic damage. The card face displayed on each door corresponds to the room the door opens to."
 										},
 										{
 											"type": "item",
@@ -19341,7 +19341,7 @@
 											"id": "291",
 											"entries": [
 												"The crystal formation doesn't just change color; it constantly changes from one type of gemstone into another. As an action, a creature can try to carefully remove pieces of the formation with a Dexterity or Intelligence check (their choice) using jeweler's or mason's tools, or by making an attack with a melee weapon. Compare the creature's ability check or attack roll total to the Gem Shards table.",
-												"A gem of the listed value falls to the floor. If the result indicates thunder damage, a terrible shrieking accompanies the cracking crystal. Each creature in the room must make a {@dc 15} Constitution saving throw, taking the indicated damage on a failed save, or half as much damage on a successful one. After the gem formation yields a total of {@dice 3d6} gem fragments, it goes silent, turns dark gray, and can't create any more gems.",
+												"A gem of the listed value falls to the floor. If the result indicates Thunder damage, a terrible shrieking accompanies the cracking crystal. Each creature in the room must make a {@dc 15} Constitution saving throw, taking the indicated damage on a failed save, or half as much damage on a successful one. After the gem formation yields a total of {@dice 3d6} gem fragments, it goes silent, turns dark gray, and can't create any more gems.",
 												{
 													"type": "table",
 													"caption": "Gem Shards",
@@ -19412,7 +19412,7 @@
 											"page": 147,
 											"id": "294",
 											"entries": [
-												"Reflections in this room take on a life of their own, taunting the creatures who cast them. A creature that converses with its own reflection must succeed on a {@dc 12} Wisdom saving throw or take 5 ({@dice 2d4}) psychic damage.",
+												"Reflections in this room take on a life of their own, taunting the creatures who cast them. A creature that converses with its own reflection must succeed on a {@dc 12} Wisdom saving throw or take 5 ({@dice 2d4}) Psychic damage.",
 												{
 													"type": "quote",
 													"entries": [
@@ -19446,7 +19446,7 @@
 												{
 													"type": "item",
 													"name": "Hotter Ceiling",
-													"entry": "Characters inside the room take 11 ({@dice 2d10}) fire damage each round, instead of 5 ({@dice 1d10})."
+													"entry": "Characters inside the room take 11 ({@dice 2d10}) Fire damage each round, instead of 5 ({@dice 1d10})."
 												},
 												{
 													"type": "item",
@@ -19515,7 +19515,7 @@
 											"page": 148,
 											"id": "29b",
 											"entries": [
-												"As a bonus action on its turn, the chain devil can throw a Small or Medium creature {@condition restrained} by it or by an animated chain into one of the cages in the room, whereupon the cage's door slams shut and locks. Each cage is made of iron and has AC 19, 50 hit points, and immunity to poison and psychic damage. A character can pick the cage's lock with a successful {@dc 20} Dexterity check using thieves' tools. A character who succeeds on a {@dc 20} Strength ({@skill Athletics}) check bends the cage's bars enough to escape."
+												"As a bonus action on its turn, the chain devil can throw a Small or Medium creature {@condition restrained} by it or by an animated chain into one of the cages in the room, whereupon the cage's door slams shut and locks. Each cage is made of iron and has AC 19, 50 hit points, and immunity to poison and Psychic damage. A character can pick the cage's lock with a successful {@dc 20} Dexterity check using thieves' tools. A character who succeeds on a {@dc 20} Strength ({@skill Athletics}) check bends the cage's bars enough to escape."
 											]
 										},
 										{
@@ -19733,7 +19733,7 @@
 															"page": 150,
 															"id": "2b3",
 															"entries": [
-																"{@atk rw} {@hit 7} to hit, range 60 ft., the creature that triggered the attack. Hit: 22 ({@dice 4d10}) necrotic damage. In addition, any nonmagical armor or shield worn or carried by the target (50 percent chance of either if the creature has both) is partly degraded by rust, rot, or dry cracking. The armor or shield takes a permanent and cumulative \u22121 penalty to the AC it offers. Armor reduced to an AC of 10 or a shield that drops to a +0 bonus is destroyed. {@hom}The card is destroyed."
+																"{@atk rw} {@hit 7} to hit, range 60 ft., the creature that triggered the attack. Hit: 22 ({@dice 4d10}) Necrotic damage. In addition, any nonmagical armor or shield worn or carried by the target (50 percent chance of either if the creature has both) is partly degraded by rust, rot, or dry cracking. The armor or shield takes a permanent and cumulative \u22121 penalty to the AC it offers. Armor reduced to an AC of 10 or a shield that drops to a +0 bonus is destroyed. {@hom}The card is destroyed."
 															]
 														}
 													]
@@ -19865,7 +19865,7 @@
 											"page": 151,
 											"id": "2c2",
 											"entries": [
-												"The inscription on the basin reads, \"Once for reward, twice for compassion, thrice for salvation.\" A character cut by the copper knife who bleeds into the basin takes 7 ({@dice 2d6}) necrotic damage, and their hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the character finishes a long rest. This effect is a property of the basin; the knife is nonmagical.",
+												"The inscription on the basin reads, \"Once for reward, twice for compassion, thrice for salvation.\" A character cut by the copper knife who bleeds into the basin takes 7 ({@dice 2d6}) Necrotic damage, and their hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the character finishes a long rest. This effect is a property of the basin; the knife is nonmagical.",
 												"After a character bleeds into the basin, the secret door leading north to the Throne room ({@book area 16|BMT|17|16: Throne}) is revealed by a glowing outline. Repeating the bleeding process within 10 minutes, whether by the same creature or a different one, reveals the secret door to area 19. If repeated again, it reveals the secret door to area 18."
 											]
 										}
@@ -19910,7 +19910,7 @@
 											]
 										},
 										"The figure is a lawful good {@creature knight} and is a Celestial instead of a Humanoid. It implores the characters to free it, offering to protect and aid them while they explore the House of Cards. The knight is incapable of breaking its own chains.",
-										"The chains holding the knight have AC 19, 30 hit points, vulnerability to radiant damage, and immunity to poison and psychic damage. They can be broken as an action with a successful {@dc 20} Strength ({@skill Athletics}) check. They have no locks, but a spell of 3rd level or higher that creates {@quickref Vision and Light||2||bright light} destroys the chains if they are within the {@quickref Vision and Light||2||bright light}'s radius.",
+										"The chains holding the knight have AC 19, 30 hit points, vulnerability to Radiant damage, and immunity to poison and Psychic damage. They can be broken as an action with a successful {@dc 20} Strength ({@skill Athletics}) check. They have no locks, but a spell of 3rd level or higher that creates {@quickref Vision and Light||2||bright light} destroys the chains if they are within the {@quickref Vision and Light||2||bright light}'s radius.",
 										{
 											"type": "entries",
 											"name": "Secret Door",
@@ -19979,7 +19979,7 @@
 												"A being composed of swirling dust and ice hovers at the far end of the room. It booms in a hollow voice, \"Prove yourself in single combat and be rejuvenated!\""
 											]
 										},
-										"The creature is an elemental composed of comet ice and dust. It uses the stat block of an {@creature air elemental} but also has immunity to cold damage. If a single character defeats the elemental unaided, that character immediately gains the benefits of finishing a long rest."
+										"The creature is an elemental composed of comet ice and dust. It uses the stat block of an {@creature air elemental} but also has immunity to Cold damage. If a single character defeats the elemental unaided, that character immediately gains the benefits of finishing a long rest."
 									]
 								},
 								{
@@ -20963,7 +20963,7 @@
 													"page": 166,
 													"id": "2f3",
 													"entries": [
-														"When the creature dies, its body is reduced to a pile of smoldering embers in the space where it fell. The ashes take 1 minute to cool. Until then, a creature takes 3 ({@dice 1d6}) fire damage when it enters the ashes' space for the first time on a turn or starts its turn there."
+														"When the creature dies, its body is reduced to a pile of smoldering embers in the space where it fell. The ashes take 1 minute to cool. Until then, a creature takes 3 ({@dice 1d6}) Fire damage when it enters the ashes' space for the first time on a turn or starts its turn there."
 													]
 												}
 											]

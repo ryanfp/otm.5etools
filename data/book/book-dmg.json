@@ -65,7 +65,7 @@
 							"entries": [
 								"Dungeons & Dragons isn't a head-to-head competition, but it needs someone who is impartial yet involved in the game to guarantee that everyone at the table plays by the rules. As the player who creates the game world and the adventures that take place within it, the DM is a natural fit to take on the referee role.",
 								"As a referee, the DM acts as a mediator between the rules and the players. A player tells the DM what he or she wants to do, and the DM determines whether it is successful or not, in some cases asking the player to make a die roll to determine success. For example, if a player wants his or her character to take a swing at an orc, you say, \"Make an attack roll\" while looking up the orc's Armor Class.",
-								"The rules don't account for every possible situation that might arise during a typical D&D session. For example, a player might want his or her character to hurl a brazier full of hot coals into a monster's face. How you determine the outcome of this action is up to you. You might tell the player to make a Strength check, while mentally setting the {@b Difficulty Class} (DC) at 15. If the Strength check is successful, you then determine how a face full of hot coals affects the monster. You might decide that it deals {@dice 1d4} fire damage and imposes disadvantage on the monster's attack rolls until the end of its next turn. You roll the damage die (or let the player do it), and the game continues.",
+								"The rules don't account for every possible situation that might arise during a typical D&D session. For example, a player might want his or her character to hurl a brazier full of hot coals into a monster's face. How you determine the outcome of this action is up to you. You might tell the player to make a Strength check, while mentally setting the {@b Difficulty Class} (DC) at 15. If the Strength check is successful, you then determine how a face full of hot coals affects the monster. You might decide that it deals {@dice 1d4} Fire damage and imposes disadvantage on the monster's attack rolls until the end of its next turn. You roll the damage die (or let the player do it), and the game continues.",
 								"Sometimes mediating the rules means setting limits. If a player tells you, \"I want to run up and attack the orc,\" but the character doesn't have enough movement to reach the orc, you say, \"It's too far away to move up and still attack. What would you like to do instead?\" The player takes the information and comes up with a different plan.",
 								"To referee the rules, you need to know them. You don't have to memorize this book or the Player's Handbook, but you should have a clear idea of their contents so that, when a situation requires a ruling, you know where to find the proper reference.",
 								"The Player's Handbook contains the main rules you need to play the game. Part 3 of this book offers a wealth of information to help you adjudicate the rules in a wide variety of situations. Chapter 8 presents advice for using attack rolls, ability checks, and saving throws. It also includes options appropriate for certain play styles and campaigns, including guidelines for using miniatures, a system for handling chase scenes, and rules for madness. If you like to create your own stuff, such as new monsters, races, and character backgrounds, chapter 9 shows you how. That chapter also contains optional rules for unusual situations or play styles, such as the use of firearms in a fantasy setting."
@@ -3693,11 +3693,11 @@
 												],
 												[
 													"11-12",
-													"{@dice 2d10} psychic damage"
+													"{@dice 2d10} Psychic damage"
 												],
 												[
 													"13-16",
-													"{@dice 4d10} psychic damage"
+													"{@dice 4d10} Psychic damage"
 												],
 												[
 													"17-18",
@@ -11203,7 +11203,7 @@
 									"name": "Extreme Cold",
 									"page": 110,
 									"entries": [
-										"Whenever the temperature is at or below 0 degrees Fahrenheit, a creature exposed to the cold must succeed on a {@dc 10} Constitution saving throw at the end of each hour or gain one level of {@condition exhaustion}. Creatures with resistance or immunity to cold damage automatically succeed on the saving throw, as do creatures wearing cold weather gear (thick coats, gloves, and the like) and creatures naturally adapted to cold climates."
+										"Whenever the temperature is at or below 0 degrees Fahrenheit, a creature exposed to the cold must succeed on a {@dc 10} Constitution saving throw at the end of each hour or gain one level of {@condition exhaustion}. Creatures with resistance or immunity to Cold damage automatically succeed on the saving throw, as do creatures wearing cold weather gear (thick coats, gloves, and the like) and creatures naturally adapted to cold climates."
 									],
 									"id": "1d4"
 								},
@@ -11213,7 +11213,7 @@
 									"page": 110,
 									"entries": [
 										"When the temperature is at or above 100 degrees Fahrenheit, a creature exposed to the heat and without access to drinkable water must succeed on a Constitution saving throw at the end of each hour or gain one level of {@condition exhaustion}. The DC is 5 for the first hour and increases by 1 for each additional hour.",
-										"Creatures wearing medium or heavy armor, or who are clad in heavy clothing, have disadvantage on the saving throw. Creatures with resistance or immunity to fire damage automatically succeed on the saving throw, as do creatures naturally adapted to hot climates."
+										"Creatures wearing medium or heavy armor, or who are clad in heavy clothing, have disadvantage on the saving throw. Creatures with resistance or immunity to Fire damage automatically succeed on the saving throw, as do creatures naturally adapted to hot climates."
 									],
 									"id": "1d5"
 								},
@@ -11282,7 +11282,7 @@
 									"name": "Frigid Water",
 									"page": 110,
 									"entries": [
-										"A creature can be immersed in frigid water for a number of minutes equal to its Constitution score before suffering any ill effects. Each additional minute spent in frigid water requires the creature to succeed on a {@dc 10} Constitution saving throw or gain one level of {@condition exhaustion}. Creatures with resistance or immunity to cold damage automatically succeed on the saving throw, as do creatures that are naturally adapted to living in ice-cold water."
+										"A creature can be immersed in frigid water for a number of minutes equal to its Constitution score before suffering any ill effects. Each additional minute spent in frigid water requires the creature to succeed on a {@dc 10} Constitution saving throw or gain one level of {@condition exhaustion}. Creatures with resistance or immunity to Cold damage automatically succeed on the saving throw, as do creatures that are naturally adapted to living in ice-cold water."
 									],
 									"id": "1db"
 								},
@@ -11301,8 +11301,8 @@
 									"name": "Razorvine",
 									"page": 110,
 									"entries": [
-										"Razorvine is a plant that grows in wild tangles and hedges. It also clings to the sides of buildings and other surfaces as ivy does. A 10-foot-high, 10-foot-wide, 5-foot-thick wall or hedge of razorvine has AC 11, 25 hit points, and immunity to bludgeoning, piercing, and psychic damage.",
-										"When a creature comes into direct contact with razorvine for the first time on a turn, the creature must succeed on a {@dc 10} Dexterity saving throw or take 5 ({@dice 1d10}) slashing damage from the razorvine's bladelike thorns."
+										"Razorvine is a plant that grows in wild tangles and hedges. It also clings to the sides of buildings and other surfaces as ivy does. A 10-foot-high, 10-foot-wide, 5-foot-thick wall or hedge of razorvine has AC 11, 25 hit points, and immunity to bludgeoning, piercing, and Psychic damage.",
+										"When a creature comes into direct contact with razorvine for the first time on a turn, the creature must succeed on a {@dc 10} Dexterity saving throw or take 5 ({@dice 1d10}) Slashing damage from the razorvine's bladelike thorns."
 									],
 									"id": "1dd"
 								},
@@ -15686,7 +15686,7 @@
 													"rows": [
 														[
 															"01",
-															"The mixture creates a magical explosion, dealing {@dice 6d10} force damage to the mixer and {@dice 1d10} force damage to each creature within 5 feet of the mixer."
+															"The mixture creates a magical explosion, dealing {@dice 6d10} Force damage to the mixer and {@dice 1d10} Force damage to each creature within 5 feet of the mixer."
 														],
 														[
 															"02-08",
@@ -15860,7 +15860,7 @@
 													"rows": [
 														[
 															"1",
-															"A surge of magical energy deals the caster {@dice 1d6} force damage per level of the spell."
+															"A surge of magical energy deals the caster {@dice 1d6} Force damage per level of the spell."
 														],
 														[
 															"2",
@@ -18615,7 +18615,7 @@
 										],
 										[
 											"81-85",
-											"While attuned to the artifact, you deal {@dice 1d6} necrotic damage to any plant you touch that isn't a creature."
+											"While attuned to the artifact, you deal {@dice 1d6} Necrotic damage to any plant you touch that isn't a creature."
 										],
 										[
 											"86-90",
@@ -18696,11 +18696,11 @@
 										],
 										[
 											"61-65",
-											"You take {@dice 4d10} psychic damage when you become attuned to the artifact."
+											"You take {@dice 4d10} Psychic damage when you become attuned to the artifact."
 										],
 										[
 											"66-70",
-											"You take {@dice 8d10} psychic damage when you become attuned to the artifact."
+											"You take {@dice 8d10} Psychic damage when you become attuned to the artifact."
 										],
 										[
 											"71-75",
@@ -20261,7 +20261,7 @@
 									"name": "Objects and Damage Types",
 									"page": 247,
 									"entries": [
-										"Objects are immune to poison and psychic damage. You might decide that some damage types are more effective against a particular object or substance than others. For example, bludgeoning damage works well for smashing things but not for cutting through rope or leather. Paper or cloth objects might be vulnerable to fire and lightning damage. A pick can chip away stone but can't effectively cut down a tree. As always, use your best judgment."
+										"Objects are immune to poison and Psychic damage. You might decide that some damage types are more effective against a particular object or substance than others. For example, Bludgeoning damage works well for smashing things but not for cutting through rope or leather. Paper or cloth objects might be vulnerable to fire and Lightning damage. A pick can chip away stone but can't effectively cut down a tree. As always, use your best judgment."
 									],
 									"id": "2d0"
 								},
@@ -20377,7 +20377,7 @@
 							"name": "Monsters and Critical Hits",
 							"page": 248,
 							"entries": [
-								"A monster follows the same rule for critical hits as a player character. That said, if you use a monster's average damage, rather than rolling, you might wonder how to handle a critical hit. When the monster scores a critical hit, roll all the damage dice associated with the hit and add them to the average damage. For example, if a goblin normally deals 5 ({@dice 1d6 + 2}) slashing damage on a hit and scores a critical hit, it deals {@dice 1d6 + 5} slashing damage."
+								"A monster follows the same rule for critical hits as a player character. That said, if you use a monster's average damage, rather than rolling, you might wonder how to handle a critical hit. When the monster scores a critical hit, roll all the damage dice associated with the hit and add them to the average damage. For example, if a goblin normally deals 5 ({@dice 1d6 + 2}) Slashing damage on a hit and scores a critical hit, it deals {@dice 1d6 + 5} Slashing damage."
 							],
 							"id": "2d9"
 						},
@@ -20850,7 +20850,7 @@
 								"dmref": 2
 							},
 							"entries": [
-								"Different game features can affect a target at the same time. But when two or more game features have the same name, only the effects of one of them-the most potent one-apply while the durations of the effects overlap. For example, if a target is ignited by a fire elemental's {@i Fire Form} trait, the ongoing fire damage doesn't increase if the burning target is subjected to that trait again. Game features include spells, class features, feats, racial traits, monster abilities, and magic items. See the related rule in the 'Combining Magical Effects' section of chapter 10 in the {@i Player's Handbook}."
+								"Different game features can affect a target at the same time. But when two or more game features have the same name, only the effects of one of them-the most potent one-apply while the durations of the effects overlap. For example, if a target is ignited by a fire elemental's {@i Fire Form} trait, the ongoing Fire damage doesn't increase if the burning target is subjected to that trait again. Game features include spells, class features, feats, racial traits, monster abilities, and magic items. See the related rule in the 'Combining Magical Effects' section of chapter 10 in the {@i Player's Handbook}."
 							],
 							"id": "2e9"
 						}
@@ -21012,11 +21012,11 @@
 										],
 										[
 											"6",
-											"You come upon a pack of dogs fighting over food. Make a {@dc 10} Dexterity ({@skill Acrobatics}) check to get through the pack unimpeded. On a failed check, you are bitten and take {@dice 1d4} piercing damage, and the dogs count as 5 feet of {@quickref difficult terrain||3}."
+											"You come upon a pack of dogs fighting over food. Make a {@dc 10} Dexterity ({@skill Acrobatics}) check to get through the pack unimpeded. On a failed check, you are bitten and take {@dice 1d4} Piercing damage, and the dogs count as 5 feet of {@quickref difficult terrain||3}."
 										],
 										[
 											"7",
-											"You run into a brawl in progress. Make a {@dc 15} Strength ({@skill Athletics}), Dexterity ({@skill Acrobatics}), or Charisma ({@skill Intimidation}) check (your choice) to get past the brawlers unimpeded. On a failed check, you take {@dice 2d4} bludgeoning damage, and the brawlers count as 10 feet of {@quickref difficult terrain||3}."
+											"You run into a brawl in progress. Make a {@dc 15} Strength ({@skill Athletics}), Dexterity ({@skill Acrobatics}), or Charisma ({@skill Intimidation}) check (your choice) to get past the brawlers unimpeded. On a failed check, you take {@dice 2d4} Bludgeoning damage, and the brawlers count as 10 feet of {@quickref difficult terrain||3}."
 										],
 										[
 											"8",
@@ -21024,11 +21024,11 @@
 										],
 										[
 											"9",
-											"An overzealous guard (see the Monster Manual (or game statistics) mistakes you for someone else. If you move 20 feet or more on your turn, the guard makes an opportunity attack against you with a spear ({@hit 3} to hit; {@dice 1d6 + 1} piercing damage on a hit)."
+											"An overzealous guard (see the Monster Manual (or game statistics) mistakes you for someone else. If you move 20 feet or more on your turn, the guard makes an opportunity attack against you with a spear ({@hit 3} to hit; {@dice 1d6 + 1} Piercing damage on a hit)."
 										],
 										[
 											"10",
-											"You are forced to make a sharp turn to avoid colliding with something impassable. Make a {@dc 10} Dexterity saving throw to navigate the turn. On a failed save, you collide with something hard and take {@dice 1d4} bludgeoning damage."
+											"You are forced to make a sharp turn to avoid colliding with something impassable. Make a {@dc 10} Dexterity saving throw to navigate the turn. On a failed save, you collide with something hard and take {@dice 1d4} Bludgeoning damage."
 										],
 										[
 											"11-20",
@@ -21065,7 +21065,7 @@
 										],
 										[
 											"3",
-											"You run through a {@creature swarm of insects} (see the Monster Manual for game statistics, with the DM choosing whichever kind of insects makes the most sense). The swarm makes an opportunity attack against you ({@hit 3} to hit; {@dice 4d4} piercing damage on a hit)."
+											"You run through a {@creature swarm of insects} (see the Monster Manual for game statistics, with the DM choosing whichever kind of insects makes the most sense). The swarm makes an opportunity attack against you ({@hit 3} to hit; {@dice 4d4} Piercing damage on a hit)."
 										],
 										[
 											"4",
@@ -21077,7 +21077,7 @@
 										],
 										[
 											"6",
-											"A sudden drop catches you by surprise. Make a {@dc 10} Dexterity saving throw to navigate the impediment. On a failed save, you fall {@dice 1d4 × 5} feet, taking {@dice 1d6} bludgeoning damage per 10 feet fallen as normal, and land prone."
+											"A sudden drop catches you by surprise. Make a {@dc 10} Dexterity saving throw to navigate the impediment. On a failed save, you fall {@dice 1d4 × 5} feet, taking {@dice 1d6} Bludgeoning damage per 10 feet fallen as normal, and land prone."
 										],
 										[
 											"7",
@@ -21085,11 +21085,11 @@
 										],
 										[
 											"8",
-											"You are caught in a stampede of spooked animals. Make a {@dc 10} Dexterity saving throw. On a failed save, you are knocked about and take {@dice 1d4} bludgeoning damage and {@dice 1d4} piercing damage."
+											"You are caught in a stampede of spooked animals. Make a {@dc 10} Dexterity saving throw. On a failed save, you are knocked about and take {@dice 1d4} Bludgeoning damage and {@dice 1d4} Piercing damage."
 										],
 										[
 											"9",
-											"Your path takes you near a patch of razorvine. Make a {@dc 15} Dexterity saving throw or use 10 feet of movement (your choice) to avoid the razorvine. On a failed save, you take {@dice 1d10} slashing damage."
+											"Your path takes you near a patch of razorvine. Make a {@dc 15} Dexterity saving throw or use 10 feet of movement (your choice) to avoid the razorvine. On a failed save, you take {@dice 1d10} Slashing damage."
 										],
 										[
 											"10",
@@ -21252,7 +21252,7 @@
 							"name": "Injury",
 							"page": 257,
 							"entries": [
-								"Injury poison can be applied to weapons, ammunition, trap components, and other objects that deal piercing or slashing damage and remains potent until delivered through a wound or washed off. A creature that takes piercing or slashing damage from an object coated with the poison is exposed to its effects."
+								"Injury poison can be applied to weapons, ammunition, trap components, and other objects that deal piercing or Slashing damage and remains potent until delivered through a wound or washed off. A creature that takes piercing or Slashing damage from an object coated with the poison is exposed to its effects."
 							],
 							"id": "2fc"
 						},
@@ -22050,7 +22050,7 @@
 														"Making direct contact with the mind of an alien creature",
 														"Being subjected to spells that affect mental stability, such as the insanity option of the symbol spell",
 														"Passing through a demiplane built on alien physics",
-														"Resisting an effect conferred by an attack or spell that deals psychic damage"
+														"Resisting an effect conferred by an attack or spell that deals Psychic damage"
 													]
 												},
 												"A failed Sanity save might result in short-term, long-term, or indefinite madness, as described in chapter 8, \"Running the Game.\" Any time a character suffers from long-term or indefinite madness, the character's Sanity is reduced by 1. A greater restoration spell can restore Sanity lost in this way, and a character can increase his or her Sanity through level advancement."
@@ -22234,7 +22234,7 @@
 									"name": "Bomb",
 									"page": 267,
 									"entries": [
-										"As an action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must succeed on a {@dc 12} Dexterity saving throw or take {@dice 3d6} fire damage."
+										"As an action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must succeed on a {@dc 12} Dexterity saving throw or take {@dice 3d6} Fire damage."
 									],
 									"id": "32c"
 								},
@@ -22244,7 +22244,7 @@
 									"page": 267,
 									"entries": [
 										"Gunpowder is chiefly used to propel a bullet out of the barrel of a pistol or rifle, or it is formed into a bomb. Gunpowder is sold in small wooden kegs and in water-resistant powder horns.",
-										"Setting fire to a container full of gunpowder can cause it to explode, dealing fire damage to creatures within 10 feet of it ({@dice 3d6} for a powder horn, {@dice 7d6} for a keg). A successful {@dc 12} Dexterity saving throw halves the damage. Setting fire to an ounce of gunpowder causes it to flare for 1 round, shedding {@quickref Vision and Light||2||bright light} in a 30-foot radius and {@quickref Vision and Light||2||dim light} for an additional 30 feet."
+										"Setting fire to a container full of gunpowder can cause it to explode, dealing Fire damage to creatures within 10 feet of it ({@dice 3d6} for a powder horn, {@dice 7d6} for a keg). A successful {@dc 12} Dexterity saving throw halves the damage. Setting fire to an ounce of gunpowder causes it to flare for 1 round, shedding {@quickref Vision and Light||2||bright light} in a 30-foot radius and {@quickref Vision and Light||2||dim light} for an additional 30 feet."
 									],
 									"id": "32d"
 								},
@@ -22253,7 +22253,7 @@
 									"name": "Dynamite",
 									"page": 267,
 									"entries": [
-										"As an action, a creature can light a stick of dynamite and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must make a {@dc 12} Dexterity saving throw, taking {@dice 3d6} bludgeoning damage on a failed save, or half as much damage on a successful one.",
+										"As an action, a creature can light a stick of dynamite and throw it at a point up to 60 feet away. Each creature within 5 feet of that point must make a {@dc 12} Dexterity saving throw, taking {@dice 3d6} Bludgeoning damage on a failed save, or half as much damage on a successful one.",
 										"A character can bind sticks of dynamite together so they explode at the same time. Each additional stick increases the damage by {@dice 1d6} (to a maximum of {@dice 10d6}) and the burst radius by 5 feet (to a maximum of 20 feet).",
 										"Dynamite can be rigged with a longer fuse to explode after a set amount of time, usually 1 to 6 rounds. Roll initiative for the dynamite. After the set number of rounds goes by, the dynamite explodes on that initiative."
 									],
@@ -22265,7 +22265,7 @@
 									"page": 268,
 									"entries": [
 										"As an action, a character can throw a grenade at a point up to 60 feet away. With a grenade launcher, the character can propel the grenade up to 120 feet away.",
-										"Each creature within 20 feet of an exploding fragmentation grenade must make a {@dc 15} Dexterity saving throw, taking {@dice 5d6} piercing damage on a failed save, or half as much damage on a successful one.",
+										"Each creature within 20 feet of an exploding fragmentation grenade must make a {@dc 15} Dexterity saving throw, taking {@dice 5d6} Piercing damage on a failed save, or half as much damage on a successful one.",
 										"One round after a smoke grenade lands, it emits a cloud of smoke that creates a {@quickref Vision and Light||2||heavily obscured} area in a 20-foot radius. A moderate wind (at least 10 miles per hour) disperses the smoke in 4 rounds; a strong wind (20 or more miles per hour) disperses it in 1 round."
 									],
 									"id": "32f"
@@ -23087,7 +23087,7 @@
 							"entries": [
 								"Once you have an idea for a monster, you'll need statistics to represent it. The first question you should ask yourself is: Can I use statistics that already exist?",
 								"A stat block in the Monster Manual might make a good starting point for your monster. Imagine, for example, that you want to create an intelligent arboreal predator that hunts elves. There is no such monster in the Monster Manual, but the quaggoth is a savage humanoid predator with a climbing speed. You could borrow the quaggoth stat block for your new monster, changing nothing but the creature's name. You can also make minor tweaks, such as replacing the quaggoth's language, Undercommon, with one that's more appropriate, such as Elvish or Sylvan.",
-								"Need a fiery phoenix? Take the giant eagle or roc, give it immunity to fire, and allow it to deal fire damage with its attacks. Need a flying monkey? Consider a baboon with wings and a flying speed. Almost any monster you can imagine can be built using one that already exists.",
+								"Need a fiery phoenix? Take the giant eagle or roc, give it immunity to fire, and allow it to deal Fire damage with its attacks. Need a flying monkey? Consider a baboon with wings and a flying speed. Almost any monster you can imagine can be built using one that already exists.",
 								"Adapting a stat block is far less time-consuming than creating one from scratch, and there are changes you can make to an existing monster that have no effect on its challenge rating, such as swapping languages, changing its alignment, or adding special senses. However, once you change the creature's offensive or defensive ability, such as its hit points or damage, its challenge rating might need to change, as shown later.",
 								{
 									"type": "entries",
@@ -23859,15 +23859,15 @@
 									"name": "Step 9. Damage Vulnerabilities, Resistances, and Immunities",
 									"page": 277,
 									"entries": [
-										"Decide whether your monster has vulnerability, resistance, or immunity to one or more types of damage (see the Player's Handbook for descriptions of the various damage types). Assign a vulnerability, resistance, or immunity to a monster only when it's intuitive. For example, it makes sense for a monster made of molten lava to have immunity to fire damage.",
-										"Giving a monster resistances and immunities to three or more damage types (especially bludgeoning, piercing, and slashing damage) is like giving it extra hit points. However, adventurers have more resources at higher levels to counteract such defenses, making resistances and immunities less relevant at higher levels.",
+										"Decide whether your monster has vulnerability, resistance, or immunity to one or more types of damage (see the Player's Handbook for descriptions of the various damage types). Assign a vulnerability, resistance, or immunity to a monster only when it's intuitive. For example, it makes sense for a monster made of molten lava to have immunity to Fire damage.",
+										"Giving a monster resistances and immunities to three or more damage types (especially bludgeoning, piercing, and Slashing damage) is like giving it extra hit points. However, adventurers have more resources at higher levels to counteract such defenses, making resistances and immunities less relevant at higher levels.",
 										{
 											"type": "entries",
 											"name": "Effective Hit Points",
 											"page": 277,
 											"entries": [
-												"If a monster has resistance or immunity to several damage types especially bludgeoning, piercing, and slashing damage from nonmagical weapons and not all the characters in the party possess the means to counteract that resistance or immunity, you need to take these defenses into account when comparing your monster's hit points to its expected challenge rating. Using the Effective Hit Points Based on Resistances and Immunities table, apply the appropriate multiplier to the monster's hit points to determine its effective hit points for the purpose of gauging its final challenge rating. (The monster's actual hit points shouldn't change.)",
-												"For example, a monster with an expected challenge rating of 6, 150 hit points, and resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons effectively has 225 hit points (using the 1.5 multiplier for resistances) for the purpose of gauging its final challenge rating.",
+												"If a monster has resistance or immunity to several damage types especially bludgeoning, piercing, and Slashing damage from nonmagical weapons and not all the characters in the party possess the means to counteract that resistance or immunity, you need to take these defenses into account when comparing your monster's hit points to its expected challenge rating. Using the Effective Hit Points Based on Resistances and Immunities table, apply the appropriate multiplier to the monster's hit points to determine its effective hit points for the purpose of gauging its final challenge rating. (The monster's actual hit points shouldn't change.)",
+												"For example, a monster with an expected challenge rating of 6, 150 hit points, and resistance to bludgeoning, piercing, and Slashing damage from nonmagical weapons effectively has 225 hit points (using the 1.5 multiplier for resistances) for the purpose of gauging its final challenge rating.",
 												"Monsters don't normally have vulnerability to more than one or two types of damage. Vulnerabilities don't significantly affect a monster's challenge rating, unless a monster has vulnerabilities to multiple damage types that are prevalent, especially bludgeoning, piercing, and slashing. For such a strange monster, reduce its effective hit points by half. Or even better, eliminate the vulnerabilities and give the brittle monster fewer hit points."
 											],
 											"id": "35e"
@@ -23953,7 +23953,7 @@
 											"page": 277,
 											"entries": [
 												"You can start with the monster's expected challenge rating and use the Monster Statistics by Challenge Rating table to determine how much damage the monster should deal every round. The table presents a range at each challenge rating. It doesn't matter how this damage is apportioned or distributed; for example, a monster might deal the damage every round with a single attack, or the damage could be split among multiple attacks against one or more foes.",
-												"Choose the type of damage based on how you imagine the damage being delivered. For example, if the monster is attacking with razor-sharp claws, the damage it deals is probably slashing damage. If its claws are poisonous, some portion of the damage might be poison damage instead of slashing damage.",
+												"Choose the type of damage based on how you imagine the damage being delivered. For example, if the monster is attacking with razor-sharp claws, the damage it deals is probably Slashing damage. If its claws are poisonous, some portion of the damage might be Poison damage instead of Slashing damage.",
 												"If you want the damage output to vary slightly from round to round, you can translate the damage range into a single die expression (for a monster with one attack) or multiple die expressions (for a monster with multiple attacks). For example, a challenge rating 2 monster deals 15-20 damage per round. If you imagine the creature having a Strength of 18 (+4 modifier), you could give it one melee attack that deals {@dice 3d8 + 4} (average 17.5) damage, split the damage output into two separate attacks that deal {@dice 1d10 + 4} (average 9) damage each, or use any other combination where the average damage output falls within the desired range."
 											],
 											"id": "363"
@@ -23967,8 +23967,8 @@
 												"Don't worry if the damage output isn't matching up with the expected challenge rating for the monster. Other factors can affect a monster's challenge rating, as will be discussed in later steps, and you can always adjust a monster's damage output later on.",
 												"Some monsters use natural weapons, such as claws or tail spikes. Others wield manufactured weapons.",
 												"If a monster has natural weapons, you decide how much damage it deals with those attacks, as well as the type of damage. See the Monster Manual for examples.",
-												"If a monster wields a manufactured weapon, it deals damage appropriate to the weapon. For example, a greataxe in the hands of a Medium monster deals {@dice 1d12} slashing damage plus the monster's Strength modifier, as is normal for that weapon.",
-												"Big monsters typically wield oversized weapons that deal extra dice of damage on a hit. Double the weapon dice if the creature is Large, triple the weapon dice if it's Huge, and quadruple the weapon dice if it's Gargantuan. For example, a Huge giant wielding an appropriately sized greataxe deals {@dice 3d12} slashing damage (plus its Strength bonus), instead of the normal {@dice 1d12}.",
+												"If a monster wields a manufactured weapon, it deals damage appropriate to the weapon. For example, a greataxe in the hands of a Medium monster deals {@dice 1d12} Slashing damage plus the monster's Strength modifier, as is normal for that weapon.",
+												"Big monsters typically wield oversized weapons that deal extra dice of damage on a hit. Double the weapon dice if the creature is Large, triple the weapon dice if it's Huge, and quadruple the weapon dice if it's Gargantuan. For example, a Huge giant wielding an appropriately sized greataxe deals {@dice 3d12} Slashing damage (plus its Strength bonus), instead of the normal {@dice 1d12}.",
 												"A creature has disadvantage on attack rolls with a weapon that is sized for a larger attacker. You can rule that a weapon sized for an attacker two or more sizes larger is too big for the creature to use at all."
 											],
 											"id": "364"
@@ -23980,7 +23980,7 @@
 											"entries": [
 												"To determine a monster's overall damage output, take the average damage it deals with each of its attacks in a round and add them together. If a monster has different attack options, use the monster's most effective attacks to determine its damage output. For example, a fire giant can make two greatsword attacks or one rock attack in a round. The greatsword attacks deal more damage, so that attack routine determines the fire giant's damage output.",
 												"If a monster's damage output varies from round to round, calculate its damage output each round for the first three rounds of combat, and take the average. For example, a young white dragon has a multiattack routine (one bite attack and two claw attacks) that deals an average of 37 damage each round, as well as a breath weapon that deals 45 damage, or 90 if it hits two targets (and it probably will). In the first three rounds of combat, the dragon will probably get to use its breath weapon once and its multiattack routine twice, so its average damage output for the first three rounds would be (90 + 37 + 37) ÷ 3, or 54 damage (rounded down).",
-												"When calculating a monster's damage output, also account for special off-turn damage-dealing features, such as auras, reactions, legendary actions, or lair actions. For example, a balor's Fire Aura deals 10 fire damage to any creature that hits the balor with a melee attack. The aura also deals 10 fire damage to all creatures within 5 feet of the balor at the start of each of the balor's turns. If you assume that one character in the party is within 5 feet of the balor at all times, hitting it with a melee weapon every round, then the balor's damage output per round increases by 20."
+												"When calculating a monster's damage output, also account for special off-turn damage-dealing features, such as auras, reactions, legendary actions, or lair actions. For example, a balor's Fire Aura deals 10 Fire damage to any creature that hits the balor with a melee attack. The aura also deals 10 Fire damage to all creatures within 5 feet of the balor at the start of each of the balor's turns. If you assume that one character in the party is within 5 feet of the balor at all times, hitting it with a melee weapon every round, then the balor's damage output per round increases by 20."
 											],
 											"id": "365"
 										},
@@ -24572,7 +24572,7 @@
 										[
 											"Swallow",
 											"{@creature Behir}",
-											"Assume the monster swallows one creature and deals 2 rounds of acid damage to it."
+											"Assume the monster swallows one creature and deals 2 rounds of Acid damage to it."
 										],
 										[
 											"Teleport",
@@ -24779,12 +24779,12 @@
 												[
 													"Skeleton",
 													"+2 Dex, -4 Int, -4 Cha",
-													"Vulnerable to bludgeoning damage, immune to poison damage and {@condition exhaustion}, can't be poisoned, darkvision 60 ft., can't speak but understands the languages it knew in life"
+													"Vulnerable to Bludgeoning damage, immune to Poison damage and {@condition exhaustion}, can't be poisoned, darkvision 60 ft., can't speak but understands the languages it knew in life"
 												],
 												[
 													"Tiefling*",
 													"+1 Int, +2 Cha",
-													"Infernal Legacy (use challenge rating instead of level to determine spells), resistance to fire damage, darkvision 60 ft., speaks Common and Infernal"
+													"Infernal Legacy (use challenge rating instead of level to determine spells), resistance to Fire damage, darkvision 60 ft., speaks Common and Infernal"
 												],
 												[
 													"Troglodyte",
@@ -24794,7 +24794,7 @@
 												[
 													"Zombie",
 													"+1 Str, +2 Con, -6 Int, -4 Wis, -4 Cha",
-													"Undead Fortitude, immune to poison damage, can't be poisoned, darkvision 60 ft., can't speak but understands the languages it knew in life"
+													"Undead Fortitude, immune to Poison damage, can't be poisoned, darkvision 60 ft., can't speak but understands the languages it knew in life"
 												]
 											],
 											"footnotes": [
@@ -24975,7 +24975,7 @@
 									"page": 284,
 									"entries": [
 										"The easiest way to invent a new item is to tweak an existing one. If a paladin uses a flail as her main weapon, you could change a holy avenger so that it's a flail instead of a sword. You can turn a ring of the ram into a wand, or a cloak of protection into a circlet of protection, all without altering the item's properties.",
-										"Other substitutions are equally easy. An item that deals damage of one type can easily deal damage of another type. A flame tongue sword could deal lightning damage instead of fire, for example. One capability can replace another, so a potion of climbing can easily become a potion of stealth.",
+										"Other substitutions are equally easy. An item that deals damage of one type can easily deal damage of another type. A flame tongue sword could deal Lightning damage instead of fire, for example. One capability can replace another, so a potion of climbing can easily become a potion of stealth.",
 										"You can also modify an item by fusing it with properties from another item. For example, you could combine the effects of a {@i helm of comprehending languages} with those of a {@i helm of telepathy} into a single helmet. This makes the item more powerful (and probably increases its rarity), but it won't break your game.",
 										"Finally, remember the tools that are provided for modifying items in chapter 7, \"Treasure.\" Giving an item an interesting minor property, a quirk, or sentience can alter its flavor significantly."
 									],
@@ -24986,7 +24986,7 @@
 									"name": "Creating a New Item",
 									"page": 284,
 									"entries": [
-										"If modifying an item doesn't quite do the trick, you can create one from scratch. A magic item should either let a character do something he or she couldn't do before, or improve the character's ability to do something he or she can do already. For example, the ring of jumping lets its wearer jump greater distances, thus augmenting what a character can already do. A ring of the ram, however, gives a character the ability to deal force damage.",
+										"If modifying an item doesn't quite do the trick, you can create one from scratch. A magic item should either let a character do something he or she couldn't do before, or improve the character's ability to do something he or she can do already. For example, the ring of jumping lets its wearer jump greater distances, thus augmenting what a character can already do. A ring of the ram, however, gives a character the ability to deal Force damage.",
 										"The simpler your approach, the easier it is for a character to use the item in play. Giving the item charges is fine, especially if it has several different abilities, but simply deciding that an item is always active or can be used a fixed number of times per day is easier to manage.",
 										{
 											"type": "entries",
@@ -25180,7 +25180,7 @@
 											]
 										},
 										"Given that aasimar and tieflings are like two sides of the same coin, the tiefling makes a good starting point for coming up with the new race's traits. Since we want aasimar to be effective paladins and clerics, it makes sense to improve their Wisdom and Charisma instead of Intelligence and Charisma.",
-										"Like tieflings, aasimar have darkvision. Instead of resistance to fire damage, we give them resistance to radiant damage to reflect their celestial nature. However, radiant damage isn't as common as fire damage, so we give them resistance to necrotic damage as well, making them good at facing undead.",
+										"Like tieflings, aasimar have darkvision. Instead of resistance to Fire damage, we give them resistance to Radiant damage to reflect their celestial nature. However, Radiant damage isn't as common as Fire damage, so we give them resistance to Necrotic damage as well, making them good at facing undead.",
 										"The tiefling's Infernal Legacy trait is a good model for a similar trait to reflect a magical, celestial heritage, replacing the tiefling's spells with spells of similar levels that more closely match the aasimar's celestial ancestry. However, the aasimar's expanded resistance might require limiting this trait to basic utility spells.",
 										"Filling in the remaining details, we end up with the following {@race Aasimar|DMG|racial traits for the aasimar}."
 									],
@@ -27511,7 +27511,7 @@
 										],
 										[
 											"17",
-											"Poisonous gas (deals {@dice 1d6} poison damage per minute of exposure)"
+											"Poisonous gas (deals {@dice 1d6} Poison damage per minute of exposure)"
 										],
 										[
 											"18",

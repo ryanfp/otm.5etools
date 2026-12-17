@@ -13825,7 +13825,7 @@
 									"page": 197,
 									"id": "3b0",
 									"entries": [
-										"Death in dreams is less severe than in reality, but it's not without consequence. Of course, characters who are mere figments of a dreamer's imagination are simply removed from the dream. But a character dies while actually dreaming, the character receives no benefit from the rest and takes {@dice 3d6} psychic damage.",
+										"Death in dreams is less severe than in reality, but it's not without consequence. Of course, characters who are mere figments of a dreamer's imagination are simply removed from the dream. But a character dies while actually dreaming, the character receives no benefit from the rest and takes {@dice 3d6} Psychic damage.",
 										"If you want to establish more severe consequences, you can. A dreamer killed by a quori could be trapped in Dal Quor while the quori possesses their body, forcing their allies to try to rescue them from their nightmares."
 									]
 								}
@@ -15722,7 +15722,7 @@
 												],
 												[
 													"5",
-													"The creature has a supernatural ability to heal its wounds. It has the Regeneration trait: it regains hit points at the start of its turn equal to the maximum value of one of its Hit Dice. If it takes acid or fire damage, this trait doesn't function at the start of the creature's next turn. (A particular creature might be susceptible to different damage types.) The creature dies only if it starts its turn with 0 hit points and doesn't regenerate."
+													"The creature has a supernatural ability to heal its wounds. It has the Regeneration trait: it regains hit points at the start of its turn equal to the maximum value of one of its Hit Dice. If it takes acid or Fire damage, this trait doesn't function at the start of the creature's next turn. (A particular creature might be susceptible to different damage types.) The creature dies only if it starts its turn with 0 hit points and doesn't regenerate."
 												],
 												[
 													"6",
@@ -15759,7 +15759,7 @@
 												],
 												[
 													"2",
-													"A character who casts a spell must make a Constitution saving throw against the character's own spell save DC. On a failed save, the character takes psychic damage equal to the spell's level and gains one level of {@condition exhaustion}."
+													"A character who casts a spell must make a Constitution saving throw against the character's own spell save DC. On a failed save, the character takes Psychic damage equal to the spell's level and gains one level of {@condition exhaustion}."
 												],
 												[
 													"3",
@@ -16583,7 +16583,7 @@
 									"rows": [
 										[
 											"1",
-											"Spells that deal fire damage are empowered here. Such a spell of 1st level or higher cast within the zone deals fire damage as if it were cast at a level one higher than the spell slot that was expended."
+											"Spells that deal Fire damage are empowered here. Such a spell of 1st level or higher cast within the zone deals Fire damage as if it were cast at a level one higher than the spell slot that was expended."
 										],
 										[
 											"2",
@@ -16627,7 +16627,7 @@
 										],
 										[
 											"2",
-											"Clusters of radiant crystals sprout from the earth. A spell of 1st level or higher cast within 30 feet of these crystals, if it restores hit points or deals radiant damage, is treated as if it were cast at a level one higher than the spell slot that was expended."
+											"Clusters of radiant crystals sprout from the earth. A spell of 1st level or higher cast within 30 feet of these crystals, if it restores hit points or deals Radiant damage, is treated as if it were cast at a level one higher than the spell slot that was expended."
 										],
 										[
 											"3",
@@ -16674,7 +16674,7 @@
 										],
 										[
 											"4",
-											"Any spell that deals acid, cold, fire, force, lightning, or thunder damage cast within the zone instead deals one of those damage types determined at random."
+											"Any spell that deals acid, cold, fire, force, lightning, or Thunder damage cast within the zone instead deals one of those damage types determined at random."
 										]
 									]
 								}
@@ -16780,7 +16780,7 @@
 									"rows": [
 										[
 											"1",
-											"Spells that deal cold damage are empowered here. Such a spell of 1st level or higher cast within the zone deals cold damage as if it were cast at a level one higher than the spell slot that was expended."
+											"Spells that deal Cold damage are empowered here. Such a spell of 1st level or higher cast within the zone deals Cold damage as if it were cast at a level one higher than the spell slot that was expended."
 										],
 										[
 											"2",
@@ -16792,7 +16792,7 @@
 										],
 										[
 											"4",
-											"Any spell that deals fire damage deals just half the normal damage."
+											"Any spell that deals Fire damage deals just half the normal damage."
 										]
 									]
 								}
@@ -16819,7 +16819,7 @@
 									"rows": [
 										[
 											"1",
-											"Blades crafted here have a reputation for being especially fine and sharp. When a creature in the zone scores a critical hit with an attack that deals piercing or slashing damage, the attack deals one additional die of damage."
+											"Blades crafted here have a reputation for being especially fine and sharp. When a creature in the zone scores a critical hit with an attack that deals piercing or Slashing damage, the attack deals one additional die of damage."
 										],
 										[
 											"2",
@@ -20213,7 +20213,7 @@
 								"{@b Damage Immunity}. Replace the living spell's damage immunity with immunity to the type (or types) of damage dealt by the chosen spell.",
 								"{@b Magical Strike}. Replace the damage that Magical Strike deals with one type of damage dealt by the chosen spell.",
 								"{@b Spell Mimicry}. Replace the effect of Spell Mimicry with the effect of the chosen spell. If that spell requires a saving throw, use spell save DC from the replaced spell, and if the spell involves an attack roll, use the attack bonus from the living spell's Magical Strike.",
-								"For example, if you turn {@spell fireball} (a 3rd-level spell) into a living spell, customize the {@creature living lightning bolt|ERLW}. The living fireball has immunity to fire damage, instead of lightning damage; deals fire damage with its Magical Strike; and replicates {@spell fireball} with Spell Mimicry."
+								"For example, if you turn {@spell fireball} (a 3rd-level spell) into a living spell, customize the {@creature living lightning bolt|ERLW}. The living fireball has immunity to Fire damage, instead of Lightning damage; deals Fire damage with its Magical Strike; and replicates {@spell fireball} with Spell Mimicry."
 							],
 							"id": "02d"
 						}

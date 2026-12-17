@@ -3258,7 +3258,7 @@
 							"type": "item",
 							"name": "Crescent Moon",
 							"entries": [
-								"You have resistance to necrotic and radiant damage."
+								"You have resistance to necrotic and Radiant damage."
 							]
 						}
 					]
@@ -3293,7 +3293,7 @@
 							"type": "item",
 							"name": "New Moon",
 							"entries": [
-								"You momentarily emanate gloom. Each creature of your choice within 30 feet of you must succeed on a Dexterity saving throw against your spell save DC or take {@damage 3d10} necrotic damage and have its speed reduced to 0 until the end of its next turn. In addition, you become {@condition invisible} until the end of your next turn, or until immediately after you make an attack roll or cast a spell."
+								"You momentarily emanate gloom. Each creature of your choice within 30 feet of you must succeed on a Dexterity saving throw against your spell save DC or take {@damage 3d10} Necrotic damage and have its speed reduced to 0 until the end of its next turn. In addition, you become {@condition invisible} until the end of your next turn, or until immediately after you make an attack roll or cast a spell."
 							]
 						},
 						{
@@ -3660,7 +3660,7 @@
 						],
 						[
 							"65-66",
-							"Up to three creatures you choose within 30 feet of you take {@damage 4d10} lightning damage."
+							"Up to three creatures you choose within 30 feet of you take {@damage 4d10} Lightning damage."
 						],
 						[
 							"67-68",
@@ -3696,7 +3696,7 @@
 						],
 						[
 							"83-84",
-							"Each creature within 30 feet of you takes {@damage 1d10} necrotic damage. You regain hit points equal to the sum of the necrotic damage dealt."
+							"Each creature within 30 feet of you takes {@damage 1d10} Necrotic damage. You regain hit points equal to the sum of the Necrotic damage dealt."
 						],
 						[
 							"85-86",
@@ -3720,7 +3720,7 @@
 						],
 						[
 							"95-96",
-							"You and all creatures within 30 feet of you gain vulnerability to piercing damage for the next minute."
+							"You and all creatures within 30 feet of you gain vulnerability to Piercing damage for the next minute."
 						],
 						[
 							"97-98",
@@ -3942,7 +3942,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 6th-level Aberrant Mind feature}",
-				"You gain resistance to psychic damage, and you have advantage on saving throws against being {@condition charmed} or {@condition frightened}."
+				"You gain resistance to Psychic damage, and you have advantage on saving throws against being {@condition charmed} or {@condition frightened}."
 			]
 		},
 		{
@@ -3981,7 +3981,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 18th-level Aberrant Mind feature}",
-				"You can unleash your aberrant power as a space-warping anomaly. As an action, you can teleport to an unoccupied space you can see within 120 feet of you. Immediately after you disappear, each creature within 30 feet of the space you left must make a Strength saving throw against your spell save DC. On a failed save, a creature takes {@damage 3d10} force damage and is pulled straight toward the space you left, ending in an unoccupied space as close to your former space as possible. On a successful save, the creature takes half as much damage and isn't pulled.",
+				"You can unleash your aberrant power as a space-warping anomaly. As an action, you can teleport to an unoccupied space you can see within 120 feet of you. Immediately after you disappear, each creature within 30 feet of the space you left must make a Strength saving throw against your spell save DC. On a failed save, a creature takes {@damage 3d10} Force damage and is pulled straight toward the space you left, ending in an unoccupied space as close to your former space as possible. On a successful save, the creature takes half as much damage and isn't pulled.",
 				"Once you use this feature, you can't do so again until you finish a long rest, unless you spend 5 sorcery points to use it again."
 			]
 		},
@@ -4389,7 +4389,7 @@
 			"level": 1,
 			"header": 1,
 			"entries": [
-				"Starting at 1st level, your existence in a twilight state between life and death makes you difficult to defeat. When damage reduces you to 0 hit points, you can make a Charisma saving throw ({@dc 5} + the damage taken). On a success, you instead drop to 1 hit point. You can't use this feature if you are reduced to 0 hit points by radiant damage or by a critical hit.",
+				"Starting at 1st level, your existence in a twilight state between life and death makes you difficult to defeat. When damage reduces you to 0 hit points, you can make a Charisma saving throw ({@dc 5} + the damage taken). On a success, you instead drop to 1 hit point. You can't use this feature if you are reduced to 0 hit points by Radiant damage or by a critical hit.",
 				"After the saving throw succeeds, you can't use this feature again until you finish a long rest."
 			]
 		},
@@ -4414,7 +4414,7 @@
 					"items": [
 						"The hound is size Medium, not Large, and it counts as a monstrosity, not a beast.",
 						"It appears with a number of temporary hit points equal to half your sorcerer level.",
-						"It can move through other creatures and objects as if they were {@quickref difficult terrain||3}. The hound takes 5 force damage if it ends its turn inside an object.",
+						"It can move through other creatures and objects as if they were {@quickref difficult terrain||3}. The hound takes 5 Force damage if it ends its turn inside an object.",
 						"At the start of its turn, the hound automatically knows its target's location. If the target was hidden, it is no longer hidden from the hound."
 					]
 				},
@@ -4450,7 +4450,7 @@
 				"amount": 6
 			},
 			"entries": [
-				"Starting at 18th level, you can spend 6 sorcery points as a bonus action to magically transform yourself into a shadowy form. In this form, you have resistance to all damage except force and radiant damage, and you can move through other creatures and objects as if they were {@quickref difficult terrain||3}. You take 5 force damage if you end your turn inside an object.",
+				"Starting at 18th level, you can spend 6 sorcery points as a bonus action to magically transform yourself into a shadowy form. In this form, you have resistance to all damage except force and Radiant damage, and you can move through other creatures and objects as if they were {@quickref difficult terrain||3}. You take 5 Force damage if you end your turn inside an object.",
 				"You remain in this form for 1 minute. It ends early if you are {@condition incapacitated}, if you die, or if you dismiss it as a bonus action."
 			]
 		},
@@ -4515,7 +4515,7 @@
 			"level": 6,
 			"header": 2,
 			"entries": [
-				"At 6th level, you gain resistance to lightning and thunder damage. In addition, whenever you start casting a spell of 1st level or higher that deals lightning or thunder damage, stormy magic erupts from you. This eruption causes creatures of your choice that you can see within 10 feet of you to take lightning or thunder damage (choose each time this ability activates) equal to half your sorcerer level."
+				"At 6th level, you gain resistance to lightning and Thunder damage. In addition, whenever you start casting a spell of 1st level or higher that deals lightning or Thunder damage, stormy magic erupts from you. This eruption causes creatures of your choice that you can see within 10 feet of you to take lightning or Thunder damage (choose each time this ability activates) equal to half your sorcerer level."
 			]
 		},
 		{
@@ -4545,7 +4545,7 @@
 			"level": 14,
 			"header": 2,
 			"entries": [
-				"Starting at 14th level, when you are hit by a melee attack, you can use your reaction to deal lightning damage to the attacker. The damage equals your sorcerer level. The attacker must also make a Strength saving throw against your sorcerer spell save DC. On a failed save, the attacker is pushed in a straight line up to 20 feet away from you."
+				"Starting at 14th level, when you are hit by a melee attack, you can use your reaction to deal Lightning damage to the attacker. The damage equals your sorcerer level. The attacker must also make a Strength saving throw against your sorcerer spell save DC. On a failed save, the attacker is pushed in a straight line up to 20 feet away from you."
 			]
 		},
 		{
@@ -4559,7 +4559,7 @@
 			"level": 18,
 			"header": 2,
 			"entries": [
-				"At 18th level, you gain immunity to lightning and thunder damage.",
+				"At 18th level, you gain immunity to lightning and Thunder damage.",
 				"You also gain a magical flying speed of 60 feet. As an action, you can reduce your flying speed to 30 feet for 1 hour and choose a number of creatures within 30 feet of you equal to 3 + your Charisma modifier. The chosen creatures gain a magical flying speed of 30 feet for 1 hour. Once you reduce your flying speed in this way, you can't do so again until you finish a short or long rest."
 			]
 		},

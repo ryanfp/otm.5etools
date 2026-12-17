@@ -564,7 +564,7 @@
 										{
 											"type": "item",
 											"name": "Footlockers",
-											"entry": "Beneath each bed is a footlocker. The footlockers are iron and have AC 19, 18 hit points, and immunity to poison and psychic damage."
+											"entry": "Beneath each bed is a footlocker. The footlockers are iron and have AC 19, 18 hit points, and immunity to poison and Psychic damage."
 										},
 										{
 											"type": "item",
@@ -1000,12 +1000,12 @@
 								{
 									"type": "item",
 									"name": "Doors",
-									"entry": "The ship's doors are made of wood and have AC 15, 18 hit points, and immunity to poison and psychic damage. A lock can be picked with a successful {@dc 15} Dexterity check made using thieves' tools, or the door can be forced open with a successful {@dc 20} Strength (Athletics) check."
+									"entry": "The ship's doors are made of wood and have AC 15, 18 hit points, and immunity to poison and Psychic damage. A lock can be picked with a successful {@dc 15} Dexterity check made using thieves' tools, or the door can be forced open with a successful {@dc 20} Strength (Athletics) check."
 								},
 								{
 									"type": "item",
 									"name": "Footlockers",
-									"entry": "Footlockers on the ship are iron and have AC 19, 18 hit points, and immunity to poison and psychic damage."
+									"entry": "Footlockers on the ship are iron and have AC 19, 18 hit points, and immunity to poison and Psychic damage."
 								},
 								{
 									"type": "item",
@@ -1770,12 +1770,12 @@
 								{
 									"type": "item",
 									"name": "Doors",
-									"entry": "The ship's doors are made of wood and have AC 15, 18 hit points, and immunity to poison and psychic damage. A lock can be picked with a successful {@dc 15} Dexterity check made using thieves' tools, or the door can be forced open with a successful {@dc 20} Strength (Athletics) check."
+									"entry": "The ship's doors are made of wood and have AC 15, 18 hit points, and immunity to poison and Psychic damage. A lock can be picked with a successful {@dc 15} Dexterity check made using thieves' tools, or the door can be forced open with a successful {@dc 20} Strength (Athletics) check."
 								},
 								{
 									"type": "item",
 									"name": "Footlockers",
-									"entry": "Footlockers on the ship are iron and have AC 19, 18 hit points, and immunity to poison and psychic damage."
+									"entry": "Footlockers on the ship are iron and have AC 19, 18 hit points, and immunity to poison and Psychic damage."
 								},
 								{
 									"type": "item",

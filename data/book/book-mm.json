@@ -1372,7 +1372,7 @@
 									"name": "Damage Resistances",
 									"page": 85,
 									"entries": [
-										"The dragon has resistance to necrotic damage."
+										"The dragon has resistance to Necrotic damage."
 									],
 									"id": "04c"
 								},
@@ -1417,7 +1417,7 @@
 									"name": "New Action: Bite",
 									"page": 85,
 									"entries": [
-										"If the dragon deals acid, cold, fire, lightning, or poison damage with its bite, change that damage type to necrotic."
+										"If the dragon deals acid, cold, fire, lightning, or Poison damage with its bite, change that damage type to necrotic."
 									],
 									"id": "051"
 								},
@@ -1426,7 +1426,7 @@
 									"name": "New Action: Shadow Breath",
 									"page": 85,
 									"entries": [
-										"Any damage-dealing breath weapon possessed by the dragon deals necrotic damage instead of its original damage type. A humanoid reduced to 0 hit points by this damage dies, and an undead shadow rises from its corpse and acts immediately after the dragon in the initiative count. The shadow is under the dragon's control."
+										"Any damage-dealing breath weapon possessed by the dragon deals Necrotic damage instead of its original damage type. A humanoid reduced to 0 hit points by this damage dies, and an undead shadow rises from its corpse and acts immediately after the dragon in the initiative count. The shadow is under the dragon's control."
 									],
 									"id": "052"
 								}
@@ -1582,7 +1582,7 @@
 									"name": "Lost Characteristics",
 									"page": 230,
 									"entries": [
-										"The servant loses its original saving throw and skill bonuses, special senses, and special traits. It loses any action that isn't Multiattack or a melee weapon attack that deals bludgeoning, piercing, or slashing damage. If it has an action or a melee weapon attack that deals some other type of damage, it loses the ability to deal damage of that type, unless the damage comes from a piece of equipment, such as a magic item."
+										"The servant loses its original saving throw and skill bonuses, special senses, and special traits. It loses any action that isn't Multiattack or a melee weapon attack that deals bludgeoning, piercing, or Slashing damage. If it has an action or a melee weapon attack that deals some other type of damage, it loses the ability to deal damage of that type, unless the damage comes from a piece of equipment, such as a magic item."
 									],
 									"id": "05d"
 								},
@@ -1654,7 +1654,7 @@
 									"name": "Attacks",
 									"page": 230,
 									"entries": [
-										"If the servant has no other means of dealing damage, it can use its fists or limbs to make unarmed strikes. On a hit, an unarmed strike deals bludgeoning damage equal to {@dice 1d4} + the servant's Strength modifier, or, if the servant is Large, {@dice 2d4} + its Strength modifier."
+										"If the servant has no other means of dealing damage, it can use its fists or limbs to make unarmed strikes. On a hit, an unarmed strike deals Bludgeoning damage equal to {@dice 1d4} + the servant's Strength modifier, or, if the servant is Large, {@dice 2d4} + its Strength modifier."
 									],
 									"id": "065"
 								}

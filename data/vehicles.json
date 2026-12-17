@@ -33,7 +33,7 @@
 			"entries": [
 				"This item first appears to be a Large sealed iron barrel weighing 500 pounds. The barrel has a hidden catch, which can be found with a successful {@dc 20} Intelligence ({@skill Investigation}) check. Releasing the catch unlocks a hatch at one end of the barrel, allowing two Medium or smaller creatures to crawl inside. Ten levers are set in a row at the far end, each in a neutral position, able to move either up or down. When certain levers are used, the apparatus transforms to resemble a giant lobster.",
 				"To be used as a vehicle, the apparatus requires one pilot. While the apparatus's hatch is closed, the compartment is airtight and watertight. The compartment holds enough air for 10 hours of breathing, divided by the number of breathing creatures inside.",
-				"The apparatus floats on water. It can also go underwater to a depth of 900 feet. Below that, the vehicle takes {@damage 2d6} bludgeoning damage per minute from pressure.",
+				"The apparatus floats on water. It can also go underwater to a depth of 900 feet. Below that, the vehicle takes {@damage 2d6} Bludgeoning damage per minute from pressure.",
 				"A creature in the compartment can use an action to move as many as two of the apparatus's levers up or down. After each use, a lever goes back to its neutral position. Each lever, from left to right, functions as shown in the Apparatus of Kwalish Levers table.",
 				{
 					"type": "table",
@@ -71,7 +71,7 @@
 						],
 						[
 							"5",
-							"Each extended claw makes the following melee weapon attack: {@hit 8} to hit, reach 5 ft., one target. {@h} 7 ({@damage 2d6}) bludgeoning damage.",
+							"Each extended claw makes the following melee weapon attack: {@hit 8} to hit, reach 5 ft., one target. {@h} 7 ({@damage 2d6}) Bludgeoning damage.",
 							"Each extended claw makes the following melee weapon attack: {@hit 8} to hit, reach 5 ft., one target. {@h} The target is {@condition grappled} (escape {@dc 15})."
 						],
 						[
@@ -261,7 +261,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -287,7 +287,7 @@
 						{
 							"name": "Cannon Ball",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 600/2,400 ft., one target. {@h}88 ({@damage 16d10}) bludgeoning damage."
+								"{@atk rw} {@hit 6} to hit, range 600/2,400 ft., one target. {@h}88 ({@damage 16d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -349,7 +349,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -375,7 +375,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -429,7 +429,7 @@
 				{
 					"name": "Crushing Wheels",
 					"entries": [
-						"The Demon Grinder can move through the space of any Large or smaller creature. When it does, the creature must succeed on a {@dc 11} Dexterity saving throw or take 22 ({@damage 4d10}) bludgeoning damage and be knocked {@condition prone}. If the creature was already {@condition prone}, it takes an extra 22 ({@damage 4d10}) bludgeoning damage. This trait can't be used against a particular creature more than once each turn."
+						"The Demon Grinder can move through the space of any Large or smaller creature. When it does, the creature must succeed on a {@dc 11} Dexterity saving throw or take 22 ({@damage 4d10}) Bludgeoning damage and be knocked {@condition prone}. If the creature was already {@condition prone}, it takes an extra 22 ({@damage 4d10}) Bludgeoning damage. This trait can't be used against a particular creature more than once each turn."
 					]
 				},
 				{
@@ -455,19 +455,19 @@
 				{
 					"name": "Chomper (Requires 1 Crew and Grants Half Cover)",
 					"entries": [
-						"{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}25 ({@damage 6d6 + 4}) piercing damage. A target reduced to 0 hit points by this damage is ground to bits and spit out through pipes on both sides of the Demon Grinder. Any nonmagical items the target was holding or carrying are destroyed as well."
+						"{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}25 ({@damage 6d6 + 4}) Piercing damage. A target reduced to 0 hit points by this damage is ground to bits and spit out through pipes on both sides of the Demon Grinder. Any nonmagical items the target was holding or carrying are destroyed as well."
 					]
 				},
 				{
 					"name": "Wrecking Ball (Requires 1 Crew and Grants Half Cover)",
 					"entries": [
-						"{@atk mw} {@hit 9} to hit, reach 15 ft., one target. {@h}40 ({@damage 8d8 + 4}) bludgeoning damage. Double the damage if the target is an object or a structure."
+						"{@atk mw} {@hit 9} to hit, reach 15 ft., one target. {@h}40 ({@damage 8d8 + 4}) Bludgeoning damage. Double the damage if the target is an object or a structure."
 					]
 				},
 				{
 					"name": "2 Harpoon Flingers (Each Station Requires 1 Crew and Grants Half Cover)",
 					"entries": [
-						"{@atk rw} {@hit 5} to hit, range 120 ft., one target. {@h}9 ({@damage 2d8}) piercing damage."
+						"{@atk rw} {@hit 5} to hit, range 120 ft., one target. {@h}9 ({@damage 2d8}) Piercing damage."
 					]
 				}
 			],
@@ -609,7 +609,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -635,7 +635,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -738,7 +738,7 @@
 					"ac": 15,
 					"hp": 50,
 					"entries": [
-						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 					]
 				},
 				{
@@ -747,7 +747,7 @@
 					"ac": 15,
 					"hp": 100,
 					"entries": [
-						"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+						"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 					]
 				},
 				{
@@ -849,7 +849,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -876,7 +876,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -895,7 +895,7 @@
 						{
 							"name": "Blunt Ram",
 							"entries": [
-								"{@atk mw} {@hit 8} to hit, range 0 ft. one object or Gargantuan creature. {@h}88 ({@damage 16d10}) bludgeoning damage. The hammerhead ship takes half as much damage and comes to a dead stop. {@m}The attack deals no damage, the target moves into the nearest unoccupied space that isn't in the hammerhead ship's path, and the hammerhead ship can continue moving if it has any movement left."
+								"{@atk mw} {@hit 8} to hit, range 0 ft. one object or Gargantuan creature. {@h}88 ({@damage 16d10}) Bludgeoning damage. The hammerhead ship takes half as much damage and comes to a dead stop. {@m}The attack deals no damage, the target moves into the nearest unoccupied space that isn't in the hammerhead ship's path, and the hammerhead ship can continue moving if it has any movement left."
 							]
 						}
 					]
@@ -997,7 +997,7 @@
 					"ac": 15,
 					"hp": 50,
 					"entries": [
-						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage.",
+						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage.",
 						"Keelboats typically include a ballista only when they are equipped for combat."
 					]
 				}
@@ -1086,7 +1086,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -1106,7 +1106,7 @@
 						{
 							"name": "Grappling Jaws",
 							"entries": [
-								"{@atk mw} {@hit 6} to hit, reach 10 ft., one ship or Gargantuan creature. {@h}22 ({@damage 4d10}) piercing damage, and the speed of the lamprey ship and the target become 0 until the grapple ends. As an action, a creature can use the grappling jaws' controls to release the target. Otherwise, the effect ends when the target or the lamprey ship drops to 0 hit points."
+								"{@atk mw} {@hit 6} to hit, reach 10 ft., one ship or Gargantuan creature. {@h}22 ({@damage 4d10}) Piercing damage, and the speed of the lamprey ship and the target become 0 until the grapple ends. As an action, a creature can use the grappling jaws' controls to release the target. Otherwise, the effect ends when the target or the lamprey ship drops to 0 hit points."
 							]
 						}
 					]
@@ -1170,7 +1170,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -1577,7 +1577,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -1603,7 +1603,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -1622,7 +1622,7 @@
 						{
 							"name": "Grappling Tentacles",
 							"entries": [
-								"{@atk mw} {@hit 8} to hit, reach 30 ft., one Huge or Gargantuan target. {@h}22 ({@damage 4d10}) bludgeoning damage, and the nautiloid's speed becomes 0 until its spelljammer uses an action to release the target. If the target is a creature, it is {@condition grappled} (escape {@dc 16}). If the target is another ship, the target's speed becomes 0 until the nautiloid releases it, or until the target or the nautiloid drops to 0 hit points."
+								"{@atk mw} {@hit 8} to hit, reach 30 ft., one Huge or Gargantuan target. {@h}22 ({@damage 4d10}) Bludgeoning damage, and the nautiloid's speed becomes 0 until its spelljammer uses an action to release the target. If the target is a creature, it is {@condition grappled} (escape {@dc 16}). If the target is another ship, the target's speed becomes 0 until the nautiloid releases it, or until the target or the nautiloid drops to 0 hit points."
 							]
 						},
 						{
@@ -1691,7 +1691,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -1717,7 +1717,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -1888,7 +1888,7 @@
 					"ac": 15,
 					"hp": 50,
 					"entries": [
-						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 					]
 				},
 				{
@@ -1896,7 +1896,7 @@
 					"ac": 15,
 					"hp": 100,
 					"entries": [
-						"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+						"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 					]
 				}
 			],
@@ -1980,7 +1980,7 @@
 				{
 					"name": "Crushing Wheels",
 					"entries": [
-						"The Scavenger can move through the space of any Large or smaller creature. When it does, the creature must succeed on a {@dc 12} Dexterity saving throw or take 16 ({@damage 3d10}) bludgeoning damage and be knocked {@condition prone}. If the creature was already {@condition prone}, it takes an extra 16 ({@damage 3d10}) bludgeoning damage. This trait can't be used against a particular creature more than once each turn."
+						"The Scavenger can move through the space of any Large or smaller creature. When it does, the creature must succeed on a {@dc 12} Dexterity saving throw or take 16 ({@damage 3d10}) Bludgeoning damage and be knocked {@condition prone}. If the creature was already {@condition prone}, it takes an extra 16 ({@damage 3d10}) Bludgeoning damage. This trait can't be used against a particular creature more than once each turn."
 					]
 				},
 				{
@@ -2012,7 +2012,7 @@
 				{
 					"name": "2 Harpoon Flingers (Each Station Requires 1 Crew and Grants Half Cover)",
 					"entries": [
-						"{@atk rw} {@hit 6} to hit, range 120 ft., one target. {@h}10 ({@damage 2d8 + 1}) piercing damage."
+						"{@atk rw} {@hit 6} to hit, range 120 ft., one target. {@h}10 ({@damage 2d8 + 1}) Piercing damage."
 					]
 				}
 			],
@@ -2075,7 +2075,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -2096,7 +2096,7 @@
 						{
 							"name": "Claw",
 							"entries": [
-								"{@atk mw} {@hit 3} to hit, reach 20 ft., one target. {@h}11 ({@damage 2d10}) bludgeoning damage. If the target is a Huge or smaller creature, it is also {@condition grappled} (escape {@dc 13}). Until this grapple ends, the creature takes 11 ({@damage 2d10}) bludgeoning damage at the start of each of its turns."
+								"{@atk mw} {@hit 3} to hit, reach 20 ft., one target. {@h}11 ({@damage 2d10}) Bludgeoning damage. If the target is a Huge or smaller creature, it is also {@condition grappled} (escape {@dc 13}). Until this grapple ends, the creature takes 11 ({@damage 2d10}) Bludgeoning damage at the start of each of its turns."
 							]
 						}
 					]
@@ -2122,7 +2122,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -2186,7 +2186,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -2205,7 +2205,7 @@
 						{
 							"name": "Piercing Ram",
 							"entries": [
-								"{@atk mw} {@hit 8} to hit, range 0 ft., one object or Gargantuan creature. {@h}88 ({@damage 16d10}) piercing damage. The shrike ship takes half as much damage and comes to a dead stop. Miss: The attack deals no damage, the target moves into the nearest unoccupied space that isn't in the shrike ship's path, and the shrike ship can continue moving if it has any movement left."
+								"{@atk mw} {@hit 8} to hit, range 0 ft., one object or Gargantuan creature. {@h}88 ({@damage 16d10}) Piercing damage. The shrike ship takes half as much damage and comes to a dead stop. Miss: The attack deals no damage, the target moves into the nearest unoccupied space that isn't in the shrike ship's path, and the shrike ship can continue moving if it has any movement left."
 							]
 						}
 					]
@@ -2269,7 +2269,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -2295,7 +2295,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -2359,7 +2359,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -2385,7 +2385,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -2404,7 +2404,7 @@
 						{
 							"name": "Piercing Ram",
 							"entries": [
-								"{@atk mw} {@hit 8} to hit, range 0 ft. one object or Gargantuan creature. {@h}88 ({@damage 16d10}) piercing damage. The squid ship takes half as much damage and comes to a dead stop. {@m}The attack deals no damage, the target moves into the nearest unoccupied space that isn't in the squid ship's path, and the squid ship can continue moving if it has any movement left."
+								"{@atk mw} {@hit 8} to hit, range 0 ft. one object or Gargantuan creature. {@h}88 ({@damage 16d10}) Piercing damage. The squid ship takes half as much damage and comes to a dead stop. {@m}The attack deals no damage, the target moves into the nearest unoccupied space that isn't in the squid ship's path, and the squid ship can continue moving if it has any movement left."
 							]
 						}
 					]
@@ -2480,13 +2480,13 @@
 				{
 					"name": "Slam",
 					"entries": [
-						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}9 ({@damage 1d10 + 4}) bludgeoning damage."
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}9 ({@damage 1d10 + 4}) Bludgeoning damage."
 					]
 				},
 				{
 					"name": "Shoulder-Mounted Crossbow",
 					"entries": [
-						"{@atk rw} {@hit 2} to hit, range 30/120 ft., one target. {@h}6 ({@damage 1d12}) piercing damage."
+						"{@atk rw} {@hit 2} to hit, range 30/120 ft., one target. {@h}6 ({@damage 1d12}) Piercing damage."
 					]
 				}
 			],
@@ -2546,7 +2546,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -2572,7 +2572,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -2750,7 +2750,7 @@
 				{
 					"name": "Crushing Wheels",
 					"entries": [
-						"The Tormentor can move through the space of any Medium or smaller creature. When it does, the creature must succeed on a {@dc 13} Dexterity saving throw or take 11 ({@damage 2d10}) bludgeoning damage and be knocked {@condition prone}.If the creature was already {@condition prone}, it takes an extra 11 ({@damage 2d10}) bludgeoning damage.This trait can't be used against a particular creature more than once each turn."
+						"The Tormentor can move through the space of any Medium or smaller creature. When it does, the creature must succeed on a {@dc 13} Dexterity saving throw or take 11 ({@damage 2d10}) Bludgeoning damage and be knocked {@condition prone}.If the creature was already {@condition prone}, it takes an extra 11 ({@damage 2d10}) Bludgeoning damage.This trait can't be used against a particular creature more than once each turn."
 					]
 				},
 				{
@@ -2768,7 +2768,7 @@
 				{
 					"name": "Raking Scythes",
 					"entries": [
-						"When the Tormentor moves within 5 feet of a creature that isn't {@condition prone} or another vehicle for the first time on a turn, it can rake the creature or vehicle with its protruding blades for 13 ({@damage 2d10 + 2}) slashing damage. A creature moves out of the way and takes no damage if it succeeds on a {@dc 13} Dexterity saving throw.A vehicle moves out of the way and takes no damage if its driver succeeds on the saving throw."
+						"When the Tormentor moves within 5 feet of a creature that isn't {@condition prone} or another vehicle for the first time on a turn, it can rake the creature or vehicle with its protruding blades for 13 ({@damage 2d10 + 2}) Slashing damage. A creature moves out of the way and takes no damage if it succeeds on a {@dc 13} Dexterity saving throw.A vehicle moves out of the way and takes no damage if its driver succeeds on the saving throw."
 					]
 				}
 			],
@@ -2782,7 +2782,7 @@
 				{
 					"name": "Harpoon Flinger (Requires 1 Crew and Grants Half Cover)",
 					"entries": [
-						"{@atk rw} {@hit 7} to hit, range 120 ft., one target. {@h}11 ({@damage 2d8 + 2}) piercing damage."
+						"{@atk rw} {@hit 7} to hit, range 120 ft., one target. {@h}11 ({@damage 2d8 + 2}) Piercing damage."
 					]
 				}
 			],
@@ -2855,7 +2855,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -2881,7 +2881,7 @@
 						{
 							"name": "Mangonel Stone",
 							"entries": [
-								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+								"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 feet of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 							]
 						}
 					]
@@ -2937,7 +2937,7 @@
 						{
 							"name": "Destructive Ray",
 							"entries": [
-								"{@atk rs} {@hit 8} to hit, range 120/480 ft., one target. {@h}35 ({@damage 10d6}) force damage."
+								"{@atk rs} {@hit 8} to hit, range 120/480 ft., one target. {@h}35 ({@damage 10d6}) Force damage."
 							]
 						}
 					]
@@ -2997,13 +2997,13 @@
 				{
 					"name": "2 Harpoon Guns (Each Station Requires 1 Crew)",
 					"entries": [
-						"{@atk rw} {@hit 6} to hit, range 120 ft., one target. {@h}10 ({@damage 2d8 + 1}) piercing damage."
+						"{@atk rw} {@hit 6} to hit, range 120 ft., one target. {@h}10 ({@damage 2d8 + 1}) Piercing damage."
 					]
 				},
 				{
 					"name": "Infernal Screamer (Requires 1 Crew)",
 					"entries": [
-						"One target the operator can see within 120 feet of itself must make a {@dc 15} Wisdom saving throw, taking 26 ({@damage 4d12}) psychic damage on a failed save or half as much damage on a successful one."
+						"One target the operator can see within 120 feet of itself must make a {@dc 15} Wisdom saving throw, taking 26 ({@damage 4d12}) Psychic damage on a failed save or half as much damage on a successful one."
 					]
 				}
 			],
@@ -3102,7 +3102,7 @@
 					"ac": 15,
 					"hp": 50,
 					"entries": [
-						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+						"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 					]
 				},
 				{
@@ -3111,7 +3111,7 @@
 					"ac": 15,
 					"hp": 100,
 					"entries": [
-						"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) bludgeoning damage."
+						"{@atk rw} {@hit 5} to hit, range 200/800 ft. (can't hit targets within 60 ft. of it), one target. {@h}27 ({@damage 5d10}) Bludgeoning damage."
 					]
 				},
 				{
@@ -3212,7 +3212,7 @@
 						{
 							"name": "Bolt",
 							"entries": [
-								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) piercing damage."
+								"{@atk rw} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
 							]
 						}
 					]
@@ -3237,7 +3237,7 @@
 					"type": "entries",
 					"name": "Acidic Bile Sprayer (Requires 1 Crew and Grants Half Cover, {@recharge 5|m})",
 					"entries": [
-						"Acidic bile sprays from a nozzle in a 30-foot cone. Each creature in the cone must make a {@dc 12} Dexterity saving throw, taking 40 ({@damage 9d8}) acid damage on a failed save, or half as much damage on a successful one. A creature reduced to 0 hit points by this damage is dissolved, leaving behind any objects it was carrying or wearing."
+						"Acidic bile sprays from a nozzle in a 30-foot cone. Each creature in the cone must make a {@dc 12} Dexterity saving throw, taking 40 ({@damage 9d8}) Acid damage on a failed save, or half as much damage on a successful one. A creature reduced to 0 hit points by this damage is dissolved, leaving behind any objects it was carrying or wearing."
 					]
 				}
 			]
@@ -3272,7 +3272,7 @@
 				"IWM:A"
 			],
 			"entries": [
-				"The infernal iron used to make the vehicle was mined on Cania, the coldest layer of the Nine Hells. An infernal war machine with Canian armor has an Armor Class of 22 + its Dexterity modifier. While the vehicle is not moving, attack rolls made against it have advantage. The infernal war machine also has immunity to cold damage in addition to its other damage immunities, and it's immune to the effects of extreme cold."
+				"The infernal iron used to make the vehicle was mined on Cania, the coldest layer of the Nine Hells. An infernal war machine with Canian armor has an Armor Class of 22 + its Dexterity modifier. While the vehicle is not moving, attack rolls made against it have advantage. The infernal war machine also has immunity to Cold damage in addition to its other damage immunities, and it's immune to the effects of extreme cold."
 			]
 		},
 		{
@@ -3415,7 +3415,7 @@
 				"SHP:W"
 			],
 			"entries": [
-				"Drawing on powerful evocation magic, this weapon's attacks are imbued with unstable energy that explodes in a fiery blast. When this weapon hits, it deals an extra {@damage 2d6} fire damage."
+				"Drawing on powerful evocation magic, this weapon's attacks are imbued with unstable energy that explodes in a fiery blast. When this weapon hits, it deals an extra {@damage 2d6} Fire damage."
 			]
 		},
 		{
@@ -3431,7 +3431,7 @@
 					"type": "entries",
 					"name": "Flamethrower (Requires 1 Crew and Grants Half Cover)",
 					"entries": [
-						"Fire shoots out of the weapon's nozzle in a 60-foot line that is 5 feet wide. Each creature in the line must make a {@dc 15} Dexterity saving throw, taking 18 ({@damage 4d8}) fire damage on a failed save, or half as much damage on a successful one. The fire ignites any flammable objects in the area that aren't being carried or worn."
+						"Fire shoots out of the weapon's nozzle in a 60-foot line that is 5 feet wide. Each creature in the line must make a {@dc 15} Dexterity saving throw, taking 18 ({@damage 4d8}) Fire damage on a failed save, or half as much damage on a successful one. The fire ignites any flammable objects in the area that aren't being carried or worn."
 					]
 				}
 			]
@@ -3444,7 +3444,7 @@
 				"SHP:H"
 			],
 			"entries": [
-				"This upgrade replaces a ship's hull with supernatural ice drawn from the elemental planes. The hull and the other components of the ship are immune to cold damage but vulnerable to fire damage. The ship can also move at its normal speed over ice of any thickness, floating on the ice at the same depth as it would in water."
+				"This upgrade replaces a ship's hull with supernatural ice drawn from the elemental planes. The hull and the other components of the ship are immune to Cold damage but vulnerable to Fire damage. The ship can also move at its normal speed over ice of any thickness, floating on the ice at the same depth as it would in water."
 			]
 		},
 		{
@@ -3455,7 +3455,7 @@
 				"IWM:A"
 			],
 			"entries": [
-				"Gold stolen or bartered from the archdevil Mammon plates the vehicle's exterior. This gold can't be removed without destroying the vehicle and turns to dust when the infernal war machine drops to 0 hit points. Gilded death armor grants the infernal war machine resistance to bludgeoning, piercing, and slashing damage."
+				"Gold stolen or bartered from the archdevil Mammon plates the vehicle's exterior. This gold can't be removed without destroying the vehicle and turns to dust when the infernal war machine drops to 0 hit points. Gilded death armor grants the infernal war machine resistance to bludgeoning, piercing, and Slashing damage."
 			]
 		},
 		{
@@ -3493,7 +3493,7 @@
 					"type": "entries",
 					"name": "Infernal Screamer (Requires 1 Crew and Grants Half Cover)",
 					"entries": [
-						"The screamer's operator targets one creature it can see within 120 feet of the screamer. The target must make a {@dc 15} Wisdom saving throw, taking 26 ({@damage 4d12}) psychic damage on a failed save, or half as much damage on a successful one."
+						"The screamer's operator targets one creature it can see within 120 feet of the screamer. The target must make a {@dc 15} Wisdom saving throw, taking 26 ({@damage 4d12}) Psychic damage on a failed save, or half as much damage on a successful one."
 					]
 				}
 			]
@@ -3517,7 +3517,7 @@
 				"IWM:G"
 			],
 			"entries": [
-				"The vehicle's driver can activate this magical device as a bonus action, causing the vehicle to expel a 30-foot cube of opaque smoke directly in front of it or behind it. The cloud is stationary and lasts for 1 minute. The area within it is heavily obscured. Any creature that enters the cloud for the first time on a turn or starts its turn there takes 21 ({@damage 6d6}) necrotic damage. A strong wind disperses the cloud. This device needs 24 hours to recharge before it can be used again."
+				"The vehicle's driver can activate this magical device as a bonus action, causing the vehicle to expel a 30-foot cube of opaque smoke directly in front of it or behind it. The cloud is stationary and lasts for 1 minute. The area within it is heavily obscured. Any creature that enters the cloud for the first time on a turn or starts its turn there takes 21 ({@damage 6d6}) Necrotic damage. A strong wind disperses the cloud. This device needs 24 hours to recharge before it can be used again."
 			]
 		},
 		{
@@ -3528,7 +3528,7 @@
 				"SHP:F"
 			],
 			"entries": [
-				"This figurehead depicts a red dragon rearing to strike, its mouth open. As an action, the ship can activate this item to create a 60-foot cone of flame that originates from the figurehead. Each creature and object in the cone must make a {@dc 12} Dexterity saving throw, taking 21 ({@damage 6d6}) fire damage on a failed save, or half as much damage on a successful one. Once a ship uses this action, it can't use it again for 1 minute."
+				"This figurehead depicts a red dragon rearing to strike, its mouth open. As an action, the ship can activate this item to create a 60-foot cone of flame that originates from the figurehead. Each creature and object in the cone must make a {@dc 12} Dexterity saving throw, taking 21 ({@damage 6d6}) Fire damage on a failed save, or half as much damage on a successful one. Once a ship uses this action, it can't use it again for 1 minute."
 			]
 		},
 		{
@@ -3550,7 +3550,7 @@
 				"SHP:M"
 			],
 			"entries": [
-				"Woven from the energy of captured wraiths and bound with the spirit of a banshee, these sails groan mournfully when they catch the wind. As an action, while within 5 feet of the sails, the ship's captain can cause the sails to unleash a howl. Every creature hostile to the ship who is on board or within 300 feet of it must succeed on a {@dc 14} Wisdom saving throw, or the creature takes {@damage 4d6} psychic damage and is then {@condition frightened} for 1 minute. Once this ability has been used, it can't be used again until {@dice 2d6} hours have passed."
+				"Woven from the energy of captured wraiths and bound with the spirit of a banshee, these sails groan mournfully when they catch the wind. As an action, while within 5 feet of the sails, the ship's captain can cause the sails to unleash a howl. Every creature hostile to the ship who is on board or within 300 feet of it must succeed on a {@dc 14} Wisdom saving throw, or the creature takes {@damage 4d6} Psychic damage and is then {@condition frightened} for 1 minute. Once this ability has been used, it can't be used again until {@dice 2d6} hours have passed."
 			]
 		},
 		{
@@ -3561,7 +3561,7 @@
 				"SHP:M"
 			],
 			"entries": [
-				"Sharpened, magically reinforced oars make a vessel dangerous to approach. When the ship takes an action that moves it with these oars, any creature or object in the water within 10 feet of it at any point of the move must make a {@dc 10} Dexterity saving throw, taking {@damage 2d6} slashing damage on a failed save or half as much damage on a successful one."
+				"Sharpened, magically reinforced oars make a vessel dangerous to approach. When the ship takes an action that moves it with these oars, any creature or object in the water within 10 feet of it at any point of the move must make a {@dc 10} Dexterity saving throw, taking {@damage 2d6} Slashing damage on a failed save or half as much damage on a successful one."
 			]
 		},
 		{
@@ -3585,7 +3585,7 @@
 			],
 			"entries": [
 				"The vehicle is covered with spikes inscribed with blasphemous symbols. Luminous, ghostly figures impaled on these spikes wail and reach out in agony.",
-				"If a creature that isn't a devil dies within 30 feet of the infernal war machine, its soul (if it has one) is torn from its body and joins the wailing throng impaled on the spikes. As long as its soul remains trapped, a creature can't be raised from the dead by any means. A trapped soul is freed if the vehicle is destroyed, if the spike anchoring it is the target of a {@spell remove curse} spell or similar magic, or if the spike is destroyed. Each spike is a Small object with AC 19, 15 hit points, and resistance to all damage except radiant damage."
+				"If a creature that isn't a devil dies within 30 feet of the infernal war machine, its soul (if it has one) is torn from its body and joins the wailing throng impaled on the spikes. As long as its soul remains trapped, a creature can't be raised from the dead by any means. A trapped soul is freed if the vehicle is destroyed, if the spike anchoring it is the target of a {@spell remove curse} spell or similar magic, or if the spike is destroyed. Each spike is a Small object with AC 19, 15 hit points, and resistance to all damage except Radiant damage."
 			]
 		},
 		{
@@ -3596,7 +3596,7 @@
 				"SHP:F"
 			],
 			"entries": [
-				"This figurehead depicts a storm giant clutching a thunderbolt. As an action, the ship can activate this item to create a 60-foot cone that originates from the figurehead. Each creature in the cone must make {@dc 12} Constitution saving throw, taking 14 ({@damage 4d6}) thunder damage on a failed save, or half as much damage on a successful one. A creature that fails its saving throw is also pushed 10 feet away from the figurehead. Once a ship uses this action, it can't use it again for 1 minute."
+				"This figurehead depicts a storm giant clutching a thunderbolt. As an action, the ship can activate this item to create a 60-foot cone that originates from the figurehead. Each creature in the cone must make {@dc 12} Constitution saving throw, taking 14 ({@damage 4d6}) Thunder damage on a failed save, or half as much damage on a successful one. A creature that fails its saving throw is also pushed 10 feet away from the figurehead. Once a ship uses this action, it can't use it again for 1 minute."
 			]
 		},
 		{

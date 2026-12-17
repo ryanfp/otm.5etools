@@ -1653,7 +1653,7 @@
 			"classSource": "PHB",
 			"level": 2,
 			"entries": [
-				"Starting at 2nd level, when you hit a creature with a melee weapon attack, you can expend one spell slot to deal radiant damage to the target, in addition to the weapon's damage. The extra damage is {@damage 2d8} for a 1st-level spell slot, plus {@damage 1d8} for each spell level higher than 1st, to a maximum of {@damage 5d8}. The damage increases by {@damage 1d8} if the target is an undead or a fiend, to a maximum of {@damage 6d8}."
+				"Starting at 2nd level, when you hit a creature with a melee weapon attack, you can expend one spell slot to deal Radiant damage to the target, in addition to the weapon's damage. The extra damage is {@damage 2d8} for a 1st-level spell slot, plus {@damage 1d8} for each spell level higher than 1st, to a maximum of {@damage 5d8}. The damage increases by {@damage 1d8} if the target is an undead or a fiend, to a maximum of {@damage 6d8}."
 			]
 		},
 		{
@@ -1930,7 +1930,7 @@
 			"classSource": "PHB",
 			"level": 11,
 			"entries": [
-				"By 11th level, you are so suffused with righteous might that all your melee weapon strikes carry divine power with them. Whenever you hit a creature with a melee weapon, the creature takes an extra {@damage 1d8} radiant damage."
+				"By 11th level, you are so suffused with righteous might that all your melee weapon strikes carry divine power with them. Whenever you hit a creature with a melee weapon, the creature takes an extra {@damage 1d8} Radiant damage."
 			]
 		},
 		{
@@ -2564,7 +2564,7 @@
 			"level": 15,
 			"header": 2,
 			"entries": [
-				"At 15th level, the paladin gains resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons."
+				"At 15th level, the paladin gains resistance to bludgeoning, piercing, and Slashing damage from nonmagical weapons."
 			]
 		},
 		{
@@ -2578,8 +2578,8 @@
 			"level": 20,
 			"header": 2,
 			"entries": [
-				"At 20th level, the paladin can, as an action, surround himself or herself with an aura of gloom that lasts for 1 minute. The aura reduces any bright light in a 30-foot radius around the paladin to dim light. Whenever an enemy that is {@condition frightened} by the paladin starts its turn in the aura, it takes {@damage 4d10} psychic damage. Additionally, the paladin and creatures he or she chooses in the aura are draped in deeper shadow. Creatures that rely on sight have disadvantage on attack rolls against creatures draped in this shadow.",
-				"While the aura lasts, the paladin can use a bonus action on his or her turn to cause the shadows in the aura to attack one creature. The paladin makes a melee spell attack against the target. If the attack hits, the target takes necrotic damage equal to {@damage 3d10} + the paladin's Charisma modifier.",
+				"At 20th level, the paladin can, as an action, surround himself or herself with an aura of gloom that lasts for 1 minute. The aura reduces any bright light in a 30-foot radius around the paladin to dim light. Whenever an enemy that is {@condition frightened} by the paladin starts its turn in the aura, it takes {@damage 4d10} Psychic damage. Additionally, the paladin and creatures he or she chooses in the aura are draped in deeper shadow. Creatures that rely on sight have disadvantage on attack rolls against creatures draped in this shadow.",
+				"While the aura lasts, the paladin can use a bonus action on his or her turn to cause the shadows in the aura to attack one creature. The paladin makes a melee spell attack against the target. If the attack hits, the target takes Necrotic damage equal to {@damage 3d10} + the paladin's Charisma modifier.",
 				"After activating the aura, the paladin can't do so again until he or she finishes a long rest."
 			]
 		},
@@ -3085,7 +3085,7 @@
 			"header": 2,
 			"entries": [
 				"At 20th level, as an action, you can emanate an aura of sunlight. For 1 minute, bright light shines from you in a 30-foot radius, and dim light shines 30 feet beyond that.",
-				"Whenever an enemy creature starts its turn in the bright light, the creature takes 10 radiant damage.",
+				"Whenever an enemy creature starts its turn in the bright light, the creature takes 10 Radiant damage.",
 				"In addition, for the duration, you have advantage on saving throws against spells cast by fiends or undead.",
 				"Once you use this feature, you can't use it again until you finish a long rest."
 			]
@@ -3567,7 +3567,7 @@
 				{
 					"type": "list",
 					"items": [
-						"You have resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons.",
+						"You have resistance to bludgeoning, piercing, and Slashing damage from nonmagical weapons.",
 						"Your allies have advantage on death saving throws while within 30 feet of you.",
 						"You have advantage on Wisdom saving throws, as do your allies within 30 feet of you."
 					]
@@ -4054,7 +4054,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 15th-level Oath of the Watchers feature}",
-				"You've learned how to chastise anyone who dares wield beguilements against you and your wards. Whenever you or a creature you can see within 30 feet of you succeeds on an Intelligence, a Wisdom, or a Charisma saving throw, you can use your reaction to deal {@damage 2d8} + your Charisma modifier force damage to the creature that forced the saving throw."
+				"You've learned how to chastise anyone who dares wield beguilements against you and your wards. Whenever you or a creature you can see within 30 feet of you succeeds on an Intelligence, a Wisdom, or a Charisma saving throw, you can use your reaction to deal {@damage 2d8} + your Charisma modifier Force damage to the creature that forced the saving throw."
 			]
 		},
 		{
@@ -4263,7 +4263,7 @@
 			"header": 2,
 			"entries": [
 				"Starting at 7th level, you constantly emanate a menacing aura while you're not {@condition incapacitated}. The aura extends 10 feet from you in every direction, but not through {@quickref Cover||3||total cover}.",
-				"If a creature is {@condition frightened} of you, its speed is reduced to 0 while in the aura, and that creature takes psychic damage equal to half your paladin level if it starts its turn there.",
+				"If a creature is {@condition frightened} of you, its speed is reduced to 0 while in the aura, and that creature takes Psychic damage equal to half your paladin level if it starts its turn there.",
 				"At 18th level, the range of this aura increases to 30 feet."
 			]
 		},
@@ -4278,7 +4278,7 @@
 			"level": 15,
 			"header": 2,
 			"entries": [
-				"Starting at 15th level, those who dare to strike you are psychically punished for their audacity. Whenever a creature hits you with an attack, that creature takes psychic damage equal to your Charisma modifier (minimum of 1) if you're not {@condition incapacitated}."
+				"Starting at 15th level, those who dare to strike you are psychically punished for their audacity. Whenever a creature hits you with an attack, that creature takes Psychic damage equal to your Charisma modifier (minimum of 1) if you're not {@condition incapacitated}."
 			]
 		},
 		{
@@ -4431,7 +4431,7 @@
 				"name": "Channel Divinity"
 			},
 			"entries": [
-				"You can use your Channel Divinity to rebuke those who use violence. Immediately after an attacker within 30 feet of you deals damage with an attack against a creature other than you, you can use your reaction to force the attacker to make a Wisdom saving throw. On a failed save, the attacker takes radiant damage equal to the damage it just dealt. On a successful save, it takes half as much damage."
+				"You can use your Channel Divinity to rebuke those who use violence. Immediately after an attacker within 30 feet of you deals damage with an attack against a creature other than you, you can use your reaction to force the attacker to make a Wisdom saving throw. On a failed save, the attacker takes Radiant damage equal to the damage it just dealt. On a successful save, it takes half as much damage."
 			]
 		},
 		{
@@ -4541,7 +4541,7 @@
 					"type": "list",
 					"items": [
 						"You have resistance to all damage dealt by other creatures (their attacks, spells, and other effects).",
-						"Whenever a creature hits you with an attack, it takes radiant damage equal to half the damage you take from the attack."
+						"Whenever a creature hits you with an attack, it takes Radiant damage equal to half the damage you take from the attack."
 					]
 				},
 				"If you attack a creature, cast a spell on it, or deal damage to it by any means but this feature, neither benefit works against that creature until you finish a long rest."

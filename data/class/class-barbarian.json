@@ -1154,7 +1154,7 @@
 					"items": [
 						"You have advantage on Strength checks and Strength saving throws.",
 						"When you make a melee weapon attack using Strength, you gain a +2 bonus to the damage roll. This bonus increases as you level.",
-						"You have resistance to bludgeoning, piercing, and slashing damage."
+						"You have resistance to bludgeoning, piercing, and Slashing damage."
 					]
 				},
 				"If you are able to cast spells, you can't cast them or concentrate on them while raging.",
@@ -2097,7 +2097,7 @@
 			"subclassSource": "PHB",
 			"level": 3,
 			"entries": [
-				"While raging, you have resistance to all damage except psychic damage. The spirit of the bear makes you tough enough to stand up to any punishment."
+				"While raging, you have resistance to all damage except Psychic damage. The spirit of the bear makes you tough enough to stand up to any punishment."
 			]
 		},
 		{
@@ -2384,7 +2384,7 @@
 			"subclassSource": "PHB",
 			"level": 14,
 			"entries": [
-				"While raging, you can use a bonus action during your move to pass through the space of a Large or smaller creature. That creature must succeed on a Strength saving throw ({@dc 8} + your Strength bonus + your proficiency bonus) or be knocked {@condition prone} and take bludgeoning damage equal to {@damage 1d12} + your Strength modifier."
+				"While raging, you can use a bonus action during your move to pass through the space of a Large or smaller creature. That creature must succeed on a Strength saving throw ({@dc 8} + your Strength bonus + your proficiency bonus) or be knocked {@condition prone} and take Bludgeoning damage equal to {@damage 1d12} + your Strength modifier."
 			]
 		},
 		{
@@ -2486,8 +2486,8 @@
 			"header": 1,
 			"entries": [
 				"When you choose this path at 3rd level, you gain the ability to use {@item spiked armor|scag} as a weapon.",
-				"While you are wearing {@item spiked armor|scag} and are raging, you can use a bonus action to make one melee weapon attack with your armor spikes at a target within 5 feet of you. If the attack hits, the spikes deal {@damage 1d4} piercing damage. You use your Strength modifier for the attack and damage rolls.",
-				"Additionally, when you use the {@action Attack} action to grapple a creature, the target takes 3 piercing damage if your grapple check succeeds."
+				"While you are wearing {@item spiked armor|scag} and are raging, you can use a bonus action to make one melee weapon attack with your armor spikes at a target within 5 feet of you. If the attack hits, the spikes deal {@damage 1d4} Piercing damage. You use your Strength modifier for the attack and damage rolls.",
+				"Additionally, when you use the {@action Attack} action to grapple a creature, the target takes 3 Piercing damage if your grapple check succeeds."
 			]
 		},
 		{
@@ -2544,7 +2544,7 @@
 			"level": 14,
 			"header": 2,
 			"entries": [
-				"Starting at 14th level, when a creature within 5 feet of you hits you with a melee attack, the attacker takes 3 piercing damage if you are raging, aren't {@condition incapacitated}, and are wearing {@item spiked armor|scag}."
+				"Starting at 14th level, when a creature within 5 feet of you hits you with a melee attack, the attacker takes 3 Piercing damage if you are raging, aren't {@condition incapacitated}, and are wearing {@item spiked armor|scag}."
 			]
 		},
 		{
@@ -2616,17 +2616,17 @@
 						{
 							"type": "item",
 							"name": "Bite",
-							"entry": "Your mouth transforms into a bestial muzzle or great mandibles (your choice). It deals {@damage 1d8} piercing damage on a hit. Once on each of your turns when you damage a creature with this bite, you regain a number of hit points equal to your proficiency bonus, provided you have less than half your hit points when you hit."
+							"entry": "Your mouth transforms into a bestial muzzle or great mandibles (your choice). It deals {@damage 1d8} Piercing damage on a hit. Once on each of your turns when you damage a creature with this bite, you regain a number of hit points equal to your proficiency bonus, provided you have less than half your hit points when you hit."
 						},
 						{
 							"type": "item",
 							"name": "Claws",
-							"entry": "Each of your hands transforms into a claw, which you can use as a weapon if it's empty. It deals {@damage 1d6} slashing damage on a hit. Once on each of your turns when you attack with a claw using the {@action Attack} action, you can make one additional claw attack as part of the same action."
+							"entry": "Each of your hands transforms into a claw, which you can use as a weapon if it's empty. It deals {@damage 1d6} Slashing damage on a hit. Once on each of your turns when you attack with a claw using the {@action Attack} action, you can make one additional claw attack as part of the same action."
 						},
 						{
 							"type": "item",
 							"name": "Tail",
-							"entry": "You grow a lashing, spiny tail, which deals {@damage 1d8} piercing damage on a hit and has the reach property. If a creature you can see within 10 feet of you hits you with an attack roll, you can use your reaction to swipe your tail and roll a {@dice d8}, applying a bonus to your AC equal to the number rolled, potentially causing the attack to miss you."
+							"entry": "You grow a lashing, spiny tail, which deals {@damage 1d8} Piercing damage on a hit and has the reach property. If a creature you can see within 10 feet of you hits you with an attack roll, you can use your reaction to swipe your tail and roll a {@dice d8}, applying a bonus to your AC equal to the number rolled, potentially causing the attack to miss you."
 						}
 					]
 				}
@@ -2673,7 +2673,7 @@
 					"type": "list",
 					"items": [
 						"The target must use its reaction to make a melee attack against another creature of your choice that you can see.",
-						"The target takes {@damage 2d12} psychic damage."
+						"The target takes {@damage 2d12} Psychic damage."
 					]
 				},
 				"You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
@@ -2761,7 +2761,7 @@
 					"rows": [
 						[
 							"1",
-							"Shadowy tendrils lash around you. Each creature of your choice that you can see within 30 feet of you must succeed on a Constitution saving throw or take {@damage 1d12} necrotic damage. You also gain {@dice 1d12} temporary hit points."
+							"Shadowy tendrils lash around you. Each creature of your choice that you can see within 30 feet of you must succeed on a Constitution saving throw or take {@damage 1d12} Necrotic damage. You also gain {@dice 1d12} temporary hit points."
 						],
 						[
 							"2",
@@ -2769,7 +2769,7 @@
 						],
 						[
 							"3",
-							"An intangible spirit, which looks like a {@creature flumph} or a {@creature pixie} (your choice), appears within 5 feet of one creature of your choice that you can see within 30 feet of you. At the end of the current turn, the spirit explodes, and each creature within 5 feet of it must succeed on a Dexterity saving throw or take {@damage 1d6} force damage. Until your rage ends, you can use this effect again, summoning another spirit, on each of your turns as a bonus action."
+							"An intangible spirit, which looks like a {@creature flumph} or a {@creature pixie} (your choice), appears within 5 feet of one creature of your choice that you can see within 30 feet of you. At the end of the current turn, the spirit explodes, and each creature within 5 feet of it must succeed on a Dexterity saving throw or take {@damage 1d6} Force damage. Until your rage ends, you can use this effect again, summoning another spirit, on each of your turns as a bonus action."
 						],
 						[
 							"4",
@@ -2777,7 +2777,7 @@
 						],
 						[
 							"5",
-							"Whenever a creature hits you with an attack roll before your rage ends, that creature takes {@damage 1d6} force damage, as magic lashes out in retribution."
+							"Whenever a creature hits you with an attack roll before your rage ends, that creature takes {@damage 1d6} Force damage, as magic lashes out in retribution."
 						],
 						[
 							"6",
@@ -2789,7 +2789,7 @@
 						],
 						[
 							"8",
-							"A bolt of light shoots from your chest. Another creature of your choice that you can see within 30 feet of you must succeed on a Constitution saving throw or take {@damage 1d6} radiant damage and be {@condition blinded} until the start of your next turn. Until your rage ends, you can use this effect again on each of your turns as a bonus action."
+							"A bolt of light shoots from your chest. Another creature of your choice that you can see within 30 feet of you must succeed on a Constitution saving throw or take {@damage 1d6} Radiant damage and be {@condition blinded} until the start of your next turn. Until your rage ends, you can use this effect again on each of your turns as a bonus action."
 						]
 					],
 					"data": {
@@ -2926,7 +2926,7 @@
 			"level": 14,
 			"header": 2,
 			"entries": [
-				"At 14th level, your ancestral spirits grow powerful enough to retaliate. When you use your Spirit Shield to reduce the damage of an attack, the attacker takes an amount of force damage equal to the damage that your Spirit Shield prevents."
+				"At 14th level, your ancestral spirits grow powerful enough to retaliate. When you use your Spirit Shield to reduce the damage of an attack, the attacker takes an amount of Force damage equal to the damage that your Spirit Shield prevents."
 			]
 		},
 		{
@@ -2939,7 +2939,7 @@
 			"subclassSource": "XGE",
 			"level": 3,
 			"entries": [
-				"When this effect is activated, all other creatures in your aura take 2 fire damage each. The damage increases when you reach certain levels in this class, increasing to 3 at 5th level, 4 at 10th level, 5 at 15th level, and 6 at 20th level."
+				"When this effect is activated, all other creatures in your aura take 2 Fire damage each. The damage increases when you reach certain levels in this class, increasing to 3 at 5th level, 4 at 10th level, 5 at 15th level, and 6 at 20th level."
 			]
 		},
 		{
@@ -2970,7 +2970,7 @@
 			"subclassSource": "XGE",
 			"level": 3,
 			"entries": [
-				"When this effect is activated, you can choose one other creature you can see in your aura. The target must make a Dexterity saving throw. The target takes {@damage 1d6} lightning damage on a failed save, or half as much damage on a successful one. The damage increases when you reach certain levels in this class, increasing to {@damage 2d6} at 10th level, {@damage 3d6} at 15th level, and {@damage 4d6} at 20th level."
+				"When this effect is activated, you can choose one other creature you can see in your aura. The target must make a Dexterity saving throw. The target takes {@damage 1d6} Lightning damage on a failed save, or half as much damage on a successful one. The damage increases when you reach certain levels in this class, increasing to {@damage 2d6} at 10th level, {@damage 3d6} at 15th level, and {@damage 4d6} at 20th level."
 			]
 		},
 		{
@@ -3029,7 +3029,7 @@
 			"subclassSource": "XGE",
 			"level": 6,
 			"entries": [
-				"You gain resistance to fire damage, and you don't suffer the effects of extreme heat, as described in the Dungeon Master's Guide. Moreover, as an action, you can touch a flammable object that isn't being worn or carried by anyone else and set it on fire."
+				"You gain resistance to Fire damage, and you don't suffer the effects of extreme heat, as described in the Dungeon Master's Guide. Moreover, as an action, you can touch a flammable object that isn't being worn or carried by anyone else and set it on fire."
 			]
 		},
 		{
@@ -3042,7 +3042,7 @@
 			"subclassSource": "XGE",
 			"level": 6,
 			"entries": [
-				"You gain resistance to lightning damage, and you can breathe underwater. You also gain a swimming speed of 30 feet."
+				"You gain resistance to Lightning damage, and you can breathe underwater. You also gain a swimming speed of 30 feet."
 			]
 		},
 		{
@@ -3055,7 +3055,7 @@
 			"subclassSource": "XGE",
 			"level": 6,
 			"entries": [
-				"You gain resistance to cold damage, and you don't suffer the effects of extreme cold, as described in the Dungeon Master's Guide. Moreover, as an action, you can touch water and turn a 5-foot cube of it into ice, which melts after 1 minute. This action fails if a creature is in the cube."
+				"You gain resistance to Cold damage, and you don't suffer the effects of extreme cold, as described in the Dungeon Master's Guide. Moreover, as an action, you can touch water and turn a 5-foot cube of it into ice, which melts after 1 minute. This action fails if a creature is in the cube."
 			]
 		},
 		{
@@ -3113,7 +3113,7 @@
 			"subclassSource": "XGE",
 			"level": 14,
 			"entries": [
-				"Immediately after a creature in your aura hits you with an attack, you can use your reaction to force that creature to make a Dexterity saving throw. On a failed save, the creature takes fire damage equal to half your barbarian level."
+				"Immediately after a creature in your aura hits you with an attack, you can use your reaction to force that creature to make a Dexterity saving throw. On a failed save, the creature takes Fire damage equal to half your barbarian level."
 			]
 		},
 		{

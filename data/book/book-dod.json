@@ -835,11 +835,11 @@
 										],
 										[
 											"6",
-											"Moonlight burns your flesh. You take {@damage 1d10} radiant damage when you start your turn in moonlight."
+											"Moonlight burns your flesh. You take {@damage 1d10} Radiant damage when you start your turn in moonlight."
 										],
 										[
 											"7",
-											"You are magically transformed into an animated wooden doll that looks like you. Your statistics are the same, but you are a Construct with vulnerability to fire damage, and you don't require air, food, or drink. Items worn or carried by you are unaffected."
+											"You are magically transformed into an animated wooden doll that looks like you. Your statistics are the same, but you are a Construct with vulnerability to Fire damage, and you don't require air, food, or drink. Items worn or carried by you are unaffected."
 										],
 										[
 											"8",

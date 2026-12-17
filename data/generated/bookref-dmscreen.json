@@ -1497,7 +1497,7 @@
 										"entries": [
 											"Bob writes down the starting equipment from the fighter class and the folk hero background. His starting equipment includes chain mail and a shield, which combine to give Bruenor an Armor Class of 18.",
 											"For Bruenor's weapons, Bob chooses a battleaxe and two handaxes. His battleaxe is a melee weapon, so Bruenor uses his Strength modifier for his attacks and damage. His attack bonus is his Strength modifier (+3) plus his proficiency bonus (+2), for a total of +5.",
-											"The battleaxe deals 1d8 slashing damage, and Bruenor adds his Strength modifier to the damage when he hits, for a total of 1d8 + 3 slashing damage. When throwing a handaxe, Bruenor has the same attack bonus (handaxes, as thrown weapons, use Strength for attacks and damage), and the weapon deals 1d6 + 3 slashing damage when it hits."
+											"The battleaxe deals 1d8 Slashing damage, and Bruenor adds his Strength modifier to the damage when he hits, for a total of 1d8 + 3 Slashing damage. When throwing a handaxe, Bruenor has the same attack bonus (handaxes, as thrown weapons, use Strength for attacks and damage), and the weapon deals 1d6 + 3 Slashing damage when it hits."
 										],
 										"source": "PHB"
 									}
@@ -2170,7 +2170,7 @@
 												"name": "Acid",
 												"page": 148,
 												"entries": [
-													"As an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact. In either case, make a ranged attack against a creature or object, treating the acid as an improvised weapon. On a hit, the target takes 2d6 acid damage."
+													"As an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact. In either case, make a ranged attack against a creature or object, treating the acid as an improvised weapon. On a hit, the target takes 2d6 Acid damage."
 												],
 												"source": "PHB"
 											},
@@ -2233,7 +2233,7 @@
 												"name": "Caltrops",
 												"page": 151,
 												"entries": [
-													"As an action, you can spend a bag of caltrops to cover a square area that is 5 feet on a side. Any creature that enters the area must succeed on a {@dc 15} Dexterity saving throw or stop moving this turn and take 1 piercing damage. Taking this damage reduces the creature's walking speed by 10 feet until the creature regains at least 1 hit point. A creature moving through the area at half speed doesn't need to make the save."
+													"As an action, you can spend a bag of caltrops to cover a square area that is 5 feet on a side. Any creature that enters the area must succeed on a {@dc 15} Dexterity saving throw or stop moving this turn and take 1 Piercing damage. Taking this damage reduces the creature's walking speed by 10 feet until the creature regains at least 1 hit point. A creature moving through the area at half speed doesn't need to make the save."
 												],
 												"source": "PHB"
 											},
@@ -2342,7 +2342,7 @@
 												"page": 151,
 												"entries": [
 													"As an action, you can splash the contents of this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact.",
-													"In either case, make a ranged attack against a target creature, treating the holy water as an improvised weapon. If the target is a fiend or undead, it takes 2d6 radiant damage. A cleric or paladin may create holy water by performing a special ritual. The ritual takes 1 hour to perform, uses 25 gp worth of powdered silver, and requires the caster to expend a 1st-level spell slot."
+													"In either case, make a ranged attack against a target creature, treating the holy water as an improvised weapon. If the target is a fiend or undead, it takes 2d6 Radiant damage. A cleric or paladin may create holy water by performing a special ritual. The ritual takes 1 hour to perform, uses 25 gp worth of powdered silver, and requires the caster to expend a 1st-level spell slot."
 												],
 												"source": "PHB"
 											},
@@ -2351,7 +2351,7 @@
 												"name": "Hunting Trap",
 												"page": 152,
 												"entries": [
-													"When you use your action to set it, this trap forms a saw-toothed steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a {@dc 13} Dexterity saving throw or take 1d4 piercing damage and stop moving. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet long). A creature can use its action to make a {@dc 13} Strength check, freeing itself or another creature within its reach on a success. Each failed check deals 1 piercing damage to the trapped creature."
+													"When you use your action to set it, this trap forms a saw-toothed steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a {@dc 13} Dexterity saving throw or take 1d4 Piercing damage and stop moving. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet long). A creature can use its action to make a {@dc 13} Strength check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature."
 												],
 												"source": "PHB"
 											},
@@ -2432,7 +2432,7 @@
 												"name": "Poison, Basic",
 												"page": 153,
 												"entries": [
-													"You can use the poison in this vial to coat one slashing or piercing weapon or up to three pieces of ammunition. Applying the poison takes an action. A creature hit by the poisoned weapon or ammunition must make a {@dc 10} Constitution saving throw or take 1d4 poison damage. Once applied, the poison retains potency for 1 minute before drying."
+													"You can use the poison in this vial to coat one slashing or piercing weapon or up to three pieces of ammunition. Applying the poison takes an action. A creature hit by the poisoned weapon or ammunition must make a {@dc 10} Constitution saving throw or take 1d4 Poison damage. Once applied, the poison retains potency for 1 minute before drying."
 												],
 												"source": "PHB"
 											},
@@ -5390,7 +5390,7 @@
 												"name": "Net",
 												"page": 148,
 												"entries": [
-													"A Large or smaller creature hit by a net is {@condition restrained} until it is freed. A net has no effect on creatures that are formless, or creatures that are Huge or larger. A creature can use its action to make a {@dc 10} Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make."
+													"A Large or smaller creature hit by a net is {@condition restrained} until it is freed. A net has no effect on creatures that are formless, or creatures that are Huge or larger. A creature can use its action to make a {@dc 10} Strength check, freeing itself or another creature within its reach on a success. Dealing 5 Slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make."
 												],
 												"source": "PHB"
 											}
@@ -6040,7 +6040,7 @@
 						"name": "Falling",
 						"page": 77,
 						"entries": [
-							"Falling from a great height is a significant risk for adventurers and their foes. The rule given in the player's handbook is simple: at the end of a fall, you take {@dice 1d6} bludgeoning damage for every 10 feet you fell, to a maximum of {@dice 20d6}. You also land {@condition prone}, unless you somehow avoid taking damage from the fall. Here are two optional rules that expand on that simple rule.",
+							"Falling from a great height is a significant risk for adventurers and their foes. The rule given in the player's handbook is simple: at the end of a fall, you take {@dice 1d6} Bludgeoning damage for every 10 feet you fell, to a maximum of {@dice 20d6}. You also land {@condition prone}, unless you somehow avoid taking damage from the fall. Here are two optional rules that expand on that simple rule.",
 							{
 								"type": "entries",
 								"name": "Rate of Falling",
@@ -6222,7 +6222,7 @@
 						"entries": [
 							"A character's interaction with objects in an environment is often simple to resolve in the game. The player tells the DM that his or her character is doing something, such a moving a lever, and the DM describes what, if anything happens.",
 							"For example, a character might decide to pull a lever, which might, in turn, raise a portcullis, cause a room to flood with water, or open a secret door in a nearby wall. If the lever is rusted in position, though, a character might need to force it. In such a situation, the DM might call for a Strength check to see whether the character can wrench the lever into place. The DM sets the DC for any such check based on the difficulty of the task.",
-							"Characters can also damage objects with their weapons and spells. Objects are immune to poison and psychic damage, but otherwise they can be affected by physical and magical attacks much like creatures can. The DM determines an object's Armor Class and hit points, and might decide that certain objects have resistance or immunity to certain kinds of attacks. (It's hard to cut a rope with a club, for example.) Objects always fail Strength and Dexterity saving throws, and they are immune to effects that require other saves.",
+							"Characters can also damage objects with their weapons and spells. Objects are immune to poison and Psychic damage, but otherwise they can be affected by physical and magical attacks much like creatures can. The DM determines an object's Armor Class and hit points, and might decide that certain objects have resistance or immunity to certain kinds of attacks. (It's hard to cut a rope with a club, for example.) Objects always fail Strength and Dexterity saving throws, and they are immune to effects that require other saves.",
 							"When an object drops to 0 hit points, it breaks.",
 							"A character can also attempt a Strength check to break an object. The DM sets the DC for any such check."
 						],
@@ -7159,7 +7159,7 @@
 												"name": "Acid",
 												"page": 196,
 												"entries": [
-													"The corrosive spray of a black dragon's breath and the dissolving enzymes secreted by a black pudding deal acid damage."
+													"The corrosive spray of a black dragon's breath and the dissolving enzymes secreted by a black pudding deal Acid damage."
 												],
 												"source": "PHB"
 											},
@@ -7168,7 +7168,7 @@
 												"name": "Bludgeoning",
 												"page": 196,
 												"entries": [
-													"Blunt force attacks\u2014hammers, falling, constriction, and the like\u2014deal bludgeoning damage."
+													"Blunt force attacks\u2014hammers, falling, constriction, and the like\u2014deal Bludgeoning damage."
 												],
 												"source": "PHB"
 											},
@@ -7177,7 +7177,7 @@
 												"name": "Cold",
 												"page": 196,
 												"entries": [
-													"The infernal chill radiating from an ice devil's spear and the frigid blast of a white dragon's breath deal cold damage."
+													"The infernal chill radiating from an ice devil's spear and the frigid blast of a white dragon's breath deal Cold damage."
 												],
 												"source": "PHB"
 											},
@@ -7195,7 +7195,7 @@
 												"name": "Force",
 												"page": 196,
 												"entries": [
-													"Force is pure magical energy focused into a damaging form. Most effects that deal force damage are spells, including magic missile and spiritual weapon."
+													"Force is pure magical energy focused into a damaging form. Most effects that deal Force damage are spells, including magic missile and spiritual weapon."
 												],
 												"source": "PHB"
 											},
@@ -7204,7 +7204,7 @@
 												"name": "Lightning",
 												"page": 196,
 												"entries": [
-													"A lightning bolt spell and a blue dragon's breath deal lightning damage."
+													"A lightning bolt spell and a blue dragon's breath deal Lightning damage."
 												],
 												"source": "PHB"
 											},
@@ -7222,7 +7222,7 @@
 												"name": "Piercing",
 												"page": 196,
 												"entries": [
-													"Puncturing and impaling attacks, including spears and monsters' bites, deal piercing damage."
+													"Puncturing and impaling attacks, including spears and monsters' bites, deal Piercing damage."
 												],
 												"source": "PHB"
 											},
@@ -7231,7 +7231,7 @@
 												"name": "Poison",
 												"page": 196,
 												"entries": [
-													"Venomous stings and the toxic gas of a green dragon's breath deal poison damage."
+													"Venomous stings and the toxic gas of a green dragon's breath deal Poison damage."
 												],
 												"source": "PHB"
 											},
@@ -7240,7 +7240,7 @@
 												"name": "Psychic",
 												"page": 196,
 												"entries": [
-													"Mental abilities such as a mind flayer's psionic blast deal psychic damage."
+													"Mental abilities such as a mind flayer's psionic blast deal Psychic damage."
 												],
 												"source": "PHB"
 											},
@@ -7258,7 +7258,7 @@
 												"name": "Slashing",
 												"page": 196,
 												"entries": [
-													"Swords, axes, and monsters' claws deal slashing damage."
+													"Swords, axes, and monsters' claws deal Slashing damage."
 												],
 												"source": "PHB"
 											},
@@ -7267,7 +7267,7 @@
 												"name": "Thunder",
 												"page": 196,
 												"entries": [
-													"A concussive burst of sound, such as the effect of the thunderwave spell, deals thunder damage."
+													"A concussive burst of sound, such as the effect of the thunderwave spell, deals Thunder damage."
 												],
 												"source": "PHB"
 											}
@@ -7284,7 +7284,7 @@
 								"entries": [
 									"Some creatures and objects are exceedingly difficult or unusually easy to hurt with certain types of damage.",
 									"If a creature or an object has {@b resistance} to a damage type, damage of that type is halved against it. If a creature or an object has {@b vulnerability} to a damage type, damage of that type is doubled against it.",
-									"Resistance and then vulnerability are applied after all other modifiers to damage. For example, a creature has resistance to bludgeoning damage and is hit by an attack that deals 25 bludgeoning damage. The creature is also within a magical aura that reduces all damage by 5. The 25 damage is first reduced by 5 and then halved, so the creature takes 10 damage.",
+									"Resistance and then vulnerability are applied after all other modifiers to damage. For example, a creature has resistance to Bludgeoning damage and is hit by an attack that deals 25 Bludgeoning damage. The creature is also within a magical aura that reduces all damage by 5. The 25 damage is first reduced by 5 and then halved, so the creature takes 10 damage.",
 									"Multiple instances of resistance or vulnerability that affect the same damage type count as only one instance. For example, if a creature has resistance to fire damage as well as resistance to all nonmagical damage, the damage of a nonmagical fire is reduced by half against the creature, not reduced by three-quarters.",
 									{
 										"type": "inset",
@@ -7554,7 +7554,7 @@
 								"entries": [
 									"Used in hand-to-hand combat, a melee attack allows you to attack a foe within your reach. A melee attack typically uses a handheld weapon such as a sword, a warhammer, or an axe. A typical monster makes a melee attack when it strikes with its claws, horns, teeth, tentacles, or other body part. A few spells also involve making a melee attack.",
 									"Most creatures have a 5-foot reach and can thus attack targets within 5 feet of them when making a melee attack. Certain creatures (typically those larger than Medium) have melee attacks with a greater reach than 5 feet, as noted in their descriptions.",
-									"Instead of using a weapon to make a melee weapon attack, you can use an {@b unarmed strike}: a punch, kick, head-butt, or similar forceful blow (none of which count as weapons). On a hit, an unarmed strike deals bludgeoning damage equal to 1 + your Strength modifier. You are proficient with your unarmed strikes."
+									"Instead of using a weapon to make a melee weapon attack, you can use an {@b unarmed strike}: a punch, kick, head-butt, or similar forceful blow (none of which count as weapons). On a hit, an unarmed strike deals Bludgeoning damage equal to 1 + your Strength modifier. You are proficient with your unarmed strikes."
 								],
 								"source": "PHB"
 							},
@@ -8793,7 +8793,7 @@
 										"name": "Objects and Damage Types",
 										"page": 247,
 										"entries": [
-											"Objects are immune to poison and psychic damage. You might decide that some damage types are more effective against a particular object or substance than others. For example, bludgeoning damage works well for smashing things but not for cutting through rope or leather. Paper or cloth objects might be vulnerable to fire and lightning damage. A pick can chip away stone but can't effectively cut down a tree. As always, use your best judgment."
+											"Objects are immune to poison and Psychic damage. You might decide that some damage types are more effective against a particular object or substance than others. For example, Bludgeoning damage works well for smashing things but not for cutting through rope or leather. Paper or cloth objects might be vulnerable to fire and Lightning damage. A pick can chip away stone but can't effectively cut down a tree. As always, use your best judgment."
 										],
 										"source": "DMG"
 									},
@@ -8854,7 +8854,7 @@
 								"name": "Injury",
 								"page": 257,
 								"entries": [
-									"Injury poison can be applied to weapons, ammunition, trap components, and other objects that deal piercing or slashing damage and remains potent until delivered through a wound or washed off. A creature that takes piercing or slashing damage from an object coated with the poison is exposed to its effects."
+									"Injury poison can be applied to weapons, ammunition, trap components, and other objects that deal piercing or Slashing damage and remains potent until delivered through a wound or washed off. A creature that takes piercing or Slashing damage from an object coated with the poison is exposed to its effects."
 								],
 								"source": "DMG"
 							},
@@ -9485,11 +9485,11 @@
 											],
 											[
 												"6",
-												"You come upon a pack of dogs fighting over food. Make a {@dc 10} Dexterity ({@skill Acrobatics}) check to get through the pack unimpeded. On a failed check, you are bitten and take {@dice 1d4} piercing damage, and the dogs count as 5 feet of {@quickref difficult terrain||3}."
+												"You come upon a pack of dogs fighting over food. Make a {@dc 10} Dexterity ({@skill Acrobatics}) check to get through the pack unimpeded. On a failed check, you are bitten and take {@dice 1d4} Piercing damage, and the dogs count as 5 feet of {@quickref difficult terrain||3}."
 											],
 											[
 												"7",
-												"You run into a brawl in progress. Make a {@dc 15} Strength ({@skill Athletics}), Dexterity ({@skill Acrobatics}), or Charisma ({@skill Intimidation}) check (your choice) to get past the brawlers unimpeded. On a failed check, you take {@dice 2d4} bludgeoning damage, and the brawlers count as 10 feet of {@quickref difficult terrain||3}."
+												"You run into a brawl in progress. Make a {@dc 15} Strength ({@skill Athletics}), Dexterity ({@skill Acrobatics}), or Charisma ({@skill Intimidation}) check (your choice) to get past the brawlers unimpeded. On a failed check, you take {@dice 2d4} Bludgeoning damage, and the brawlers count as 10 feet of {@quickref difficult terrain||3}."
 											],
 											[
 												"8",
@@ -9497,11 +9497,11 @@
 											],
 											[
 												"9",
-												"An overzealous guard (see the Monster Manual (or game statistics) mistakes you for someone else. If you move 20 feet or more on your turn, the guard makes an opportunity attack against you with a spear ({@hit 3} to hit; {@dice 1d6 + 1} piercing damage on a hit)."
+												"An overzealous guard (see the Monster Manual (or game statistics) mistakes you for someone else. If you move 20 feet or more on your turn, the guard makes an opportunity attack against you with a spear ({@hit 3} to hit; {@dice 1d6 + 1} Piercing damage on a hit)."
 											],
 											[
 												"10",
-												"You are forced to make a sharp turn to avoid colliding with something impassable. Make a {@dc 10} Dexterity saving throw to navigate the turn. On a failed save, you collide with something hard and take {@dice 1d4} bludgeoning damage."
+												"You are forced to make a sharp turn to avoid colliding with something impassable. Make a {@dc 10} Dexterity saving throw to navigate the turn. On a failed save, you collide with something hard and take {@dice 1d4} Bludgeoning damage."
 											],
 											[
 												"11-20",
@@ -9538,7 +9538,7 @@
 											],
 											[
 												"3",
-												"You run through a {@creature swarm of insects} (see the Monster Manual for game statistics, with the DM choosing whichever kind of insects makes the most sense). The swarm makes an opportunity attack against you ({@hit 3} to hit; {@dice 4d4} piercing damage on a hit)."
+												"You run through a {@creature swarm of insects} (see the Monster Manual for game statistics, with the DM choosing whichever kind of insects makes the most sense). The swarm makes an opportunity attack against you ({@hit 3} to hit; {@dice 4d4} Piercing damage on a hit)."
 											],
 											[
 												"4",
@@ -9550,7 +9550,7 @@
 											],
 											[
 												"6",
-												"A sudden drop catches you by surprise. Make a {@dc 10} Dexterity saving throw to navigate the impediment. On a failed save, you fall {@dice 1d4 × 5} feet, taking {@dice 1d6} bludgeoning damage per 10 feet fallen as normal, and land prone."
+												"A sudden drop catches you by surprise. Make a {@dc 10} Dexterity saving throw to navigate the impediment. On a failed save, you fall {@dice 1d4 × 5} feet, taking {@dice 1d6} Bludgeoning damage per 10 feet fallen as normal, and land prone."
 											],
 											[
 												"7",
@@ -9558,11 +9558,11 @@
 											],
 											[
 												"8",
-												"You are caught in a stampede of spooked animals. Make a {@dc 10} Dexterity saving throw. On a failed save, you are knocked about and take {@dice 1d4} bludgeoning damage and {@dice 1d4} piercing damage."
+												"You are caught in a stampede of spooked animals. Make a {@dc 10} Dexterity saving throw. On a failed save, you are knocked about and take {@dice 1d4} Bludgeoning damage and {@dice 1d4} Piercing damage."
 											],
 											[
 												"9",
-												"Your path takes you near a patch of razorvine. Make a {@dc 15} Dexterity saving throw or use 10 feet of movement (your choice) to avoid the razorvine. On a failed save, you take {@dice 1d10} slashing damage."
+												"Your path takes you near a patch of razorvine. Make a {@dc 15} Dexterity saving throw or use 10 feet of movement (your choice) to avoid the razorvine. On a failed save, you take {@dice 1d10} Slashing damage."
 											],
 											[
 												"10",

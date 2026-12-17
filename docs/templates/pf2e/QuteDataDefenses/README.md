@@ -13,7 +13,7 @@ Example:
 **Channel Hardness** 12, **Channel HP** 48 (BT24 ) to destroy a channel gate;
 **Immunities** critical hits;
 **Resistances** precision damage;
-**Weaknesses** bludgeoning damage
+**Weaknesses** Bludgeoning damage
 ```
 
 ## Attributes

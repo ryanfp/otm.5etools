@@ -1878,7 +1878,7 @@
 		"ver": "1.146.0",
 		"date": "2021-12-22",
 		"title": "Cartography and Calculations",
-		"txt": "- Added Maps page <https://5e.tools/maps.html>, which displays maps from all adventures/books (including loaded homebrew) in one scrollable page\n- Added category names to divisions in navbar Adventures/Books sections\n- Added source color indicators to navbar Adventures/Books sections\n- Added various math functions to the dice roller (`min`, `max`, `sign`, `abs`,...)\n- Added support for simple \"implicit amount\" modifiers to the dice roller, e.g. \"kh1\" may now be written as \"kh\"\n- Fixed dice roller throwing a console error, rather than providing user feedback, on failing to parse input\n- (Brew) Fixed Item Text Converter failing to parse bludgeoning/piercing/slashing damage type prerequisites, and failing to respect word boundaries when tagging spells\n- (Fixed typos/added tags)"
+		"txt": "- Added Maps page <https://5e.tools/maps.html>, which displays maps from all adventures/books (including loaded homebrew) in one scrollable page\n- Added category names to divisions in navbar Adventures/Books sections\n- Added source color indicators to navbar Adventures/Books sections\n- Added various math functions to the dice roller (`min`, `max`, `sign`, `abs`,...)\n- Added support for simple \"implicit amount\" modifiers to the dice roller, e.g. \"kh1\" may now be written as \"kh\"\n- Fixed dice roller throwing a console error, rather than providing user feedback, on failing to parse input\n- (Brew) Fixed Item Text Converter failing to parse bludgeoning/piercing/Slashing damage type prerequisites, and failing to respect word boundaries when tagging spells\n- (Fixed typos/added tags)"
 	},
 	{
 		"ver": "1.147.0",

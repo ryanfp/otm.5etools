@@ -34,7 +34,7 @@
 								{
 									"name": "Incorporeal Movement",
 									"entries": [
-										"The hound can move through other creatures and objects as if they were {@quickref difficult terrain||3}. The hound takes 5 force damage if it ends its turn inside an object."
+										"The hound can move through other creatures and objects as if they were {@quickref difficult terrain||3}. The hound takes 5 Force damage if it ends its turn inside an object."
 									]
 								},
 								{
@@ -120,7 +120,7 @@
 				{
 					"name": "Slam",
 					"entries": [
-						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d4 + 3}) bludgeoning damage."
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d4 + 3}) Bludgeoning damage."
 					]
 				}
 			],

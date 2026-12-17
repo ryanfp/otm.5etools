@@ -3119,7 +3119,7 @@
 									"name": "Needle Trap",
 									"page": 13,
 									"entries": [
-										"If the lever is pulled out, that movement sets off a needle trap. The needle extends 3 inches out of the opening, dealing 1 piercing damage to whoever pulled the lever. Someone who carefully and slowly pulls the lever open can easily see the needle before it strikes. Disabling the needle requires thieves' tools and a successful {@dc 15} Dexterity check. If the check fails by 5 or more, the trap goes off, stabbing the character unless the character succeeds on a {@dc 15} Dexterity saving throw."
+										"If the lever is pulled out, that movement sets off a needle trap. The needle extends 3 inches out of the opening, dealing 1 Piercing damage to whoever pulled the lever. Someone who carefully and slowly pulls the lever open can easily see the needle before it strikes. Disabling the needle requires thieves' tools and a successful {@dc 15} Dexterity check. If the check fails by 5 or more, the trap goes off, stabbing the character unless the character succeeds on a {@dc 15} Dexterity saving throw."
 									],
 									"id": "052"
 								}
@@ -3220,7 +3220,7 @@
 									"name": "Arrow Trap",
 									"page": 14,
 									"entries": [
-										"Each time any weight is placed on any part of the center 10-foot-square section of the corridor, a mechanical pressure plate is activated, triggering a trap. An arrow fires from above the western door at the creature who triggered the trap: {@hit 5} to hit, 5 ({@dice 1d10}) piercing damage.",
+										"Each time any weight is placed on any part of the center 10-foot-square section of the corridor, a mechanical pressure plate is activated, triggering a trap. An arrow fires from above the western door at the creature who triggered the trap: {@hit 5} to hit, 5 ({@dice 1d10}) Piercing damage.",
 										"With a successful {@dc 15} Intelligence ({@skill Investigation}) check, a character can deduce the presence of the pressure plate from variations in the mortar and stone around it, compared to the surrounding floor. Wedging an iron spike or some other similarly sized and sturdy object under the pressure plate prevents it from activating."
 									],
 									"id": "05e"
@@ -3307,7 +3307,7 @@
 									"name": "Spiked Pit",
 									"page": 15,
 									"entries": [
-										"The pit is 10 feet deep, and its bottom is filled with spikes that deal 11 ({@dice 2d10}) piercing damage to a creature that falls in, as well as falling damage. The walls of the pit are rough, and they offer handholds to climbers. {@adventure Area 12|TftYP-TSC|1|12. Tomb of a Failed Dragonpriest} begins on its far side."
+										"The pit is 10 feet deep, and its bottom is filled with spikes that deal 11 ({@dice 2d10}) Piercing damage to a creature that falls in, as well as falling damage. The walls of the pit are rough, and they offer handholds to climbers. {@adventure Area 12|TftYP-TSC|1|12. Tomb of a Failed Dragonpriest} begins on its far side."
 									],
 									"id": "067"
 								},
@@ -3973,7 +3973,7 @@
 									"name": "Scythe Trap",
 									"page": 20,
 									"entries": [
-										"If someone tries to open the door without first deactivating the lock, a scythe blade springs forth, targeting the area immediately in front of the door: {@hit 5} to hit, 4 ({@dice 1d8}) slashing damage.",
+										"If someone tries to open the door without first deactivating the lock, a scythe blade springs forth, targeting the area immediately in front of the door: {@hit 5} to hit, 4 ({@dice 1d8}) Slashing damage.",
 										"The blade is concealed in a slot in the ceiling, 10 feet up. A character who succeeds on a {@dc 20} Wisdom ({@skill Perception}) check can find the slot before the trap is sprung.",
 										"The opening, once discovered, can be blocked with an iron spike or a similar object. A character who does so must make a {@dc 15} Dexterity check or Strength check. On a failed check, the blockage falls out when the trap is sprung. Alternatively, a character can use thieves' tools and a successful {@dc 20} Dexterity check to pull the trap mechanism out of the slot and dismantle it. Either task takes about a minute."
 									],
@@ -4095,7 +4095,7 @@
 									"page": 21,
 									"entries": [
 										"The dry fountain on the northern wall looks remarkably like the one described in {@adventure area 26|TftYP-TSC|1|26. Dry Fountain}. Under the scrutiny of a {@spell detect magic} spell, the fountain emits a faint aura of evocation. A successful {@dc 20} Wisdom ({@skill Perception}) check reveals suspicious metallic tubes in the carved dragon's mouth, as well as a small, rusted iron canister. A character who makes a successful {@dc 15} Wisdom ({@skill Perception}) check notices a mostly worn-away inscription in Draconic on the front of the basin. It reads, \"Let there be death.\"",
-										"Anyone who speaks this phrase aloud in Draconic triggers the trap. A poison mist sprays forth from the dragon's mouth, filling a 20-foot cube and expending the canister's last charge. Those in the area must make a {@dc 10} Constitution saving throw. On a failed save, a creature takes 5 ({@dice 1d10}) poison damage and becomes {@condition poisoned} for 10 minutes. On a successful save, the creature takes only half the poison damage and is {@condition poisoned} for 1 minute."
+										"Anyone who speaks this phrase aloud in Draconic triggers the trap. A poison mist sprays forth from the dragon's mouth, filling a 20-foot cube and expending the canister's last charge. Those in the area must make a {@dc 10} Constitution saving throw. On a failed save, a creature takes 5 ({@dice 1d10}) Poison damage and becomes {@condition poisoned} for 10 minutes. On a successful save, the creature takes only half the Poison damage and is {@condition poisoned} for 1 minute."
 									],
 									"id": "0ba"
 								},
@@ -4626,7 +4626,7 @@
 									"page": 25,
 									"entries": [
 										"{@creature Durnn|TftYP}'s iron chest rests in front of the throne. It is locked (Dexterity {@dc 15} using thieves' tools) and trapped with a poisoned needle. A character who succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check deduces the trap's presence from alterations made to the lock. A character can then remove the needle from the lock by succeeding on a {@dc 15} Dexterity check using thieves' tools. On a failed Dexterity check, the trap is triggered.",
-										"When the trap is triggered, the needle extends 3 inches straight out from the lock. A creature within striking distance takes 1 piercing damage and must succeed on a {@dc 10} Constitution saving throw or take 3 ({@dice 1d6}) poison damage."
+										"When the trap is triggered, the needle extends 3 inches straight out from the lock. A creature within striking distance takes 1 Piercing damage and must succeed on a {@dc 10} Constitution saving throw or take 3 ({@dice 1d6}) Poison damage."
 									],
 									"id": "0f3"
 								},
@@ -8745,7 +8745,7 @@
 									"name": "Creatures",
 									"page": 27,
 									"entries": [
-										"Two robed {@creature Skeleton||skeletons} (AC 12) serve Belak by tending a fungus garden, using shovels and a rusted wheelbarrow to turn the soil and spread compost. In addition, two mature {@creature Twig Blight||twig blights} are rooted in the garden. The twig blights ambush intruders that aren't goblinoids, and the skeletons attack (with shovels, {@dice 1d6} bludgeoning damage) anything that the twig blights target."
+										"Two robed {@creature Skeleton||skeletons} (AC 12) serve Belak by tending a fungus garden, using shovels and a rusted wheelbarrow to turn the soil and spread compost. In addition, two mature {@creature Twig Blight||twig blights} are rooted in the garden. The twig blights ambush intruders that aren't goblinoids, and the skeletons attack (with shovels, {@dice 1d6} Bludgeoning damage) anything that the twig blights target."
 									],
 									"id": "0f8"
 								},
@@ -8986,7 +8986,7 @@
 									"name": "Creature",
 									"page": 29,
 									"entries": [
-										"A {@creature Bugbear||bugbear gardener} roams both galleries, tending the grasses for Belak. She is armed with a sickle-bladed glaive; she has a reach of 10 feet and deals {@dice 2d10 + 2} slashing damage with it."
+										"A {@creature Bugbear||bugbear gardener} roams both galleries, tending the grasses for Belak. She is armed with a sickle-bladed glaive; she has a reach of 10 feet and deals {@dice 2d10 + 2} Slashing damage with it."
 									],
 									"id": "113"
 								},
@@ -9047,7 +9047,7 @@
 									"name": "Northeast Arboretum",
 									"page": 29,
 									"entries": [
-										"Three {@creature Skeleton||skeletons}\u2014AC 12, 3 ({@dice 1d6}) bludgeoning damage with shovels or rakes\u2014are at work, clearing scorched plants. One {@creature twig blight}, which is hostile to the adventurers, is with them. The skeletons attack anything the twig blight attacks.",
+										"Three {@creature Skeleton||skeletons}\u2014AC 12, 3 ({@dice 1d6}) Bludgeoning damage with shovels or rakes\u2014are at work, clearing scorched plants. One {@creature twig blight}, which is hostile to the adventurers, is with them. The skeletons attack anything the twig blight attacks.",
 										"Fungus shrouds holes similar to those in area 45."
 									],
 									"id": "11a"
@@ -9165,7 +9165,7 @@
 									"page": 29,
 									"entries": [
 										"In his study, Belak stores seasonal records of growth, precipitation, harvests, and similar notes for the surrounding lands for the last dozen years. One interesting tome titled (in Draconic) {@i Treasures of the Fire Lords} has a {@spell glyph of warding} spell with an explosive runes effect on it. The glyph is on the second page, and it's triggered when someone opens to that page. Otherwise, the book is blank.",
-										"If the glyph is triggered, it erupts with magical energy in a 20-foot-radius sphere centered on the book. The sphere spreads around corners. Each creature in the area must make a {@dc 12} Dexterity saving throw. A creature takes 22 ({@dice 5d8}) cold damage on a failed saving throw, or half as much damage on a successful one. The cold doesn't damage the other works here."
+										"If the glyph is triggered, it erupts with magical energy in a 20-foot-radius sphere centered on the book. The sphere spreads around corners. Each creature in the area must make a {@dc 12} Dexterity saving throw. A creature takes 22 ({@dice 5d8}) Cold damage on a failed saving throw, or half as much damage on a successful one. The cold doesn't damage the other works here."
 									],
 									"id": "128"
 								},
@@ -9250,7 +9250,7 @@
 									"page": 30,
 									"entries": [
 										"The most successful aboveground plants that Belak has transplanted in the Twilight Grove are the briars, though they appear sickly and pale, with blighted leaves. Other common plants and bushes are also represented, though they are equally afflicted.",
-										"The briars don't hinder Small and smaller creatures. Larger creatures must either spend 2 feet of movement for every 1 foot moved or make a {@dc 10} Constitution saving throw for every 10 feet moved. On a failed save, the creature takes 1 piercing damage from the briars.",
+										"The briars don't hinder Small and smaller creatures. Larger creatures must either spend 2 feet of movement for every 1 foot moved or make a {@dc 10} Constitution saving throw for every 10 feet moved. On a failed save, the creature takes 1 Piercing damage from the briars.",
 										"A 5-foot-by-5-foot area of briars can be cleared if it takes 20 damage of any type other than psychic."
 									],
 									"id": "132"
@@ -9293,13 +9293,13 @@
 									"name": "The Gulthias Tree",
 									"page": 30,
 									"entries": [
-										"A Gargantuan plant, the Gulthias Tree has AC 10 and 35 hit points. It is immune to necrotic, poison, psychic damage, and it has resistance to piercing damage. The tree has vulnerability to fire damage.",
+										"A Gargantuan plant, the Gulthias Tree has AC 10 and 35 hit points. It is immune to necrotic, poison, Psychic damage, and it has resistance to Piercing damage. The tree has vulnerability to Fire damage.",
 										{
 											"type": "entries",
 											"name": "Fruit",
 											"page": 30,
 											"entries": [
-												"Two magical fruits (evocation school) ripen on the tree each year. Each fruit resembles an apple, but it slowly extrudes from the tree like a cyst. Up to a week before the summer solstice, a ruby red fruit grows. Someone other than a construct who eats a quarter or more of it regains 70 hit points. In addition, any blindness, deafness, and diseases affecting the eater end. Up to a week before the winter solstice, a sickly white fruit grows. Someone who eats a quarter or more of it takes 70 necrotic damage. Each fruit has {@dice 1d4} seeds that, if planted, grow leafless woody shrubs that animate as twig blights after one year."
+												"Two magical fruits (evocation school) ripen on the tree each year. Each fruit resembles an apple, but it slowly extrudes from the tree like a cyst. Up to a week before the summer solstice, a ruby red fruit grows. Someone other than a construct who eats a quarter or more of it regains 70 hit points. In addition, any blindness, deafness, and diseases affecting the eater end. Up to a week before the winter solstice, a sickly white fruit grows. Someone who eats a quarter or more of it takes 70 Necrotic damage. Each fruit has {@dice 1d4} seeds that, if planted, grow leafless woody shrubs that animate as twig blights after one year."
 											],
 											"id": "138"
 										},

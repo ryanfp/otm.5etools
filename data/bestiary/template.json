@@ -527,7 +527,7 @@
 							{
 								"name": "Dwarven Resilience",
 								"entries": [
-									"<$title_short_name$> has advantage on saving throws against poison, and has resistance against poison damage."
+									"<$title_short_name$> has advantage on saving throws against poison, and has resistance against Poison damage."
 								]
 							}
 						]
@@ -633,7 +633,7 @@
 							{
 								"name": "Acid Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales acid in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 18} Dexterity saving throw, taking 54 ({@damage 12d8}) acid damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales acid in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 18} Dexterity saving throw, taking 54 ({@damage 12d8}) Acid damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -677,7 +677,7 @@
 							{
 								"name": "Lightning Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales lightning in a 90-foot line that is 5 feet wide. Each creature in that line must make a {@dc 19} Dexterity saving throw, taking 66 ({@damage 12d10}) lightning damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales lightning in a 90-foot line that is 5 feet wide. Each creature in that line must make a {@dc 19} Dexterity saving throw, taking 66 ({@damage 12d10}) Lightning damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -729,7 +729,7 @@
 											{
 												"type": "item",
 												"name": "Fire Breath",
-												"entry": "The half-dragon exhales fire in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 18} Dexterity saving throw, taking 45 ({@damage 13d6}) fire damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales fire in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 18} Dexterity saving throw, taking 45 ({@damage 13d6}) Fire damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -789,7 +789,7 @@
 											{
 												"type": "item",
 												"name": "Acid Breath",
-												"entry": "The half-dragon exhales acid in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 18} Dexterity saving throw, taking 54 ({@damage 12d8}) acid damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales acid in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 18} Dexterity saving throw, taking 54 ({@damage 12d8}) Acid damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -849,7 +849,7 @@
 											{
 												"type": "item",
 												"name": "Fire Breath",
-												"entry": "The half-dragon exhales fire in a 60-foot cone. Each creature in that area must make a {@dc 21} Dexterity saving throw, taking 66 ({@damage 12d10}) fire damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales fire in a 60-foot cone. Each creature in that area must make a {@dc 21} Dexterity saving throw, taking 66 ({@damage 12d10}) Fire damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -901,7 +901,7 @@
 							{
 								"name": "Poison Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales poisonous gas in a 60-foot cone. Each creature in that area must make a {@dc 18} Constitution saving throw, taking 56 ({@damage 16d6}) poison damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales poisonous gas in a 60-foot cone. Each creature in that area must make a {@dc 18} Constitution saving throw, taking 56 ({@damage 16d6}) Poison damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -945,7 +945,7 @@
 							{
 								"name": "Fire Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales fire in a 60-foot cone. Each creature in that area must make a {@dc 21} Dexterity saving throw, taking 63 ({@damage 18d6}) fire damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales fire in a 60-foot cone. Each creature in that area must make a {@dc 21} Dexterity saving throw, taking 63 ({@damage 18d6}) Fire damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -997,7 +997,7 @@
 											{
 												"type": "item",
 												"name": "Cold Breath",
-												"entry": "The half-dragon exhales an icy blast in a 60-foot cone. Each creature in that area must make a {@dc 20} Constitution saving throw, taking 58 ({@damage 13d8}) cold damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales an icy blast in a 60-foot cone. Each creature in that area must make a {@dc 20} Constitution saving throw, taking 58 ({@damage 13d8}) Cold damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -1049,7 +1049,7 @@
 							{
 								"name": "Cold Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales an icy blast in a 60-foot cone. Each creature in that area must make a {@dc 19} Constitution saving throw, taking 54 ({@damage 12d8}) cold damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales an icy blast in a 60-foot cone. Each creature in that area must make a {@dc 19} Constitution saving throw, taking 54 ({@damage 12d8}) Cold damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -1366,7 +1366,7 @@
 							{
 								"name": "Acid Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales acid in a 30-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 49 ({@damage 11d8}) acid damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales acid in a 30-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 49 ({@damage 11d8}) Acid damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -1410,7 +1410,7 @@
 							{
 								"name": "Lightning Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales lightning in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 16} Dexterity saving throw, taking 55 ({@damage 10d10}) lightning damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales lightning in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 16} Dexterity saving throw, taking 55 ({@damage 10d10}) Lightning damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -1462,7 +1462,7 @@
 											{
 												"type": "item",
 												"name": "Fire Breath",
-												"entry": "The half-dragon exhales fire in a 40-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 42 ({@damage 12d6}) fire damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales fire in a 40-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 42 ({@damage 12d6}) Fire damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -1522,7 +1522,7 @@
 											{
 												"type": "item",
 												"name": "Acid Breath",
-												"entry": "The half-dragon exhales acid in a 40-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 40 ({@damage 9d8}) acid damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales acid in a 40-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 40 ({@damage 9d8}) Acid damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -1582,7 +1582,7 @@
 											{
 												"type": "item",
 												"name": "Fire Breath",
-												"entry": "The half-dragon exhales fire in a 30-foot cone. Each creature in that area must make a {@dc 17} Dexterity saving throw, taking 55 ({@damage 10d10}) fire damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales fire in a 30-foot cone. Each creature in that area must make a {@dc 17} Dexterity saving throw, taking 55 ({@damage 10d10}) Fire damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -1634,7 +1634,7 @@
 							{
 								"name": "Poison Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales poisonous gas in a 30-foot cone. Each creature in that area must make a {@dc 14} Constitution saving throw, taking 42 ({@damage 12d6}) poison damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales poisonous gas in a 30-foot cone. Each creature in that area must make a {@dc 14} Constitution saving throw, taking 42 ({@damage 12d6}) Poison damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -1678,7 +1678,7 @@
 							{
 								"name": "Fire Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales fire in a 30-foot cone. Each creature in that area must make a {@dc 17} Dexterity saving throw, taking 56 ({@damage 16d6}) fire damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales fire in a 30-foot cone. Each creature in that area must make a {@dc 17} Dexterity saving throw, taking 56 ({@damage 16d6}) Fire damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -1730,7 +1730,7 @@
 											{
 												"type": "item",
 												"name": "Cold Breath",
-												"entry": "The half-dragon exhales an icy blast in a 30-foot cone. Each creature in that area must make a {@dc 17} Constitution saving throw, taking 54 ({@damage 12d8}) cold damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales an icy blast in a 30-foot cone. Each creature in that area must make a {@dc 17} Constitution saving throw, taking 54 ({@damage 12d8}) Cold damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -1782,7 +1782,7 @@
 							{
 								"name": "Cold Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales an icy blast in a 30-foot cone. Each creature in that area must make a {@dc 15} Constitution saving throw, taking 45 ({@damage 10d8}) cold damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales an icy blast in a 30-foot cone. Each creature in that area must make a {@dc 15} Constitution saving throw, taking 45 ({@damage 10d8}) Cold damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -1934,7 +1934,7 @@
 							{
 								"name": "Acid Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales acid in a 15-foot line that is 5 feet wide. Each creature in that line must make a {@dc 11} Dexterity saving throw, taking 22 ({@damage 5d8}) acid damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales acid in a 15-foot line that is 5 feet wide. Each creature in that line must make a {@dc 11} Dexterity saving throw, taking 22 ({@damage 5d8}) Acid damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -1978,7 +1978,7 @@
 							{
 								"name": "Lightning Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales lightning in a 30-foot line that is 5 feet wide. Each creature in that line must make a {@dc 12} Dexterity saving throw, taking 22 ({@damage 4d10}) lightning damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales lightning in a 30-foot line that is 5 feet wide. Each creature in that line must make a {@dc 12} Dexterity saving throw, taking 22 ({@damage 4d10}) Lightning damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -2030,7 +2030,7 @@
 											{
 												"type": "item",
 												"name": "Fire Breath",
-												"entry": "The half-dragon exhales fire in a 20-foot line that is 5 feet wide. Each creature in that line must make a {@dc 11} Dexterity saving throw, taking 14 ({@damage 4d6}) fire damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales fire in a 20-foot line that is 5 feet wide. Each creature in that line must make a {@dc 11} Dexterity saving throw, taking 14 ({@damage 4d6}) Fire damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -2090,7 +2090,7 @@
 											{
 												"type": "item",
 												"name": "Acid Breath",
-												"entry": "The half-dragon exhales acid in a 20-foot line that is 5 feet wide. Each creature in that line must make a {@dc 11} Dexterity saving throw, taking 18 ({@damage 4d8}) acid damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales acid in a 20-foot line that is 5 feet wide. Each creature in that line must make a {@dc 11} Dexterity saving throw, taking 18 ({@damage 4d8}) Acid damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -2150,7 +2150,7 @@
 											{
 												"type": "item",
 												"name": "Fire Breath",
-												"entry": "The half-dragon exhales fire in a 15-foot cone. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 22 ({@damage 4d10}) fire damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales fire in a 15-foot cone. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 22 ({@damage 4d10}) Fire damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -2202,7 +2202,7 @@
 							{
 								"name": "Poison Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales poisonous gas in a 15-foot cone. Each creature in that area must make a {@dc 11} Constitution saving throw, taking 21 ({@damage 6d6}) poison damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales poisonous gas in a 15-foot cone. Each creature in that area must make a {@dc 11} Constitution saving throw, taking 21 ({@damage 6d6}) Poison damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -2246,7 +2246,7 @@
 							{
 								"name": "Fire Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales fire in a 15-foot cone. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 24 ({@damage 7d6}) fire damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales fire in a 15-foot cone. Each creature in that area must make a {@dc 13} Dexterity saving throw, taking 24 ({@damage 7d6}) Fire damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -2298,7 +2298,7 @@
 											{
 												"type": "item",
 												"name": "Cold Breath",
-												"entry": "The half-dragon exhales an icy blast in a 15-foot cone. Each creature in that area must make a {@dc 13} Constitution saving throw, taking 18 ({@damage 4d8}) cold damage on a failed save, or half as much damage on a successful one."
+												"entry": "The half-dragon exhales an icy blast in a 15-foot cone. Each creature in that area must make a {@dc 13} Constitution saving throw, taking 18 ({@damage 4d8}) Cold damage on a failed save, or half as much damage on a successful one."
 											},
 											{
 												"type": "item",
@@ -2350,7 +2350,7 @@
 							{
 								"name": "Cold Breath {@recharge 5}",
 								"entries": [
-									"The half-dragon exhales an icy blast of hail in a 15-foot cone. Each creature in that area must make a {@dc 12} Constitution saving throw, taking 22 ({@damage 5d8}) cold damage on a failed save, or half as much damage on a successful one."
+									"The half-dragon exhales an icy blast of hail in a 15-foot cone. Each creature in that area must make a {@dc 12} Constitution saving throw, taking 22 ({@damage 5d8}) Cold damage on a failed save, or half as much damage on a successful one."
 								]
 							}
 						]
@@ -2610,7 +2610,7 @@
 							{
 								"name": "Dwarven Resilience",
 								"entries": [
-									"<$title_short_name$> has advantage on saving throws against poison, and has resistance against poison damage."
+									"<$title_short_name$> has advantage on saving throws against poison, and has resistance against Poison damage."
 								]
 							}
 						]
@@ -3031,7 +3031,7 @@
 							{
 								"name": "Claws",
 								"entries": [
-									"{@atk mw} {@hit <$to_hit__str$>} to hit, reach 5 ft., one target. {@h}<$damage_avg__2.5+str$> ({@damage 1d4<$damage_mod__str$>}) slashing damage."
+									"{@atk mw} {@hit <$to_hit__str$>} to hit, reach 5 ft., one target. {@h}<$damage_avg__2.5+str$> ({@damage 1d4<$damage_mod__str$>}) Slashing damage."
 								]
 							}
 						]
@@ -3087,17 +3087,17 @@
 							{
 								"name": "Curse (Recharges After a Long Rest)",
 								"entries": [
-									"The Vistana targets one creature that it can see within 30 feet of it. The target must succeed on a {@dc <$spell_dc__cha$>} Wisdom saving throw or be cursed. The Vistana chooses the curse's effect from the options that follow; other Vistani curses are possible. All such effects deal psychic damage to the Vistani who uttered them when they end:",
+									"The Vistana targets one creature that it can see within 30 feet of it. The target must succeed on a {@dc <$spell_dc__cha$>} Wisdom saving throw or be cursed. The Vistana chooses the curse's effect from the options that follow; other Vistani curses are possible. All such effects deal Psychic damage to the Vistani who uttered them when they end:",
 									{
 										"type": "list",
 										"items": [
-											"The target is unable to perform a certain kind of act involving fine motor control, such as tying knots, writing, playing an instrument, sewing, or casting spells that have somatic components. When this curse ends, the Vistana takes {@damage 1d6} psychic damage.",
-											"The target's appearance changes in a sinister yet purely cosmetic way. For example, the curse can place a scar on the target's face, turn the target's teeth into yellow fangs, or give the target bad breath. When this curse ends, the Vistana takes {@damage 1d6} psychic damage.",
-											"A nonmagical item in the target's possession (chosen by the DM) disappears and can't be found until the curse ends. The lost item can weigh no more than 1 pound. When this curse ends, the Vistana takes {@damage 1d6} psychic damage.",
-											"The target gains vulnerability to a damage type of the Vistana's choice. When this curse ends, the Vistana takes {@damage 3d6} psychic damage.",
-											"The target has disadvantage on ability checks and saving throws tied to one ability score of the Vistana's choice. When this curse ends, the Vistana takes {@damage 3d6} psychic damage.",
-											"The target's attunement to one magic item (chosen by the DM) ends, and the target can't attune to the chosen item until the curse ends. When this curse ends, the Vistana takes {@damage 5d6} psychic damage.",
-											"The target is {@condition blinded}, {@condition deafened}, or both. When this curse ends, the Vistana takes {@damage 5d6} psychic damage."
+											"The target is unable to perform a certain kind of act involving fine motor control, such as tying knots, writing, playing an instrument, sewing, or casting spells that have somatic components. When this curse ends, the Vistana takes {@damage 1d6} Psychic damage.",
+											"The target's appearance changes in a sinister yet purely cosmetic way. For example, the curse can place a scar on the target's face, turn the target's teeth into yellow fangs, or give the target bad breath. When this curse ends, the Vistana takes {@damage 1d6} Psychic damage.",
+											"A nonmagical item in the target's possession (chosen by the DM) disappears and can't be found until the curse ends. The lost item can weigh no more than 1 pound. When this curse ends, the Vistana takes {@damage 1d6} Psychic damage.",
+											"The target gains vulnerability to a damage type of the Vistana's choice. When this curse ends, the Vistana takes {@damage 3d6} Psychic damage.",
+											"The target has disadvantage on ability checks and saving throws tied to one ability score of the Vistana's choice. When this curse ends, the Vistana takes {@damage 3d6} Psychic damage.",
+											"The target's attunement to one magic item (chosen by the DM) ends, and the target can't attune to the chosen item until the curse ends. When this curse ends, the Vistana takes {@damage 5d6} Psychic damage.",
+											"The target is {@condition blinded}, {@condition deafened}, or both. When this curse ends, the Vistana takes {@damage 5d6} Psychic damage."
 										]
 									},
 									"The curse lasts until ended with a {@spell greater restoration} spell, a {@spell remove curse} spell, or similar magic. It doesn't end when the target dies. If a cursed target is returned to life, the curse remains in effect."
@@ -3324,7 +3324,7 @@
 								"type": "entries",
 								"name": "Additional Lair Action",
 								"entries": [
-									"Shadow dragons have access to the lair actions usable by untransformed dragons of the same kind. The effects of these actions might be cosmetically altered, seeming darker, gloomier, and more subdued. They might also deal necrotic damage instead of other damage types. At your discretion, a legendary (adult or ancient) shadow dragon can use the following additional lair action while in its lair:",
+									"Shadow dragons have access to the lair actions usable by untransformed dragons of the same kind. The effects of these actions might be cosmetically altered, seeming darker, gloomier, and more subdued. They might also deal Necrotic damage instead of other damage types. At your discretion, a legendary (adult or ancient) shadow dragon can use the following additional lair action while in its lair:",
 									{
 										"type": "list",
 										"style": "list-hang-notitle",
