@@ -23,6 +23,35 @@
 	--otm-deco-gold-light: #f0d87a;
 /*#endregion COLORS*/
 
+/*#region DAMAGE TYPE COLORS*/
+	/* text = the words, dice = tint of the die icon (also used for the prismatic die). Physical dice have no tint */
+	--otm-text-acid: #d9ff17;
+	--otm-dice-acid: #d9ff17;
+	--otm-text-bludgeoning: #e2e2e2;
+	--otm-text-cold: #4cb4e0;
+	--otm-dice-cold: #4cb4e0;
+	--otm-text-fire: #f56a20;
+	--otm-dice-fire: #f56a20;
+	--otm-text-force: #ff4148;
+	--otm-dice-force: #e62b3c;
+	--otm-text-lightning: #4185fe;
+	--otm-dice-lightning: #4185fe;
+	--otm-text-necrotic: #1c9c6c;
+	--otm-dice-necrotic: #1c9c6c;
+	--otm-text-piercing: #e2e2e2;
+	--otm-text-poison: #6ea905;
+	--otm-dice-poison: #6ea905;
+	--otm-text-psychic: #e58ec5;
+	--otm-dice-psychic: #ef82bc;
+	--otm-text-radiant: #e0b300;
+	--otm-dice-radiant: #cfa710;
+	--otm-text-slashing: #e2e2e2;
+	--otm-text-thunder: #b269e2;
+	--otm-dice-thunder: #9e57d8;
+	--otm-text-healing: #28e7ce;
+	--otm-dice-healing: #28e7ce;
+/*#endregion DAMAGE TYPE COLORS*/
+
 /*#region EFFECTS*/
 
 	--otm-deco-gradient: linear-gradient(
@@ -434,7 +463,11 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 	content: "";
 	display: inline-block;
 	aspect-ratio: var(--otm-icon-ratio, 1);
-	background: var(--otm-icon) center / contain no-repeat;
+	/* longhand, as --otm-icon can be several icons on top of each other */
+	background-image: var(--otm-icon);
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
 }
 
 /* non-standard icon ratio */
@@ -443,9 +476,17 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 [style*="variantrule-initiative"] { --otm-icon-ratio: 36 / 56; }
 [style*="variantrule-saving_throw"] { --otm-icon-ratio: 56 / 60; }
 [style*="variantrule-proficiency_bonus"] { --otm-icon-ratio: 52 / 64; }
+[style*="dmg-type_elemental"],
+[style*="dmg-type_physical"] { --otm-icon-ratio: 68 / 88; }
+[style*="dmg-immunity_"] { --otm-icon-ratio: 96 / 124; }
+[style*="dmg-susceptibility_"] { --otm-icon-ratio: 80 / 104; }
+
+/* a link's own icon is enough, e.g. "D20 Test" also gets an icon as normal text */
+a[data-otm-icon] [data-otm-icon]::before { content: none; }
 
 /* prevents icons from wrapping onto new line */
-[data-otm-icon] {
+[data-otm-icon],
+[data-otm-nowrap] {
 	white-space: nowrap; 
 } 
 
@@ -475,6 +516,88 @@ Renderer H0 and H1 — chapter titles, statblock section heads (render-night.scs
 }
 
 /* #endregion Icon Settings */
+
+/* #region Dice, Damage & Healing */
+/* otm-icons.js sets data-otm-dmg to the damage type (or "healing") on everything that should be colored.
+   The colors are at the top of this file, under DAMAGE TYPE COLORS. From damage-type-palette.md (dark mode): strength = how much of the tint, brightness = of the tinted die */
+[data-otm-dmg="acid"] { --otm-dmg-text: var(--otm-text-acid); --otm-dmg-dice: var(--otm-dice-acid); --otm-dmg-strength: 94%; --otm-dmg-brightness: 1; }
+[data-otm-dmg="cold"] { --otm-dmg-text: var(--otm-text-cold); --otm-dmg-dice: var(--otm-dice-cold); --otm-dmg-strength: 94%; --otm-dmg-brightness: 1.15; }
+[data-otm-dmg="fire"] { --otm-dmg-text: var(--otm-text-fire); --otm-dmg-dice: var(--otm-dice-fire); --otm-dmg-strength: 94%; --otm-dmg-brightness: 1; }
+[data-otm-dmg="force"] { --otm-dmg-text: var(--otm-text-force); --otm-dmg-dice: var(--otm-dice-force); --otm-dmg-strength: 75%; --otm-dmg-brightness: 0.9; }
+[data-otm-dmg="healing"] { --otm-dmg-text: var(--otm-text-healing); --otm-dmg-dice: var(--otm-dice-healing); --otm-dmg-strength: 94%; --otm-dmg-brightness: 1; }
+[data-otm-dmg="lightning"] { --otm-dmg-text: var(--otm-text-lightning); --otm-dmg-dice: var(--otm-dice-lightning); --otm-dmg-strength: 94%; --otm-dmg-brightness: 1; }
+[data-otm-dmg="necrotic"] { --otm-dmg-text: var(--otm-text-necrotic); --otm-dmg-dice: var(--otm-dice-necrotic); --otm-dmg-strength: 94%; --otm-dmg-brightness: 0.78; }
+[data-otm-dmg="poison"] { --otm-dmg-text: var(--otm-text-poison); --otm-dmg-dice: var(--otm-dice-poison); --otm-dmg-strength: 100%; --otm-dmg-brightness: 0.85; }
+[data-otm-dmg="psychic"] { --otm-dmg-text: var(--otm-text-psychic); --otm-dmg-dice: var(--otm-dice-psychic); --otm-dmg-strength: 94%; --otm-dmg-brightness: 1.03; }
+[data-otm-dmg="radiant"] { --otm-dmg-text: var(--otm-text-radiant); --otm-dmg-dice: var(--otm-dice-radiant); --otm-dmg-strength: 94%; --otm-dmg-brightness: 1.03; }
+[data-otm-dmg="thunder"] { --otm-dmg-text: var(--otm-text-thunder); --otm-dmg-dice: var(--otm-dice-thunder); --otm-dmg-strength: 86%; --otm-dmg-brightness: 0.82; }
+[data-otm-dmg="bludgeoning"] { --otm-dmg-text: var(--otm-text-bludgeoning); }
+[data-otm-dmg="piercing"] { --otm-dmg-text: var(--otm-text-piercing); }
+[data-otm-dmg="slashing"] { --otm-dmg-text: var(--otm-text-slashing); }
+
+/* brightness of the gray dice: neutral = not damage, physical = bludgeoning/piercing/slashing. "solid" makes the die less see-through (see otm-icons.js). The d20 is used as is */
+[style*="roll-dice_d4"] { --otm-die-neutral: 0.69; --otm-die-physical: 1.21; }
+[style*="roll-dice_d6"] { --otm-die-neutral: 0.67; --otm-die-physical: 1.11; --otm-die-solid: url("#otm-solid-d6"); }
+[style*="roll-dice_d8"] { --otm-die-neutral: 0.68; --otm-die-physical: 1.15; --otm-die-solid: url("#otm-solid-d8"); }
+[style*="roll-dice_d10"] { --otm-die-neutral: 0.74; --otm-die-physical: 1.24; --otm-die-solid: url("#otm-solid-d10"); }
+[style*="roll-dice_d12"] { --otm-die-neutral: 0.73; --otm-die-physical: 1.23; --otm-die-solid: url("#otm-solid-d12"); }
+
+/* !important is needed to override the link and dice colors above. The text colors are made for a dark background. Prismatic only colors its dice */
+.ve-night-mode [data-otm-dmg]:not([data-otm-dmg="prismatic"]),
+.ve-night-mode [data-otm-dmg]:not([data-otm-dmg="prismatic"]) :is(a, .ve-roller) {
+	color: var(--otm-dmg-text) !important;
+}
+
+[data-otm-icon="dice"]::before {
+	filter: brightness(var(--otm-die-neutral, 1));
+}
+
+:is([data-otm-dmg="bludgeoning"], [data-otm-dmg="piercing"], [data-otm-dmg="slashing"]) [data-otm-icon="dice"]::before {
+	filter: var(--otm-die-solid, ) brightness(var(--otm-die-physical, 1));
+}
+
+/* "color" blend: the tint gives the hue, the die keeps its shading. The die is stacked to be solid under the tint, and the mask gives it back its own opacity */
+[data-otm-dmg]:not([data-otm-dmg="bludgeoning"], [data-otm-dmg="piercing"], [data-otm-dmg="slashing"], [data-otm-dmg="prismatic"]) [data-otm-icon="dice"]:not([style*="roll-dice_d20"])::before {
+	--otm-tint: color-mix(in srgb, var(--otm-dmg-dice) var(--otm-dmg-strength), transparent);
+	background-image: linear-gradient(var(--otm-tint), var(--otm-tint)), var(--otm-icon), var(--otm-icon), var(--otm-icon), var(--otm-icon);
+	background-blend-mode: color, normal, normal, normal, normal;
+	filter: brightness(var(--otm-dmg-brightness));
+	-webkit-mask: var(--otm-icon) center / contain no-repeat;
+	mask: var(--otm-icon) center / contain no-repeat;
+}
+
+/* prismatic: "pearl" blend of the damage colors, which spins while hovering over the die. From prismatic-dice.css */
+@property --otm-prism-angle {
+	syntax: "<angle>";
+	inherits: false;
+	initial-value: 0deg;
+}
+
+@keyframes otm-prism-spin {
+	to { --otm-prism-angle: 360deg; }
+}
+
+[data-otm-dmg="prismatic"] [data-otm-icon="dice"]::before {
+	background-image: var(--otm-icon), conic-gradient(from var(--otm-prism-angle), var(--otm-dice-force), var(--otm-dice-fire), var(--otm-dice-radiant), var(--otm-dice-acid), var(--otm-dice-necrotic), var(--otm-dice-cold), var(--otm-dice-lightning), var(--otm-dice-thunder), var(--otm-dice-psychic), var(--otm-dice-force));
+	background-blend-mode: luminosity, normal;
+	filter: brightness(1.35) saturate(0.9);
+	-webkit-mask: var(--otm-icon) center / contain no-repeat;
+	mask: var(--otm-icon) center / contain no-repeat;
+}
+
+[data-otm-dmg="prismatic"] [data-otm-icon="dice"]:hover::before {
+	animation: otm-prism-spin 6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	[data-otm-dmg="prismatic"] [data-otm-icon="dice"]:hover::before { animation: none; }
+}
+
+/* regained Hit Points use the healing icon instead of the Hit Points icon */
+[data-otm-healing-link] > [data-otm-icon] {
+	--otm-icon: var(--otm-healing-icon) !important;
+}
+/* #endregion Dice, Damage & Healing */
 
 /* #region Per Page Icon Overrides */
 /* The value is the entry's page, e.g. "actions.html", "conditionsdiseases.html", or "skill" for hover-only skills. Stat labels (Armor Class, Speed, ...) use [data-otm-icon="label"], or "value" when the icon is in front of the value (Casting Time). 
