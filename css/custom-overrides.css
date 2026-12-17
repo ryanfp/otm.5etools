@@ -115,7 +115,9 @@
 /* -------- Bold Font Weight -------- */
 .ve-night-mode b, 
 .ve-night-mode strong, 
-.ve-night-mode em {
+.ve-night-mode em,
+.ve-night-mode .ve-rd__table > thead th,
+.ve-night-mode .ve-rd__list-item-name.ve-bold {
     color: var(--otm-white);
 }
 
